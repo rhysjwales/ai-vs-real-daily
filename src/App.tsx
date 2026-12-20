@@ -1,13 +1,14 @@
 import { useEffect, useRef, useState } from 'react'
 import { rounds } from './data/loadRounds'
 import {
+  dailyProgressMatches,
   formatPuzzleNumber,
   getArchiveDates,
   getDailyRounds,
   puzzleNumberForDate,
   utcDateString,
 } from './lib/daily'
-import { nextPracticeRound } from './lib/practice'
+import { nextPracticeRound, practicePool, type PracticeFilter } from './lib/practice'
 import {
   applyTheme,
   completeArchive,
@@ -23,6 +24,7 @@ import { ArtifactCard } from './components/ArtifactCard'
 import { Footer } from './components/Footer'
 import { Header } from './components/Header'
 import { PlaySession } from './components/PlaySession'
+import { RealWorldReveal } from './components/RealWorldReveal'
 import { ResultCard } from './components/ResultCard'
 
 type Screen = 'home' | 'daily' | 'practice' | 'archive' | 'archive-play' | 'review'
@@ -38,11 +40,16 @@ export default function App() {
   const [practiceGuess, setPracticeGuess] = useState<RoundResult | null>(null)
   const [practiceScore, setPracticeScore] = useState({ correct: 0, played: 0 })
   const [practiceRecent, setPracticeRecent] = useState<string[]>([])
+  const [practiceFilter, setPracticeFilter] = useState<PracticeFilter>('all')
   const [reviewResults, setReviewResults] = useState<RoundResult[] | null>(null)
 
   const streak = visibleStreak(state.stats, today)
-  const dailyDone = Boolean(state.daily?.date === today && state.daily.completed)
-  const dailyProgress = state.daily?.date === today ? state.daily : null
+  const savedDaily = state.daily?.date === today ? state.daily : null
+  const dailyProgress =
+    savedDaily && dailyProgressMatches(dailyRounds, savedDaily.results.map((result) => result.roundId))
+      ? savedDaily
+      : null
+  const dailyDone = Boolean(dailyProgress?.completed)
 
   function persist(next: PersistedState) {
     setState(next)
@@ -165,6 +172,13 @@ export default function App() {
           round={practiceRound}
           guess={practiceGuess}
           score={practiceScore}
+          filter={practiceFilter}
+          onFilter={(filter) => {
+            setPracticeFilter(filter)
+            setPracticeRecent([])
+            setPracticeGuess(null)
+            setPracticeRound(nextPracticeRound(practicePool(rounds, filter), []))
+          }}
           onGuess={(guess) => {
             const result = {
               roundId: practiceRound.id,
@@ -180,7 +194,7 @@ export default function App() {
           onNext={() => {
             const recent = [...practiceRecent, practiceRound.id]
             setPracticeRecent(recent)
-            setPracticeRound(nextPracticeRound(rounds, recent))
+            setPracticeRound(nextPracticeRound(practicePool(rounds, practiceFilter), recent))
             setPracticeGuess(null)
           }}
           onExit={goHome}
@@ -273,6 +287,8 @@ function PracticeView({
   round,
   guess,
   score,
+  filter,
+  onFilter,
   onGuess,
   onNext,
   onExit,
@@ -280,6 +296,8 @@ function PracticeView({
   round: Round
   guess: RoundResult | null
   score: { correct: number; played: number }
+  filter: PracticeFilter
+  onFilter: (filter: PracticeFilter) => void
   onGuess: (guess: 'real' | 'fake') => void
   onNext: () => void
   onExit: () => void
@@ -319,6 +337,24 @@ function PracticeView({
           {score.correct}/{score.played}
         </span>
       </div>
+      <div className="filter-row" role="group" aria-label="Practice filter">
+        <button
+          type="button"
+          className={`filter-pill ${filter === 'all' ? 'active' : ''}`}
+          aria-pressed={filter === 'all'}
+          onClick={() => onFilter('all')}
+        >
+          All Rounds
+        </button>
+        <button
+          type="button"
+          className={`filter-pill ${filter === 'real-world' ? 'active' : ''}`}
+          aria-pressed={filter === 'real-world'}
+          onClick={() => onFilter('real-world')}
+        >
+          Real-World Cases
+        </button>
+      </div>
       <ArtifactCard round={round} />
       {guess ? (
         <div ref={tellRef} className={`tell-panel ${guess.correct ? 'ok' : 'bad'}`}>
@@ -333,6 +369,7 @@ function PracticeView({
             <strong>The Tell. </strong>
             {round.tell}
           </p>
+          {round.realWorld ? <RealWorldReveal realWorld={round.realWorld} /> : null}
           {(round.format === 'email' || round.format === 'invoice' || round.format === 'oauth') &&
           round.verdict === 'fake' ? (
             <p className="nudge">

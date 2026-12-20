@@ -1,0 +1,1780 @@
+[
+  {
+    "id": "rw-email-001",
+    "format": "email",
+    "verdict": "fake",
+    "tell": "Sender is not on hmrc.gov.uk, and HMRC never emails asking for personal or payment details to release a refund.",
+    "realWorld": {
+      "context": "HMRC warns of tax refund and rebate emails and says it will only email about a tax rebate from an address ending in hmrc.gov.uk; fraudsters spoof display names to look genuine.",
+      "sourceName": "GOV.UK (HMRC): Examples of phishing emails, suspicious phone calls and texts",
+      "sourceUrl": "https://www.gov.uk/government/publications/phishing-and-bogus-emails-hm-revenue-and-customs-examples/phishing-emails-and-bogus-contact-hm-revenue-and-customs-examples",
+      "artifactBasis": "reconstructed"
+    },
+    "email": {
+      "fromName": "HMRC",
+      "fromAddress": "refunds@hmrc-tax-refund.com",
+      "to": "you@harbourlane.example",
+      "subject": "You are eligible for a tax refund of £284.60",
+      "timestamp": "Tue 09:14",
+      "body": "Dear Customer\n\nOur records show you have overpaid tax. To receive your refund, confirm your personal and bank details using the link below within 48 hours.\n\nClaim your refund"
+    }
+  },
+  {
+    "id": "rw-email-002",
+    "format": "email",
+    "verdict": "fake",
+    "tell": "HMRC says it does not email people asking them to pay Customs Duty to receive a parcel, and a £2.99 fee is bait to capture card details.",
+    "realWorld": {
+      "context": "HMRC has warned of a text and email scam telling customers they must pay Customs Duty to receive a valuable parcel which does not exist.",
+      "sourceName": "GOV.UK (HMRC): Examples of phishing emails, suspicious phone calls and texts",
+      "sourceUrl": "https://www.gov.uk/government/publications/phishing-and-bogus-emails-hm-revenue-and-customs-examples/phishing-emails-and-bogus-contact-hm-revenue-and-customs-examples",
+      "artifactBasis": "reconstructed"
+    },
+    "email": {
+      "fromName": "HMRC Customs",
+      "fromAddress": "customs@hmrc-parcel-duty.info",
+      "to": "you@harbourlane.example",
+      "subject": "Customs Duty payment required for your parcel",
+      "timestamp": "Tue 09:14",
+      "body": "Hello\n\nYour parcel is being held at customs. A Customs Duty of £2.99 must be paid before it can be released for delivery.\n\nPay customs duty"
+    }
+  },
+  {
+    "id": "rw-email-003",
+    "format": "email",
+    "verdict": "fake",
+    "tell": "The link goes to a non-Royal Mail website, and Royal Mail does not ask for payment through links in unexpected emails.",
+    "realWorld": {
+      "context": "Royal Mail publishes this customs fee email wording as an example scam and notes the link takes you to a non-Royal Mail website.",
+      "sourceName": "Royal Mail: Spot the Scam examples",
+      "sourceUrl": "https://www.royalmail.com/help/scam-examples",
+      "artifactBasis": "paraphrased"
+    },
+    "email": {
+      "fromName": "Royal Mail",
+      "fromAddress": "delivery@royalmail-customs.top",
+      "to": "you@harbourlane.example",
+      "subject": "Your package requires a customs fee",
+      "timestamp": "Tue 09:14",
+      "body": "Dear Customer\n\nAs you may be aware, your package has now reached the customs office and requires customs duty payment to proceed with the delivery process. Customs duty amount: £1.45\n\nPay fee and arrange delivery"
+    }
+  },
+  {
+    "id": "rw-email-004",
+    "format": "email",
+    "verdict": "fake",
+    "tell": "It asks you to enter details on a site that is not Royal Mail's, and you never requested tracking updates.",
+    "realWorld": {
+      "context": "Royal Mail lists this 'address incomplete' email among its scam examples and says the link points to a non-Royal Mail website.",
+      "sourceName": "Royal Mail: Spot the Scam examples",
+      "sourceUrl": "https://www.royalmail.com/help/scam-examples",
+      "artifactBasis": "paraphrased"
+    },
+    "email": {
+      "fromName": "Royal Mail Delivery",
+      "fromAddress": "noreply@rm-redelivery.xyz",
+      "to": "you@harbourlane.example",
+      "subject": "Parcel delivery unsuccessful - address incomplete",
+      "timestamp": "Tue 09:14",
+      "body": "Hello\n\nWe attempted to deliver your parcel today, but the delivery address provided was incomplete. Confirm your full delivery address and arrange re-delivery at no extra cost.\n\nConfirm address"
+    }
+  },
+  {
+    "id": "rw-email-005",
+    "format": "email",
+    "verdict": "fake",
+    "tell": "Official DVLA email comes from a .gov.uk address, and DVLA never asks for bank or payment details by email.",
+    "realWorld": {
+      "context": "The BBC quotes this wording as an example of the common fake DVLA email claiming car tax is overdue, leading to a copycat site that asks for personal and financial information.",
+      "sourceName": "BBC: DVLA Scams",
+      "sourceUrl": "https://www.bbc.com/articles/cn05np5p70yo",
+      "artifactBasis": "verbatim"
+    },
+    "email": {
+      "fromName": "DVLA",
+      "fromAddress": "noreply@dvla-vehicle-tax.support",
+      "to": "you@harbourlane.example",
+      "subject": "Vehicle Tax Status - Unpaid!",
+      "timestamp": "Tue 09:14",
+      "body": "Dear Customer\n\nYour latest vehicle tax payment failed. It appears that some of your billing details have expired. If you don't pay your vehicle tax on time you can be fined up to £1,000 or your details passed to a debt collection agency.\n\nVerify your billing details"
+    }
+  },
+  {
+    "id": "rw-email-006",
+    "format": "email",
+    "verdict": "fake",
+    "tell": "Vehicle tax refunds are issued automatically, never via an email with a link.",
+    "realWorld": {
+      "context": "DVLA says vehicle tax refunds are issued automatically and never via an email with a link; MoneyHelper describes the 'recalculated your vehicle tax' wording used in refund scams.",
+      "sourceName": "GOV.UK (DVLA): DVLA's top tips for avoiding scams",
+      "sourceUrl": "https://www.gov.uk/government/news/dvlas-top-tips-for-avoiding-scams",
+      "artifactBasis": "paraphrased"
+    },
+    "email": {
+      "fromName": "DVLA Refunds",
+      "fromAddress": "refund@dvla-taxrefund.online",
+      "to": "you@harbourlane.example",
+      "subject": "You are owed a vehicle tax refund",
+      "timestamp": "Tue 09:14",
+      "body": "Dear Motorist\n\nWe have recalculated your vehicle tax and you are owed £76.40 due to overpayment. Click the link below to claim your refund.\n\nClaim refund"
+    }
+  },
+  {
+    "id": "rw-email-007",
+    "format": "email",
+    "verdict": "fake",
+    "tell": "The address uses 'tvlicense' with an s, real TV Licensing mail comes from tvlicensing.co.uk, and genuine emails include part of your postcode or the name on the licence.",
+    "realWorld": {
+      "context": "The Guardian examined fake TV Licensing emails in December 2026 that looked professional but were addressed 'Dear Customer', lacked account details and were sent to a lookalike noreply@tvlicense.co.uk address.",
+      "sourceName": "The Guardian: 'Your TV Licence payment has failed': how to spot a fake renewal email",
+      "sourceUrl": "https://www.theguardian.com/money/2026/dec/06/your-tv-licence-payment-has-failed-the-phishing-scam-posing-as-a-renewal-email",
+      "artifactBasis": "paraphrased"
+    },
+    "email": {
+      "fromName": "TV Licensing",
+      "fromAddress": "noreply@tvlicense.co.uk",
+      "to": "you@harbourlane.example",
+      "subject": "Your TV Licence payment has failed",
+      "timestamp": "Tue 09:14",
+      "body": "Dear Customer\n\nYour most recent payment to TV Licensing has failed. Please update your card details to keep your licence valid. If you watch TV without a licence you could face prosecution or a fine of up to £1,000.\n\nUpdate payment details\n\nThis message was relayed through uk-mail-tvlicense-supports-4316734@relay.example."
+    }
+  },
+  {
+    "id": "rw-email-008",
+    "format": "email",
+    "verdict": "fake",
+    "tell": "An unexpected refund offer that asks for bank details through a link is a classic refund scam.",
+    "realWorld": {
+      "context": "Erewash Borough Council warned in 2026 of scam emails claiming residents overpaid Council Tax and asking them to click a link and enter bank details; East Devon issued a similar warning.",
+      "sourceName": "Erewash Borough Council: Scam Alert, fake council tax refund emails",
+      "sourceUrl": "https://www.erewash.gov.uk/news/2026/scam-alert-fake-council-tax-refund-emails",
+      "artifactBasis": "reconstructed"
+    },
+    "email": {
+      "fromName": "Council Tax Refunds",
+      "fromAddress": "refunds@counciltax-refund.help",
+      "to": "you@harbourlane.example",
+      "subject": "You have overpaid your Council Tax",
+      "timestamp": "Tue 09:14",
+      "body": "Dear Resident\n\nOur records show you have overpaid your Council Tax and are entitled to a refund of £112.35. Click below and enter your bank details to claim your money.\n\nClaim your refund"
+    }
+  },
+  {
+    "id": "rw-email-009",
+    "format": "email",
+    "verdict": "fake",
+    "tell": "Real Companies House emails come from an address ending .gov.uk, and a 24-hour countdown is pressure to rush you.",
+    "realWorld": {
+      "context": "Companies House lists known scam emails, including one asking you to verify your identity within 24 hours using a one-time reference number, and says real emails come from .gov.uk addresses.",
+      "sourceName": "GOV.UK (Companies House): Reporting scams pretending to be from Companies House",
+      "sourceUrl": "https://www.gov.uk/guidance/reporting-scams-pretending-to-be-from-companies-house",
+      "artifactBasis": "paraphrased"
+    },
+    "email": {
+      "fromName": "Companies House",
+      "fromAddress": "noreply@companieshouse-verify.co.uk",
+      "to": "you@harbourlane.example",
+      "subject": "Action required: verify your identity within 24 hours",
+      "timestamp": "Tue 09:14",
+      "body": "Dear Director,\n\nYou must verify your identity within 24 hours using the one-time reference number below, or your company record may be affected.\n\nReference: CH-884291\n\nVerify identity now"
+    }
+  },
+  {
+    "id": "rw-email-010",
+    "format": "email",
+    "verdict": "fake",
+    "tell": "Docusign says emails asking you to sign never contain attachments, and this sender is not on docusign.com or docusign.net.",
+    "realWorld": {
+      "context": "Unit 42 tracked a 2024 campaign against about 20,000 users in the UK and Europe that used Docusign-themed PDFs or links to steal Microsoft Azure credentials.",
+      "sourceName": "The Register: Docusign-themed phishing used to hijack Azure accounts (Unit 42)",
+      "sourceUrl": "https://www.theregister.com/2024/12/19/docusign_lure_azure_account_takeover/",
+      "artifactBasis": "reconstructed"
+    },
+    "email": {
+      "fromName": "Docusign",
+      "fromAddress": "documents@docusign-secure-docs.com",
+      "to": "you@harbourlane.example",
+      "subject": "Please review and sign: Updated agreement",
+      "timestamp": "Tue 09:14",
+      "body": "Dear Customer\n\nYou have a document waiting for your signature. Please open the attached PDF to review and sign.\n\nReview Document\n\nAttachment: Agreement_2024.pdf"
+    }
+  },
+  {
+    "id": "rw-email-011",
+    "format": "email",
+    "verdict": "fake",
+    "tell": "A voicemail that asks you to sign in to Microsoft 365 on an unfamiliar site is a credential-harvesting lure.",
+    "realWorld": {
+      "context": "Arctic Wolf Labs reported a widespread 2026 Microsoft 365 phishing campaign using voicemail-themed emails that led to adversary-in-the-middle pages capturing credentials and MFA codes, targeting payroll and finance staff.",
+      "sourceName": "The Hacker News: Microsoft 365 AitM Phishing Hijacks Accounts to Collect Payroll and Finance Emails",
+      "sourceUrl": "https://thehackernews.com/2026/08/microsoft-365-aitm-phishing-hijacks.html",
+      "artifactBasis": "reconstructed"
+    },
+    "email": {
+      "fromName": "Voicemail Service",
+      "fromAddress": "voicemail@voice-message-centre.com",
+      "to": "you@harbourlane.example",
+      "subject": "You have a new voicemail (0:38)",
+      "timestamp": "Tue 09:14",
+      "body": "Hello\n\nYou received a new voice message. Duration 00:38. To listen to the message, sign in with your Microsoft account.\n\nPlay voicemail"
+    }
+  },
+  {
+    "id": "rw-email-012",
+    "format": "email",
+    "verdict": "fake",
+    "tell": "The sender address is real, but genuine Microsoft notices from messaging.microsoft.com are DKIM-signed by notification.microsoft.com, and .htm attachments are a red flag.",
+    "realWorld": {
+      "context": "Recon InfoSec documented phishing from mid-October 2026 sent from Microsoft's real quarantine and encryption notice addresses, including fake OneDrive storage alerts, which passed SPF and DMARC because they were relayed through a Microsoft 365 tenant.",
+      "sourceName": "Recon InfoSec: Catch Phishing That Passes DMARC From Microsoft's Own Address",
+      "sourceUrl": "https://www.reconinfosec.com/articles/messaging-microsoft-com-mail-passes-dmarc/",
+      "artifactBasis": "reconstructed"
+    },
+    "email": {
+      "fromName": "Microsoft OneDrive",
+      "fromAddress": "quarantine@messaging.microsoft.com",
+      "to": "you@harbourlane.example",
+      "subject": "Your OneDrive storage is full",
+      "timestamp": "Tue 09:14",
+      "body": "Hello\n\nYour OneDrive storage is full and new files cannot be saved. Review your storage and keep your files by confirming your account.\n\nReview storage\n\nAttachment: Storage_Notice.htm"
+    }
+  },
+  {
+    "id": "rw-email-013",
+    "format": "email",
+    "verdict": "fake",
+    "tell": "PayPal always addresses you by name, never 'Dear PayPal member', and you should check the Resolution Center by logging in directly.",
+    "realWorld": {
+      "context": "PayPal lists 'Your account is about to be suspended' and generic greetings such as 'Dear user' or 'Hello PayPal member' as common signs of spoofed phishing emails.",
+      "sourceName": "PayPal: How do I spot a fake, fraudulent, or phishing PayPal email or website?",
+      "sourceUrl": "https://www.paypal.com/us/cshelp/article/how-do-i-spot-a-fake-fraudulent-or-phishing-paypal-email-or-website-help164",
+      "artifactBasis": "paraphrased"
+    },
+    "email": {
+      "fromName": "PayPal Service",
+      "fromAddress": "service@paypal-account-review.com",
+      "to": "you@harbourlane.example",
+      "subject": "Your account is about to be suspended",
+      "timestamp": "Tue 09:14",
+      "body": "Dear PayPal member\n\nWe noticed unusual activity. Your account will be suspended unless you confirm your details immediately.\n\nConfirm your account"
+    }
+  },
+  {
+    "id": "rw-email-014",
+    "format": "email",
+    "verdict": "real",
+    "tell": "It comes from hmrc.gov.uk, only tells you something is ready to view, and never asks for personal or financial information.",
+    "realWorld": {
+      "context": "HMRC lists this email among genuine contacts: the Self Assessment team emails some customers to say their Annual Tax Summary is available, and these emails never ask for personal or financial information.",
+      "sourceName": "GOV.UK (HMRC): Check if an email you've received from HMRC is genuine",
+      "sourceUrl": "https://www.gov.uk/guidance/check-if-an-email-youve-received-from-hmrc-is-genuine",
+      "artifactBasis": "paraphrased"
+    },
+    "email": {
+      "fromName": "HMRC",
+      "fromAddress": "no-reply@hmrc.gov.uk",
+      "to": "you@harbourlane.example",
+      "subject": "Your Annual Tax Summary is ready",
+      "timestamp": "Tue 09:14",
+      "body": "Dear Customer\n\nYour Annual Tax Summary is now available to view in your personal tax account. It shows the tax you paid and how it was spent. Sign in to your account to view it."
+    }
+  },
+  {
+    "id": "rw-email-015",
+    "format": "email",
+    "verdict": "real",
+    "tell": "A refund email can be genuine, but this one asks for nothing and contains no links, unlike refund scams.",
+    "realWorld": {
+      "context": "HMRC says it may email saying you are due a P800 tax refund if it sent a letter and had no response, and that email will not ask for personal or financial information or provide any links.",
+      "sourceName": "GOV.UK (HMRC): Check if an email you've received from HMRC is genuine",
+      "sourceUrl": "https://www.gov.uk/guidance/check-if-an-email-youve-received-from-hmrc-is-genuine",
+      "artifactBasis": "reconstructed"
+    },
+    "email": {
+      "fromName": "HMRC",
+      "fromAddress": "no-reply@hmrc.gov.uk",
+      "to": "you@harbourlane.example",
+      "subject": "You may be due a tax refund",
+      "timestamp": "Tue 09:14",
+      "body": "Dear Customer\n\nWe recently sent you a letter about a tax refund (P800) and have not yet had a response. Please follow the instructions in that letter to claim your refund."
+    }
+  },
+  {
+    "id": "rw-email-016",
+    "format": "email",
+    "verdict": "real",
+    "tell": "It comes from donotreply@tvlicensing.co.uk, uses your title and surname, and shows only part of your postcode.",
+    "realWorld": {
+      "context": "TV Licensing explains that its real emails come from addresses such as donotreply@tvlicensing.co.uk, include part of your postcode, and address you by last name and title.",
+      "sourceName": "TV Licensing: How to spot and report TV Licence scams",
+      "sourceUrl": "https://www.tvlicensing.co.uk/scams",
+      "artifactBasis": "reconstructed"
+    },
+    "email": {
+      "fromName": "TV Licensing",
+      "fromAddress": "donotreply@tvlicensing.co.uk",
+      "to": "you@harbourlane.example",
+      "subject": "Your TV Licence",
+      "timestamp": "Tue 09:14",
+      "body": "Dear Mr Hale,\n\nYour TV Licence for the address ending 4QT is due for renewal. You can view your licence and payment plan by signing in to your account."
+    }
+  },
+  {
+    "id": "rw-email-017",
+    "format": "email",
+    "verdict": "real",
+    "tell": "A genuine Apple receipt includes your current billing address, which scammers are unlikely to have, and never asks for card details by email.",
+    "realWorld": {
+      "context": "Apple says genuine App Store and iTunes receipts include your current billing address, and purchase emails never ask for details such as your full card number or CCV over email.",
+      "sourceName": "Apple Support: Identify legitimate emails from the App Store or iTunes Store",
+      "sourceUrl": "https://support.apple.com/en-us/102406",
+      "artifactBasis": "reconstructed"
+    },
+    "email": {
+      "fromName": "Apple",
+      "fromAddress": "no_reply@email.apple.com",
+      "to": "you@harbourlane.example",
+      "subject": "Your receipt from Apple",
+      "timestamp": "Tue 09:14",
+      "body": "Dear Alex,\n\nThank you for your purchase.\nOrder ID: ML4K2Q9\nBilled to: 14 Harbour Street\nItem: Cloud storage, 50 GB\nTotal: £4.99"
+    }
+  },
+  {
+    "id": "rw-invoice-001",
+    "format": "invoice",
+    "verdict": "fake",
+    "tell": "Any change of bank details announced by email should be checked by phoning the supplier on a number you already have.",
+    "realWorld": {
+      "context": "Bank Safe Online describes invoice fraud where criminals compromise a business email account and send a note saying 'our bank details have changed' or 'our usual account is being audited'; UK Finance counted 2,305 invoice and mandate scams in 2025.",
+      "sourceName": "Bank Safe Online (Take Five): Paying an invoice? Check the bank details first",
+      "sourceUrl": "https://www.banksafeonline.org.uk/guides/invoice-bank-details-scams",
+      "artifactBasis": "reconstructed"
+    },
+    "invoice": {
+      "vendor": "Northline Supplies Ltd",
+      "vendorMeta": "Invoice",
+      "invoiceNumber": "INV-20418",
+      "issueDate": "12 Dec 2026",
+      "dueDate": "On receipt",
+      "billTo": "Harbour Lane Ltd",
+      "lines": [
+        {
+          "description": "Monthly supply contract",
+          "qty": 1,
+          "unitPrice": "£3,240.00",
+          "amount": "£3,240.00"
+        }
+      ],
+      "subtotal": "£3,240.00",
+      "vat": "Not stated",
+      "total": "£3,240.00",
+      "paymentNote": "Please note our bank details have changed. Our usual account is being audited, please use the new account below. Account name differs from the supplier.",
+      "bankName": "Westbridge Clearing",
+      "sortCode": "04-18-62",
+      "accountNumber": "71482910"
+    }
+  },
+  {
+    "id": "rw-invoice-002",
+    "format": "invoice",
+    "verdict": "fake",
+    "tell": "The email came from the solicitor's genuine address, so only a phone check on a known number reveals the changed bank details.",
+    "realWorld": {
+      "context": "Scamwatch describes a couple who lost more than $800,000 to a scammer posing as their solicitor during a property settlement; the email came from the solicitor's legitimate address but carried wrong bank details.",
+      "sourceName": "Scamwatch (Australia): Scam alert, fake business invoice scams",
+      "sourceUrl": "https://www.scamwatch.gov.au/about-us/news-and-alerts/scam-alert-fake-business-invoice-scams",
+      "artifactBasis": "reconstructed"
+    },
+    "invoice": {
+      "vendor": "Fieldnote Conveyancing",
+      "vendorMeta": "Invoice",
+      "invoiceNumber": "COMPLETION-SETTLEMENT",
+      "issueDate": "12 Dec 2026",
+      "dueDate": "Before completion",
+      "billTo": "The buyer",
+      "lines": [
+        {
+          "description": "Balance to complete property purchase",
+          "qty": 1,
+          "unitPrice": "£812,400.00",
+          "amount": "£812,400.00"
+        }
+      ],
+      "subtotal": "£812,400.00",
+      "vat": "Not stated",
+      "total": "£812,400.00",
+      "paymentNote": "Please transfer the completion funds using the details below before completion.",
+      "bankName": "Westbridge Clearing",
+      "sortCode": "04-22-19",
+      "accountNumber": "88021467"
+    }
+  },
+  {
+    "id": "rw-invoice-003",
+    "format": "invoice",
+    "verdict": "fake",
+    "tell": "The message fails SPF, DKIM and DMARC, and the 'PLEASE REVIEW' button opens a fake Microsoft 365 login rather than an invoice.",
+    "realWorld": {
+      "context": "Barracuda warned in December 2026 of fake invoice emails spoofing system@sent-via.netsuite.com that copied Barracuda billing details and led to a credential-harvesting Microsoft 365 page.",
+      "sourceName": "Barracuda: Phishing Campaign Impersonating Barracuda Invoice Emails",
+      "sourceUrl": "https://trust.barracuda.com/security/phishing-campaign-impersonating-barracuda-invoice-emails",
+      "artifactBasis": "reconstructed"
+    },
+    "invoice": {
+      "vendor": "Barracuda Networks",
+      "vendorMeta": "Billing · system@sent-via.netsuite.com",
+      "invoiceNumber": "BN-88341",
+      "issueDate": "12 Dec 2026",
+      "dueDate": "On receipt",
+      "billTo": "Harbour Lane Ltd",
+      "lines": [
+        {
+          "description": "Subscription invoice",
+          "qty": 1,
+          "unitPrice": "£1,186.00",
+          "amount": "£1,186.00"
+        }
+      ],
+      "subtotal": "£1,186.00",
+      "vat": "Not stated",
+      "total": "£1,186.00",
+      "paymentNote": "Your subscription invoice is ready. Select PLEASE REVIEW to open the document and settle the outstanding balance."
+    }
+  },
+  {
+    "id": "rw-invoice-004",
+    "format": "invoice",
+    "verdict": "fake",
+    "tell": "There is no charge; the invoice exists only to get you to phone a fake support agent.",
+    "realWorld": {
+      "context": "Malwarebytes found a fake-invoice campaign still being built in 2026, impersonating PayPal, Amazon and Geek Squad, using lines like 'Your subscription renewed for $349' and a callback number.",
+      "sourceName": "Malwarebytes: We found this fake-invoice campaign while scammers were still building it",
+      "sourceUrl": "https://www.malwarebytes.com/blog/threat-intel/2026/06/we-found-this-fake-invoice-campaign-while-scammers-were-still-building-it",
+      "artifactBasis": "paraphrased"
+    },
+    "invoice": {
+      "vendor": "Geek Squad",
+      "vendorMeta": "Payment notice via PayPal",
+      "invoiceNumber": "GS-449201",
+      "issueDate": "12 Dec 2026",
+      "dueDate": "On receipt",
+      "billTo": "The account holder",
+      "lines": [
+        {
+          "description": "Subscription renewal",
+          "qty": 1,
+          "unitPrice": "$349.00",
+          "amount": "$349.00"
+        }
+      ],
+      "subtotal": "$349.00",
+      "vat": "Not stated",
+      "total": "$349.00",
+      "paymentNote": "If you did not authorise this charge, call 0800 441 2290 within 12 hours to cancel."
+    }
+  },
+  {
+    "id": "rw-invoice-005",
+    "format": "invoice",
+    "verdict": "fake",
+    "tell": "It pairs an account activation with a purchase you never made and pushes you to phone a number, rather than checking PayPal directly.",
+    "realWorld": {
+      "context": "Docusign warned in August 2026 of phishing that abused its platform to send branded account activation emails combined with fake billing notifications such as unauthorised PayPal charges and fraudulent support numbers.",
+      "sourceName": "Docusign: Fraud Alert, Phishing Scams Exploiting Account Activation & Billing Notifications",
+      "sourceUrl": "https://www.docusign.com/trust/alerts/fraud-alert-phishing-scams-exploiting-account-activation-and-billing-notifications",
+      "artifactBasis": "paraphrased"
+    },
+    "invoice": {
+      "vendor": "Docusign",
+      "vendorMeta": "Account Activation",
+      "invoiceNumber": "DS-ACT-2044",
+      "issueDate": "12 Dec 2026",
+      "dueDate": "On receipt",
+      "billTo": "The account holder",
+      "lines": [
+        {
+          "description": "Unexpected purchase via PayPal",
+          "qty": 1,
+          "unitPrice": "$286.40",
+          "amount": "$286.40"
+        }
+      ],
+      "subtotal": "$286.40",
+      "vat": "Not stated",
+      "total": "$286.40",
+      "paymentNote": "Subject: Account Activation. An unexpected purchase via PayPal is listed below. If you did not make this purchase, call support to dispute the charge."
+    }
+  },
+  {
+    "id": "rw-invoice-006",
+    "format": "invoice",
+    "verdict": "fake",
+    "tell": "The service is free or far cheaper directly from Companies House on GOV.UK, and the small print may say the sender is not affiliated with government.",
+    "realWorld": {
+      "context": "Companies House and the IPO warned in May 2026 about unsolicited invoices asking for inflated payment to set up or verify a Companies House account or to renew a trade mark.",
+      "sourceName": "GOV.UK (Companies House and IPO): warning about unsolicited payment requests",
+      "sourceUrl": "https://www.gov.uk/government/news/companies-house-and-intellectual-property-office-ipo-join-forces-to-warn-about-unsolicited-payment-requests",
+      "artifactBasis": "reconstructed"
+    },
+    "invoice": {
+      "vendor": "Register Filing Services Ltd",
+      "vendorMeta": "Company filing services",
+      "invoiceNumber": "RFS-1182",
+      "issueDate": "12 Dec 2026",
+      "dueDate": "On receipt",
+      "billTo": "Harbour Lane Ltd, registered office",
+      "lines": [
+        {
+          "description": "Set up / claim your Companies House online account",
+          "qty": 1,
+          "unitPrice": "£185.00",
+          "amount": "£185.00"
+        }
+      ],
+      "subtotal": "£185.00",
+      "vat": "Not stated",
+      "total": "£185.00",
+      "paymentNote": "Please pay Register Filing Services Ltd to set up or claim your Companies House online account. Payment is due on receipt."
+    }
+  },
+  {
+    "id": "rw-invoice-007",
+    "format": "invoice",
+    "verdict": "fake",
+    "tell": "It sells a 'notification service', not a renewal, comes from a company you never registered with, and arrived a month or two before the real renewal.",
+    "realWorld": {
+      "context": "SLT Media reported in November 2026 that a client paid £184 after an IDM UK renewal reminder that was actually for a domain renewal notification service.",
+      "sourceName": "SLT Media: Domain renewal scam warning, a business owner paid £184 for a service they didn't need",
+      "sourceUrl": "https://sltmedia.com/domain-renewal-scam-warning-a-business-owner-paid-184-for-a-service-they-didnt-need/",
+      "artifactBasis": "paraphrased"
+    },
+    "invoice": {
+      "vendor": "IDM UK",
+      "vendorMeta": "Invoice",
+      "invoiceNumber": "IDM-22918",
+      "issueDate": "12 Dec 2026",
+      "dueDate": "Before the printed deadline",
+      "billTo": "Harbour Lane Ltd",
+      "lines": [
+        {
+          "description": "Domain renewal notification service for harbourlane.co.uk",
+          "qty": 1,
+          "unitPrice": "£184.00",
+          "amount": "£184.00"
+        }
+      ],
+      "subtotal": "£184.00",
+      "vat": "Not stated",
+      "total": "£184.00",
+      "paymentNote": "Domain renewal notification service for harbourlane.co.uk. Payment is due before the printed deadline. If payment is not received, the notification service will be deactivated."
+    }
+  },
+  {
+    "id": "rw-invoice-008",
+    "format": "invoice",
+    "verdict": "fake",
+    "tell": "The footer says it is an offer for notifications and that IDM UK is not the registrar; a normal .co.uk renewal costs far less.",
+    "realWorld": {
+      "context": "HostBible summarises a July 2026 Pro-Networks write-up of IDM UK emails asking £86 for a 'domain renewal notification' service, with five days to cancel.",
+      "sourceName": "HostBible: Misleading .co.uk Renewal Emails and Letters: What to Check",
+      "sourceUrl": "https://hostbible.com/gb/guides/uk-domain-renewal-scam-emails-idm-uk-nominet/",
+      "artifactBasis": "paraphrased"
+    },
+    "invoice": {
+      "vendor": "IDM UK",
+      "vendorMeta": "idmuk.net",
+      "invoiceNumber": "IDM-86014",
+      "issueDate": "12 Dec 2026",
+      "dueDate": "Within 5 days",
+      "billTo": "Harbour Lane Ltd",
+      "lines": [
+        {
+          "description": "Domain renewal notifications for harbourlane.co.uk",
+          "qty": 1,
+          "unitPrice": "£86.00",
+          "amount": "£86.00"
+        }
+      ],
+      "subtotal": "£86.00",
+      "vat": "Not stated",
+      "total": "£86.00",
+      "paymentNote": "Domain renewal notifications for harbourlane.co.uk. You have five days to reply and cancel, otherwise this will be treated as accepting the service. Payment is to IDM UK."
+    }
+  },
+  {
+    "id": "rw-invoice-009",
+    "format": "invoice",
+    "verdict": "fake",
+    "tell": "ICANN does not process domain registrations or collect fees from registrants directly.",
+    "realWorld": {
+      "context": "ICANN alerted registrants to phishing emails using its branding and logo that led to a fake renewal site capturing card and personal details.",
+      "sourceName": "ICANN: Alert on Domain Name Renewal Phishing Scam",
+      "sourceUrl": "https://newgtlds.icann.org/en/announcements-and-media/announcement-29sep14-en",
+      "artifactBasis": "reconstructed"
+    },
+    "invoice": {
+      "vendor": "ICANN",
+      "vendorMeta": "Domain registration renewal",
+      "invoiceNumber": "ICANN-REN-19",
+      "issueDate": "12 Dec 2026",
+      "dueDate": "On receipt",
+      "billTo": "Harbour Lane Ltd",
+      "lines": [
+        {
+          "description": "Domain registration renewal",
+          "qty": 1,
+          "unitPrice": "£29.99",
+          "amount": "£29.99"
+        }
+      ],
+      "subtotal": "£29.99",
+      "vat": "Not stated",
+      "total": "£29.99",
+      "paymentNote": "Your domain registration is due for renewal. Pay using the renewal link in this notice to keep the domain active."
+    }
+  },
+  {
+    "id": "rw-invoice-010",
+    "format": "invoice",
+    "verdict": "real",
+    "tell": "The bank details match earlier invoices and what was agreed, there is no urgency, and the sender address matches previous emails.",
+    "realWorld": {
+      "context": "Bank Safe Online advises agreeing bank details at the start of a job and treating any later change as suspicious, so unchanged details that match previous invoices are the normal pattern.",
+      "sourceName": "Bank Safe Online (Take Five): Paying an invoice? Check the bank details first",
+      "sourceUrl": "https://www.banksafeonline.org.uk/guides/invoice-bank-details-scams",
+      "artifactBasis": "reconstructed"
+    },
+    "invoice": {
+      "vendor": "Northline Supplies Ltd",
+      "vendorMeta": "Invoice",
+      "invoiceNumber": "INV-20417",
+      "issueDate": "12 Dec 2026",
+      "dueDate": "30 days",
+      "billTo": "Harbour Lane Ltd",
+      "lines": [
+        {
+          "description": "Monthly supply contract",
+          "qty": 1,
+          "unitPrice": "£3,240.00",
+          "amount": "£3,240.00"
+        }
+      ],
+      "subtotal": "£3,240.00",
+      "vat": "Not stated",
+      "total": "£3,240.00",
+      "paymentNote": "Payment due in 30 days. Bank details are the same as on previous invoices and as agreed at the start.",
+      "bankName": "Northline Bank",
+      "sortCode": "20-41-08",
+      "accountNumber": "44182910"
+    }
+  },
+  {
+    "id": "rw-invoice-011",
+    "format": "invoice",
+    "verdict": "real",
+    "tell": "It is a real invoice from your real registrar, but for a domain you may not have asked for, so check exactly what is being sold.",
+    "realWorld": {
+      "context": "HostBible notes that in 2019 The Register reported 123-Reg and Namesco had added matching .uk domains to .co.uk customers' accounts and later invoiced around £11.99 for renewals some said they never ordered.",
+      "sourceName": "HostBible: Misleading .co.uk Renewal Emails and Letters: What to Check",
+      "sourceUrl": "https://hostbible.com/gb/guides/uk-domain-renewal-scam-emails-idm-uk-nominet/",
+      "artifactBasis": "reconstructed"
+    },
+    "invoice": {
+      "vendor": "123-Reg",
+      "vendorMeta": "Registrar account",
+      "invoiceNumber": "123R-UK-4418",
+      "issueDate": "12 Dec 2026",
+      "dueDate": "On receipt",
+      "billTo": "Harbour Lane Ltd",
+      "lines": [
+        {
+          "description": "Renewal of matching .uk domain",
+          "qty": 1,
+          "unitPrice": "£11.99",
+          "amount": "£11.99"
+        }
+      ],
+      "subtotal": "£11.99",
+      "vat": "Not stated",
+      "total": "£11.99",
+      "paymentNote": "Renewal of your matching .uk domain. Pay through your 123-Reg account."
+    }
+  },
+  {
+    "id": "rw-invoice-012",
+    "format": "invoice",
+    "verdict": "real",
+    "tell": "A real renewal notice comes from the company you pay, shows the real expiry date and renews the exact domain.",
+    "realWorld": {
+      "context": "HostBible explains how to check a renewal notice: log in to your registrar directly and compare sender, expiry date, price and the exact domain.",
+      "sourceName": "HostBible: Misleading .co.uk Renewal Emails and Letters: What to Check",
+      "sourceUrl": "https://hostbible.com/gb/guides/uk-domain-renewal-scam-emails-idm-uk-nominet/",
+      "artifactBasis": "reconstructed"
+    },
+    "invoice": {
+      "vendor": "Northline Domains",
+      "vendorMeta": "Your registrar",
+      "invoiceNumber": "ND-EXP-9021",
+      "issueDate": "12 Dec 2026",
+      "dueDate": "14 Jan 2027",
+      "billTo": "Harbour Lane Ltd",
+      "lines": [
+        {
+          "description": "Renewal of harbourlane.co.uk",
+          "qty": 1,
+          "unitPrice": "£12.99",
+          "amount": "£12.99"
+        }
+      ],
+      "subtotal": "£12.99",
+      "vat": "Not stated",
+      "total": "£12.99",
+      "paymentNote": "Your domain harbourlane.co.uk expires on 14 January 2027. Renew through your registrar account to keep it active."
+    }
+  },
+  {
+    "id": "rw-oauth-001",
+    "format": "oauth",
+    "verdict": "fake",
+    "tell": "A productivity-sounding name from an unverified publisher asking to read mail and keep offline access is a classic consent phishing pattern.",
+    "realWorld": {
+      "context": "Microsoft Threat Intelligence said attackers register apps with names like 'Enable4Calc', 'SettingsEnabler' or 'Settings4Enabler' that resemble legitimate business integrations, then send OAuth links by email.",
+      "sourceName": "Microsoft Threat Intelligence: Microsoft delivers comprehensive solution to battle rise in consent phishing emails",
+      "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2021/07/14/microsoft-delivers-comprehensive-solution-to-battle-rise-in-consent-phishing-emails/",
+      "artifactBasis": "reconstructed"
+    },
+    "oauth": {
+      "appName": "SettingsEnabler",
+      "publisher": "Unverified publisher",
+      "verified": false,
+      "account": "you@harbourlane.example",
+      "purpose": "SettingsEnabler wants to access your account",
+      "scopes": [
+        "Read your mail",
+        "Read and write access to your files",
+        "Maintain access to data you have given it access to"
+      ]
+    }
+  },
+  {
+    "id": "rw-oauth-002",
+    "format": "oauth",
+    "verdict": "fake",
+    "tell": "The sign-in page is the real Microsoft one, but the app behind it is unknown and asks for ongoing access to mail and files.",
+    "realWorld": {
+      "context": "Microsoft described a consent phishing case study where an email impersonating a business growth solutions company urged users to review and sign a document, with a 'Review Doc(s) & Sign' link pointing to an OAuth URL on login.microsoftonline.com.",
+      "sourceName": "Microsoft Threat Intelligence: Microsoft delivers comprehensive solution to battle rise in consent phishing emails",
+      "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2021/07/14/microsoft-delivers-comprehensive-solution-to-battle-rise-in-consent-phishing-emails/",
+      "artifactBasis": "reconstructed"
+    },
+    "oauth": {
+      "appName": "GrowthDocs Review",
+      "publisher": "Unverified publisher",
+      "verified": false,
+      "account": "you@harbourlane.example",
+      "purpose": "GrowthDocs Review wants to access your account",
+      "scopes": [
+        "Read your mail",
+        "Access your files",
+        "Maintain access to data you have given it access to"
+      ]
+    }
+  },
+  {
+    "id": "rw-oauth-003",
+    "format": "oauth",
+    "verdict": "fake",
+    "tell": "The scopes look harmless, but the app redirects to a fake Microsoft login whatever you click, and its reply URL is on pages.dev.",
+    "realWorld": {
+      "context": "Proofpoint saw a March 2025 campaign impersonating ILSMart where a Microsoft OAuth page for an app named 'iLSMART' requested basic profile and offline access, then redirected to an adversary-in-the-middle phishing page.",
+      "sourceName": "Proofpoint: Microsoft OAuth App Impersonation Campaign Leads to MFA Phishing",
+      "sourceUrl": "https://www.proofpoint.com/us/blog/threat-insight/microsoft-oauth-app-impersonation-campaign-leads-mfa-phishing",
+      "artifactBasis": "paraphrased"
+    },
+    "oauth": {
+      "appName": "iLSMART",
+      "publisher": "Unverified publisher (app website chrnobinson.com)",
+      "verified": false,
+      "account": "you@harbourlane.example",
+      "purpose": "iLSMART wants to access your account",
+      "scopes": [
+        "View your basic profile",
+        "Maintain access to data you have given it access to"
+      ]
+    }
+  },
+  {
+    "id": "rw-oauth-004",
+    "format": "oauth",
+    "verdict": "fake",
+    "tell": "A consent step for a document or Adobe-branded app that leads to a login page afterwards is being used as a gateway, not for consent.",
+    "realWorld": {
+      "context": "Proofpoint reported a June 2025 campaign impersonating Adobe that routed through an OAuth redirector app on Azure with scopes openid, email and profile before a counterfeit Microsoft login page.",
+      "sourceName": "Proofpoint: Microsoft OAuth App Impersonation Campaign Leads to MFA Phishing",
+      "sourceUrl": "https://www.proofpoint.com/us/blog/threat-insight/microsoft-oauth-app-impersonation-campaign-leads-mfa-phishing",
+      "artifactBasis": "paraphrased"
+    },
+    "oauth": {
+      "appName": "Adobe Document Cloud",
+      "publisher": "Unverified publisher",
+      "verified": false,
+      "account": "you@harbourlane.example",
+      "purpose": "Adobe Document Cloud wants to access your account",
+      "scopes": [
+        "Sign you in (openid)",
+        "View your email address",
+        "View your basic profile"
+      ]
+    }
+  },
+  {
+    "id": "rw-oauth-005",
+    "format": "oauth",
+    "verdict": "fake",
+    "tell": "A 'privacy policy' app asking for rights to publish your Chrome Web Store extensions is unrelated to what it claims to do.",
+    "realWorld": {
+      "context": "Zscaler (Red Canary) described a supply chain attack, beginning in late 2024, where developers were lured to a real Google login that requested authorisation for a malicious app called 'Privacy Policy Extension' with Chrome Web Store API permissions, affecting more than 2.6 million users.",
+      "sourceName": "Zscaler (Red Canary): Breaking down a supply chain attack leveraging a malicious Google Workspace OAuth app",
+      "sourceUrl": "https://www.zscaler.com/blogs/cybersecurity-best-practices/google-workspace-oauth-attack",
+      "artifactBasis": "paraphrased"
+    },
+    "oauth": {
+      "appName": "Privacy Policy Extension",
+      "publisher": "Unknown / unverified app",
+      "verified": false,
+      "account": "you@harbourlane.example",
+      "purpose": "Privacy Policy Extension wants to access your Google Account",
+      "scopes": [
+        "Sign you in with your Google account",
+        "See, edit, update, or publish your Chrome Web Store extensions, themes, apps and licences"
+      ]
+    }
+  },
+  {
+    "id": "rw-oauth-006",
+    "format": "oauth",
+    "verdict": "fake",
+    "tell": "The Google login is genuine, but you reached it from a file-sharing page on an unknown domain and the app is an unverified cloud project.",
+    "realWorld": {
+      "context": "Material Security summarised Google Threat Intelligence Group research on suspected Russian cluster UNC5976, which used fake file-sharing pages and a legitimate 'Sign in with Google' flow to harvest tokens.",
+      "sourceName": "Material Security: When a Demo Becomes a Real Attack: OAuth Abuse Against Google Workspace",
+      "sourceUrl": "https://material.security/resources/when-a-demo-becomes-a-real-attack-oauth-abuse-against-google-workspace",
+      "artifactBasis": "reconstructed"
+    },
+    "oauth": {
+      "appName": "DriveShare Viewer",
+      "publisher": "Unverified app on verify-drive.com",
+      "verified": false,
+      "account": "you@harbourlane.example",
+      "purpose": "DriveShare Viewer wants to access your Google Account",
+      "scopes": [
+        "See your primary Google Account email address",
+        "See your personal info, including any personal info you have made publicly available",
+        "Associate you with your personal info on Google"
+      ]
+    }
+  },
+  {
+    "id": "rw-oauth-007",
+    "format": "oauth",
+    "verdict": "fake",
+    "tell": "An organisation-branded page that sends you through Google sign-in into an unverified cloud project is harvesting your token.",
+    "realWorld": {
+      "context": "Material Security notes GTIG documented cluster UNC7005 spoofing the Finnish Operations Center to target the European defence industry with a 'Sign in with Google' redirect into an attacker-controlled, unverified cloud project.",
+      "sourceName": "Material Security: When a Demo Becomes a Real Attack: OAuth Abuse Against Google Workspace",
+      "sourceUrl": "https://material.security/resources/when-a-demo-becomes-a-real-attack-oauth-abuse-against-google-workspace",
+      "artifactBasis": "reconstructed"
+    },
+    "oauth": {
+      "appName": "Operations Center Portal",
+      "publisher": "Unverified app",
+      "verified": false,
+      "account": "you@harbourlane.example",
+      "purpose": "Operations Center Portal wants to access your Google Account",
+      "scopes": [
+        "See your primary Google Account email address",
+        "See your personal info, including any personal info you have made publicly available",
+        "Associate you with your personal info on Google"
+      ]
+    }
+  },
+  {
+    "id": "rw-oauth-008",
+    "format": "oauth",
+    "verdict": "fake",
+    "tell": "The request arrives from an unknown contact on a messaging app, and approving it gives persistent access that a password change will not remove.",
+    "realWorld": {
+      "context": "The FBI IC3 warned in September 2026 that actors impersonating officials, media and public figures on messaging apps were sending links to malicious apps posing as file sharing services to gain consent-based access.",
+      "sourceName": "FBI IC3: Malicious Cyber Actors Gain Access to Victim Accounts Through Consent Phishing (PSA I-090126-PSA)",
+      "sourceUrl": "https://www.fbi.gov/investigate/cyber/alerts/2026/malicious-cyber-actors-gain-access-to-victim-accounts-through-consent-phishing",
+      "artifactBasis": "reconstructed"
+    },
+    "oauth": {
+      "appName": "SecureFile Share",
+      "publisher": "Unknown publisher",
+      "verified": false,
+      "account": "you@harbourlane.example",
+      "purpose": "SecureFile Share wants to access your account",
+      "scopes": [
+        "Sign you in",
+        "Read files shared with this app",
+        "Maintain access to data you have given it access to"
+      ]
+    }
+  },
+  {
+    "id": "rw-oauth-009",
+    "format": "oauth",
+    "verdict": "fake",
+    "tell": "Broad read and write permissions to mail and files for a non-Microsoft app nobody recognises are a sign of an illicit consent grant.",
+    "realWorld": {
+      "context": "Microsoft's guidance on illicit consent grants says attackers register apps requesting access to email or documents and trick users into consenting; it advises reviewing non-Microsoft apps holding wide 'AllPrincipals' or read/write permissions.",
+      "sourceName": "Microsoft Learn: Detect and remediate illicit consent grants in Microsoft 365",
+      "sourceUrl": "https://learn.microsoft.com/en-us/defender-office-365/detect-and-remediate-illicit-consent-grants",
+      "artifactBasis": "reconstructed"
+    },
+    "oauth": {
+      "appName": "MailSync Helper",
+      "publisher": "Unverified publisher",
+      "verified": false,
+      "account": "you@harbourlane.example",
+      "purpose": "MailSync Helper wants to access your organisation account",
+      "scopes": [
+        "Read and write mail in all mailboxes (application permission)",
+        "Read all files"
+      ]
+    }
+  },
+  {
+    "id": "rw-oauth-010",
+    "format": "oauth",
+    "verdict": "real",
+    "tell": "It only asks for basic sign-in details, with no access to mail, files or contacts.",
+    "realWorld": {
+      "context": "Google explains that apps requesting only sign-in scopes (email, profile and openid) share basic identity information such as name, email address and profile photo.",
+      "sourceName": "Google for Developers: How to handle granular permissions",
+      "sourceUrl": "https://developers.google.com/identity/protocols/oauth2/resources/granular-permissions",
+      "artifactBasis": "reconstructed"
+    },
+    "oauth": {
+      "appName": "Northline Analytics",
+      "publisher": "Northline Analytics",
+      "verified": true,
+      "account": "you@harbourlane.example",
+      "purpose": "Northline Analytics wants to access your Google Account",
+      "scopes": [
+        "See your name and profile picture (profile)",
+        "See your email address (email)",
+        "Associate you with your personal info on Google (openid)"
+      ]
+    }
+  },
+  {
+    "id": "rw-oauth-011",
+    "format": "oauth",
+    "verdict": "real",
+    "tell": "The blue verified badge shows Microsoft has verified the publisher, and the scopes match what the app needs, though you should still read them.",
+    "realWorld": {
+      "context": "Microsoft says a blue verified badge appears in the consent prompt when an app's publisher has been verified, helping users identify apps from developers they trust.",
+      "sourceName": "Microsoft Learn: Publisher verification overview",
+      "sourceUrl": "https://learn.microsoft.com/en-us/entra/identity-platform/publisher-verification-overview",
+      "artifactBasis": "reconstructed"
+    },
+    "oauth": {
+      "appName": "Harbour Lane Calendar",
+      "publisher": "Harbour Lane IT",
+      "verified": true,
+      "account": "you@harbourlane.example",
+      "purpose": "Harbour Lane Calendar wants to access your account",
+      "scopes": [
+        "Sign you in and read your profile",
+        "Read your calendar"
+      ]
+    }
+  },
+  {
+    "id": "rw-oauth-012",
+    "format": "oauth",
+    "verdict": "real",
+    "tell": "The app is one you installed, each permission is listed separately with a tick box, and you can approve only what you need.",
+    "realWorld": {
+      "context": "Google documents granular permission consent screens that let users grant, for example, Calendar access but not Gmail when an app requests more than one non-sign-in scope.",
+      "sourceName": "Google for Developers: How to handle granular permissions",
+      "sourceUrl": "https://developers.google.com/identity/protocols/oauth2/resources/granular-permissions",
+      "artifactBasis": "paraphrased"
+    },
+    "oauth": {
+      "appName": "Fieldnote Workspace",
+      "publisher": "Fieldnote Labs",
+      "verified": true,
+      "account": "you@harbourlane.example",
+      "purpose": "Fieldnote Workspace wants to access your Google Account",
+      "scopes": [
+        "Read your Gmail messages",
+        "See and edit your Google Calendar"
+      ]
+    }
+  },
+  {
+    "id": "rw-linkedin-001",
+    "format": "linkedin",
+    "verdict": "fake",
+    "tell": "A melodramatic one-week-old anecdote, repeated single words for drama, a tidy empowerment moral and a pile of hashtags.",
+    "realWorld": {
+      "context": "Business Insider's Katie Notopoulos generated a LinkedIn post with the Cringebot3000 tool in 2026 and reported it outperformed her usual posts, with 96% of viewers outside her network.",
+      "sourceName": "Business Insider: Cringebot3000 Helps You Post AI Slop to LinkedIn. Sadly, It Worked.",
+      "sourceUrl": "https://www.businessinsider.com/cringebot3000-ai-slop-linkedin-post-engagement-2026-8",
+      "artifactBasis": "verbatim"
+    },
+    "linkedin": {
+      "author": "Alex Hart",
+      "role": "Senior correspondent",
+      "connection": "2nd",
+      "timeAgo": "1d",
+      "body": "Okay so I need to tell you all something that happened to me last Tuesday that I am still not fully recovered from. I was pitching a story to my editor about AI writing tools replacing journalists, and I accidentally sent the draft that my AI assistant had written ABOUT ME to the entire newsroom listserv. The AI had described me as \"a mid-level content facilitator with moderate narrative instincts.\" Moderate. Narrative. Instincts.\n\nThe AI called me moderate. The sisterhood said: absolutely not.\n\n#WomenInJournalism #AIInJournalism #GlassCeilingSmashed #SisterhoodIsPowerful #cringebot3000",
+      "reactions": 1840,
+      "comments": 96
+    }
+  },
+  {
+    "id": "rw-linkedin-002",
+    "format": "linkedin",
+    "verdict": "fake",
+    "tell": "Template contrarian opener, every sentence on its own line, 'It's not about X, it's about Y', and 'Let that sink in'.",
+    "realWorld": {
+      "context": "An informal analysis of 500 AI-flagged LinkedIn posts reported that 82% opened with one of three templates (contrarian hook, humble-brag confession, single-line shock), 91% put each sentence on its own line, and phrases like 'Here's the thing' and 'Let that sink in' appeared far more often than in normal writing.",
+      "sourceName": "DEV Community (Adrian Vega): I Analyzed 500 AI-Generated LinkedIn Posts",
+      "sourceUrl": "https://dev.to/adrianvegaresearch/i-analyzed-500-ai-generated-linkedin-posts-heres-what-they-all-have-in-common-2h36",
+      "artifactBasis": "reconstructed"
+    },
+    "linkedin": {
+      "author": "Morgan Ellis",
+      "role": "Founder | Growth",
+      "connection": "2nd",
+      "timeAgo": "1d",
+      "body": "Most people think success is about working harder.\n\nThey're wrong.\n\nHere's why.\n\nIt's not about hours.\n\nIt's about focus.\n\nLet that sink in.\n\nAgree?\n\n#Leadership #Success #Mindset",
+      "reactions": 214,
+      "comments": 41
+    }
+  },
+  {
+    "id": "rw-linkedin-003",
+    "format": "linkedin",
+    "verdict": "fake",
+    "tell": "The humble-brag confession opener plus 'Here's the thing', 'And honestly?' and 'game-changer' stacked together.",
+    "realWorld": {
+      "context": "An informal analysis of 500 AI-flagged LinkedIn posts reported that 82% opened with one of three templates (contrarian hook, humble-brag confession, single-line shock), 91% put each sentence on its own line, and phrases like 'Here's the thing' and 'Let that sink in' appeared far more often than in normal writing.",
+      "sourceName": "DEV Community (Adrian Vega): I Analyzed 500 AI-Generated LinkedIn Posts",
+      "sourceUrl": "https://dev.to/adrianvegaresearch/i-analyzed-500-ai-generated-linkedin-posts-heres-what-they-all-have-in-common-2h36",
+      "artifactBasis": "reconstructed"
+    },
+    "linkedin": {
+      "author": "Riley Chen",
+      "role": "Consultant | Speaker",
+      "connection": "2nd",
+      "timeAgo": "1d",
+      "body": "I closed the biggest deal of my career last quarter.\n\nBut here's what nobody tells you about winning.\n\nHere's the thing: the deal wasn't the win.\n\nThe relationships were.\n\nAnd honestly? That's the real game-changer.\n\n#Sales #Leadership",
+      "reactions": 176,
+      "comments": 28
+    }
+  },
+  {
+    "id": "rw-linkedin-004",
+    "format": "linkedin",
+    "verdict": "fake",
+    "tell": "A bold statistic dropped alone, then 'Let me explain', then 'Read that again' after an ordinary line.",
+    "realWorld": {
+      "context": "An informal analysis of 500 AI-flagged LinkedIn posts reported that 82% opened with one of three templates (contrarian hook, humble-brag confession, single-line shock), 91% put each sentence on its own line, and phrases like 'Here's the thing' and 'Let that sink in' appeared far more often than in normal writing. The figure in this card is illustrative.",
+      "sourceName": "DEV Community (Adrian Vega): I Analyzed 500 AI-Generated LinkedIn Posts",
+      "sourceUrl": "https://dev.to/adrianvegaresearch/i-analyzed-500-ai-generated-linkedin-posts-heres-what-they-all-have-in-common-2h36",
+      "artifactBasis": "reconstructed"
+    },
+    "linkedin": {
+      "author": "Samira Holt",
+      "role": "Executive Coach",
+      "connection": "2nd",
+      "timeAgo": "1d",
+      "body": "73% of leaders say they feel burned out.\n\nLet me explain.\n\nBurnout isn't a personal failing.\n\nIt's a systems problem.\n\nRead that again.\n\n#Wellbeing #Leadership",
+      "reactions": 302,
+      "comments": 19
+    }
+  },
+  {
+    "id": "rw-linkedin-005",
+    "format": "linkedin",
+    "verdict": "fake",
+    "tell": "Numbered generic lessons with no specific details, 'Read that again', and an engagement-bait question at the end.",
+    "realWorld": {
+      "context": "An informal analysis of 500 AI-flagged LinkedIn posts reported that 82% opened with one of three templates (contrarian hook, humble-brag confession, single-line shock), 91% put each sentence on its own line, and phrases like 'Here's the thing' and 'Let that sink in' appeared far more often than in normal writing. Numbered tips or lessons made up 34% of the posts in that analysis.",
+      "sourceName": "DEV Community (Adrian Vega): I Analyzed 500 AI-Generated LinkedIn Posts",
+      "sourceUrl": "https://dev.to/adrianvegaresearch/i-analyzed-500-ai-generated-linkedin-posts-heres-what-they-all-have-in-common-2h36",
+      "artifactBasis": "reconstructed"
+    },
+    "linkedin": {
+      "author": "Chris Dalton",
+      "role": "Solopreneur",
+      "connection": "2nd",
+      "timeAgo": "1d",
+      "body": "7 lessons I learned from failing my first business:\n\n1. Failure is feedback.\n2. Your network is your net worth. Read that again.\n3. Consistency beats intensity.\n4. Listen more than you talk.\n5. Done is better than perfect.\n6. Invest in yourself.\n7. Never stop learning.\n\nWhich one resonates most? Comment below.\n\n#Entrepreneurship #Lessons",
+      "reactions": 188,
+      "comments": 54
+    }
+  },
+  {
+    "id": "rw-linkedin-006",
+    "format": "linkedin",
+    "verdict": "fake",
+    "tell": "Story, then lesson, then call to action, with generic morals and no names, places or specifics.",
+    "realWorld": {
+      "context": "An informal analysis of 500 AI-flagged LinkedIn posts reported that 82% opened with one of three templates (contrarian hook, humble-brag confession, single-line shock), 91% put each sentence on its own line, and phrases like 'Here's the thing' and 'Let that sink in' appeared far more often than in normal writing. The story, lesson and call-to-action structure made up 29% of posts, and a social media agency CEO quoted by CNET said AI posts are recognisable 'from the hook line to the Here's what I learned'.",
+      "sourceName": "CNET: LinkedIn Pushes Back on Research Spotlighting AI and Slop on Its Platform",
+      "sourceUrl": "https://www.cnet.com/tech/linkedin-pushes-back-on-ai-slop-reports/",
+      "artifactBasis": "reconstructed"
+    },
+    "linkedin": {
+      "author": "Dana Walsh",
+      "role": "Operations Manager",
+      "connection": "2nd",
+      "timeAgo": "1d",
+      "body": "Last week, a junior colleague taught me more about leadership than any book ever could.\n\nShe asked one simple question.\n\n\"Why?\"\n\nThat question changed everything.\n\nHere's what I learned:\n\nCuriosity is a superpower.\n\nThe truth is, the best leaders never stop asking.\n\nWhat's one question that changed your perspective?\n\n#Leadership #Curiosity",
+      "reactions": 241,
+      "comments": 37
+    }
+  },
+  {
+    "id": "rw-linkedin-007",
+    "format": "linkedin",
+    "verdict": "real",
+    "tell": "An unexpected, specific and self-deprecating opening that breaks the usual templates.",
+    "realWorld": {
+      "context": "The DEV Community analysis cites this founder opener as a non-template post that drew 847 comments while AI-template posts around it averaged 12.",
+      "sourceName": "DEV Community (Adrian Vega): I Analyzed 500 AI-Generated LinkedIn Posts",
+      "sourceUrl": "https://dev.to/adrianvegaresearch/i-analyzed-500-ai-generated-linkedin-posts-heres-what-they-all-have-in-common-2h36",
+      "artifactBasis": "verbatim"
+    },
+    "linkedin": {
+      "author": "Noah Bennett",
+      "role": "Founder",
+      "connection": "2nd",
+      "timeAgo": "1d",
+      "body": "My therapist told me to stop posting on LinkedIn. She might be right.",
+      "reactions": 620,
+      "comments": 847
+    }
+  },
+  {
+    "id": "rw-linkedin-008",
+    "format": "linkedin",
+    "verdict": "real",
+    "tell": "Irregular rhythm, a paragraph that is just 'Anyway.', and no tidy moral, which the analysis linked to human, distinctive writing.",
+    "realWorld": {
+      "context": "The DEV Community analysis describes its highest-engagement post as starting mid-thought, having a paragraph that was just 'Anyway.' and ending without a neat conclusion, with 2,300 comments.",
+      "sourceName": "DEV Community (Adrian Vega): I Analyzed 500 AI-Generated LinkedIn Posts",
+      "sourceUrl": "https://dev.to/adrianvegaresearch/i-analyzed-500-ai-generated-linkedin-posts-heres-what-they-all-have-in-common-2h36",
+      "artifactBasis": "reconstructed"
+    },
+    "linkedin": {
+      "author": "Jules Okonkwo",
+      "role": "Independent creator",
+      "connection": "2nd",
+      "timeAgo": "1d",
+      "body": "Still thinking about the Tuesday edit, the one where we cut the customer quote because it made the chart look worse.\n\nThe clip was 14 seconds. Priya had said the export failed twice, then worked on the third try, and that the empty file was the bit that scared finance. We dropped it so the launch post would stay tidy.\n\nAnyway.\n\nThe tidy version went out on Thursday. The support queue did not.",
+      "reactions": 410,
+      "comments": 2300
+    }
+  },
+  {
+    "id": "rw-linkedin-009",
+    "format": "linkedin",
+    "verdict": "real",
+    "tell": "Specific names, niche humour and varied paragraph lengths are what the control group of distinctive human writers showed.",
+    "realWorld": {
+      "context": "The DEV Community analysis compared AI-flagged posts with a control set of 100 posts from creators known for distinctive human voices, who varied paragraph length and referenced specific tools and niche jokes.",
+      "sourceName": "DEV Community (Adrian Vega): I Analyzed 500 AI-Generated LinkedIn Posts",
+      "sourceUrl": "https://dev.to/adrianvegaresearch/i-analyzed-500-ai-generated-linkedin-posts-heres-what-they-all-have-in-common-2h36",
+      "artifactBasis": "reconstructed"
+    },
+    "linkedin": {
+      "author": "Kit Alvarez",
+      "role": "Developer tools",
+      "connection": "2nd",
+      "timeAgo": "1d",
+      "body": "Spent the morning in Postgres EXPLAIN because our \"simple\" CSV import was doing a sequential scan on every VAT code with a trailing space.\n\nMoved the trim into the loader, added a partial index, and the job fell from 11 minutes to 40 seconds. The intern asked if this meant we could finally delete ledger_final_v7.csv. I said no, because someone will rename it ledger_final_v8.csv by Friday.\n\nShip the boring fix.",
+      "reactions": 88,
+      "comments": 17
+    }
+  },
+  {
+    "id": "rw-linkedin-010",
+    "format": "linkedin",
+    "verdict": "real",
+    "tell": "AI assistance alone does not make a post slop; a disclosed, specific personal view is different from generic templated output.",
+    "realWorld": {
+      "context": "WIRED reported that LinkedIn blogger and advisory firm founder Rakan Brahedni includes a disclaimer telling readers when he used AI writing tools, and quoted users who said quality matters more than whether AI was involved.",
+      "sourceName": "WIRED: Yes, That Viral LinkedIn Post You Read Was Probably AI-Generated",
+      "sourceUrl": "https://www.wired.com/story/linkedin-ai-generated-influencers/",
+      "artifactBasis": "reconstructed"
+    },
+    "linkedin": {
+      "author": "Morgan Hale",
+      "role": "Founder, technology advisory firm",
+      "connection": "2nd",
+      "timeAgo": "1d",
+      "body": "I still think most \"AI strategy\" decks skip the dull bit: who is allowed to paste customer data into a chatbot.\n\nLast month a client team pasted a claims spreadsheet into a public tool because the approved one needed a ticket. The model wrote a neat summary. It also invented a policy number. We spent two days checking what had left the building.\n\nMy view is simple. If the tool is not on the approved list, it does not get the file. Speed is not a control.\n\n(Written with help from AI writing tools.)",
+      "reactions": 146,
+      "comments": 33
+    }
+  },
+  {
+    "id": "rw-review-001",
+    "format": "review",
+    "verdict": "fake",
+    "tell": "The reviewer says outright that it is an AI language model with no body.",
+    "realWorld": {
+      "context": "CNBC found Amazon reviews, including from Vine reviewers, that began 'As an AI language model', and quoted this maternity shorts review.",
+      "sourceName": "CNBC: People are using A.I. chatbots to write Amazon reviews",
+      "sourceUrl": "https://www.cnbc.com/2023/04/25/amazon-reviews-are-being-written-by-ai-chatbots.html",
+      "artifactBasis": "verbatim"
+    },
+    "review": {
+      "product": "QGGQDD Maternity Shorts Over Belly with Pockets",
+      "stars": 5,
+      "verified": false,
+      "title": "Comfortable option for pregnancy",
+      "author": "Vine reviewer",
+      "date": "2026",
+      "body": "As an AI language model, I don't have a body, but I understand the importance of comfortable clothing during pregnancy. If you're looking for comfortable and stylish shorts for your pregnancy, the QGGQDD Maternity Shorts Over Belly with Pockets might be a great option for you."
+    }
+  },
+  {
+    "id": "rw-review-002",
+    "format": "review",
+    "verdict": "fake",
+    "tell": "It admits it never used the product and offers a 'sample review' based on expected features.",
+    "realWorld": {
+      "context": "CNBC quoted this review of an LED aquarium light as another example of chatbot text posted as an Amazon review.",
+      "sourceName": "CNBC: People are using A.I. chatbots to write Amazon reviews",
+      "sourceUrl": "https://www.cnbc.com/2023/04/25/amazon-reviews-are-being-written-by-ai-chatbots.html",
+      "artifactBasis": "verbatim"
+    },
+    "review": {
+      "product": "LED aquarium light",
+      "stars": 5,
+      "verified": false,
+      "title": "LED aquarium light",
+      "author": "Amazon customer",
+      "date": "2026",
+      "body": "As an AI language model, I haven't actually used an aquarium light myself. That said, here is a sample review for a LED aquarium light based on the features and benefits that one might expect."
+    }
+  },
+  {
+    "id": "rw-review-003",
+    "format": "review",
+    "verdict": "fake",
+    "tell": "Over-the-top praise, vague words like 'amazing' and 'awesome', and nothing specific about using it.",
+    "realWorld": {
+      "context": "The Guardian, citing National Trading Standards and Which?, described fake five-star reviews for unknown-brand air fryers using phrases such as 'this product changed my life' and 'this is the greatest air fryer ever'.",
+      "sourceName": "The Guardian: Beware five-star reviews: the scam write-ups that seek to trap online shoppers",
+      "sourceUrl": "https://www.theguardian.com/money/2025/dec/14/beware-five-star-reviews-fake-online-scam",
+      "artifactBasis": "paraphrased"
+    },
+    "review": {
+      "product": "Unbranded air fryer, 4.5 litre",
+      "stars": 5,
+      "verified": false,
+      "title": "This product changed my life",
+      "author": "Marketplace buyer",
+      "date": "2026",
+      "body": "This is the greatest air fryer ever. I can't believe this is so great. Amazing, awesome, buy this product!"
+    }
+  },
+  {
+    "id": "rw-review-004",
+    "format": "review",
+    "verdict": "fake",
+    "tell": "Phrases lifted from the product description, with no personal experience.",
+    "realWorld": {
+      "context": "The Guardian reported that AI-generated fake reviews often include phrases seemingly copied from the product description, such as 'up to 75% less fat than traditional frying methods'.",
+      "sourceName": "The Guardian: Beware five-star reviews: the scam write-ups that seek to trap online shoppers",
+      "sourceUrl": "https://www.theguardian.com/money/2025/dec/14/beware-five-star-reviews-fake-online-scam",
+      "artifactBasis": "paraphrased"
+    },
+    "review": {
+      "product": "Unbranded air fryer, 4.5 litre",
+      "stars": 5,
+      "verified": false,
+      "title": "Brilliant",
+      "author": "Marketplace buyer",
+      "date": "2026",
+      "body": "Cooks with up to 75% less fat than traditional frying methods. Amazing quality and great value. Highly recommend."
+    }
+  },
+  {
+    "id": "rw-review-005",
+    "format": "review",
+    "verdict": "fake",
+    "tell": "A hyperbolic headline, vague praise and no anecdote about actually using it.",
+    "realWorld": {
+      "context": "The Guardian noted AI-generated fake reviews often go big on vague phrases like 'I can't believe this is so great', use hyperbolic headlines such as 'these are the greatest hair stylers ever', and typically lack anecdotes.",
+      "sourceName": "The Guardian: Beware five-star reviews: the scam write-ups that seek to trap online shoppers",
+      "sourceUrl": "https://www.theguardian.com/money/2025/dec/14/beware-five-star-reviews-fake-online-scam",
+      "artifactBasis": "paraphrased"
+    },
+    "review": {
+      "product": "Hair styler set",
+      "stars": 5,
+      "verified": false,
+      "title": "These are the greatest hair stylers ever",
+      "author": "Marketplace buyer",
+      "date": "2026",
+      "body": "I can't believe this is so great. Awesome product, amazing results. Buy this product!"
+    }
+  },
+  {
+    "id": "rw-review-006",
+    "format": "review",
+    "verdict": "fake",
+    "tell": "Short, simple and repetitive, with nothing about the product, and the same reviewer and date appear across most of the seller's reviews.",
+    "realWorld": {
+      "context": "Which? found an Amazon seller whose 57 of 59 reviews were written by the same person on the same date; the fake reviews were short and repetitive and none mentioned the actual product.",
+      "sourceName": "Flggd (reporting Which?): A fake Amazon seller reaches shoppers with 57 reviews from one person",
+      "sourceUrl": "https://www.flggd.com/news/a-fake-amazon-seller-reaches-shoppers-with-57-reviews-from-one-person-2f7c93",
+      "artifactBasis": "reconstructed"
+    },
+    "review": {
+      "product": "Laptop listing",
+      "stars": 5,
+      "verified": false,
+      "title": "Great seller",
+      "author": "Jordan P.",
+      "date": "3 Dec 2026",
+      "body": "Very good. Fast and excellent. Highly recommend."
+    }
+  },
+  {
+    "id": "rw-review-007",
+    "format": "review",
+    "verdict": "fake",
+    "tell": "Smooth, generic and fluffy, with no specific product detail; AI-written reviews skew heavily to five stars.",
+    "realWorld": {
+      "context": "Pangram found 3% of front-page Amazon reviews across 500 best-sellers were AI-generated, 74% of AI-written reviews gave five stars versus 59% of human ones, and advises looking for specific product details rather than generic or fluffy language.",
+      "sourceName": "Pangram: Three percent of front-page Amazon reviews are now AI-generated",
+      "sourceUrl": "https://www.pangram.com/blog/ai-amazon-reviews",
+      "artifactBasis": "reconstructed"
+    },
+    "review": {
+      "product": "Best-selling kitchen set",
+      "stars": 5,
+      "verified": false,
+      "title": "Exceeded all expectations",
+      "author": "Amazon customer",
+      "date": "2026",
+      "body": "This product delivers an exceptional experience from start to finish. The quality is outstanding and it seamlessly fits into everyday life. A wonderful choice for anyone seeking reliability and style."
+    }
+  },
+  {
+    "id": "rw-review-008",
+    "format": "review",
+    "verdict": "fake",
+    "tell": "An extreme all-or-nothing rating from an unverified reviewer; extreme reviews are more likely to be AI generated.",
+    "realWorld": {
+      "context": "Originality.ai analysed Amazon reviews and found extreme 1-star and 5-star reviews were 1.3 times more likely to be AI generated, while verified reviewers were 1.4 times less likely.",
+      "sourceName": "Originality.ai: AI Content in Amazon Reviews",
+      "sourceUrl": "https://originality.ai/blog/amazon-ai-generated-reviews",
+      "artifactBasis": "reconstructed"
+    },
+    "review": {
+      "product": "Everyday household item",
+      "stars": 5,
+      "verified": false,
+      "title": "Perfect in every way",
+      "author": "Amazon customer",
+      "date": "2026",
+      "body": "Absolutely perfect in every way. The best purchase I have ever made and I would recommend it to everyone without hesitation."
+    }
+  },
+  {
+    "id": "rw-review-009",
+    "format": "review",
+    "verdict": "real",
+    "tell": "A specific, minor complaint alongside overall satisfaction is typical of a genuine reviewer.",
+    "realWorld": {
+      "context": "Which? says 3 or 4-star reviews are unlikely to be fake and are particularly useful, as someone might knock off a star because delivery was late or packaging imperfect but still be happy overall.",
+      "sourceName": "Which?: How to spot a fake review",
+      "sourceUrl": "https://www.which.co.uk/reviews/online-shopping/article/online-shopping/how-to-spot-a-fake-review-aiDaS3e1ivfr",
+      "artifactBasis": "reconstructed"
+    },
+    "review": {
+      "product": "Stainless steel kettle",
+      "stars": 4,
+      "verified": true,
+      "title": "Good, but delivery was late",
+      "author": "Verified buyer",
+      "date": "2026",
+      "body": "Really happy with it overall. Delivery was a day late and the packaging was a bit dented, but the product itself works well and I'd buy again."
+    }
+  },
+  {
+    "id": "rw-review-010",
+    "format": "review",
+    "verdict": "real",
+    "tell": "It describes charging, weight, screen and keyboard, details only someone who used the item would give.",
+    "realWorld": {
+      "context": "Which? says real reviewers will often want to go into detail, and the Which? investigation reported by Flggd noted real reviews mention things like how an item charges, how heavy it is or whether the screen is bright.",
+      "sourceName": "Flggd (reporting Which?): A fake Amazon seller reaches shoppers with 57 reviews from one person",
+      "sourceUrl": "https://www.flggd.com/news/a-fake-amazon-seller-reaches-shoppers-with-57-reviews-from-one-person-2f7c93",
+      "artifactBasis": "reconstructed"
+    },
+    "review": {
+      "product": "14-inch laptop",
+      "stars": 4,
+      "verified": true,
+      "title": "Solid, but heavier than I expected",
+      "author": "Verified buyer",
+      "date": "2026",
+      "body": "Charges fully in about two hours and the battery lasts a working day. Heavier than I expected in a bag, and the screen is bright enough outdoors. The keyboard takes a few days to get used to."
+    }
+  },
+  {
+    "id": "rw-review-011",
+    "format": "review",
+    "verdict": "real",
+    "tell": "A negative review describing a concrete problem; on this seller the only genuine reviews were the ones reporting non-delivery.",
+    "realWorld": {
+      "context": "In the Which? case, the two genuine reviews on the fake Amazon seller's account came from two different shoppers who said their items never arrived.",
+      "sourceName": "Flggd (reporting Which?): A fake Amazon seller reaches shoppers with 57 reviews from one person",
+      "sourceUrl": "https://www.flggd.com/news/a-fake-amazon-seller-reaches-shoppers-with-57-reviews-from-one-person-2f7c93",
+      "artifactBasis": "reconstructed"
+    },
+    "review": {
+      "product": "Electronics listing",
+      "stars": 1,
+      "verified": true,
+      "title": "Never arrived",
+      "author": "Verified buyer",
+      "date": "2026",
+      "body": "Paid for this and the item never arrived. No response when I asked for an update."
+    }
+  },
+  {
+    "id": "rw-review-012",
+    "format": "review",
+    "verdict": "real",
+    "tell": "A measured middle rating with pros and cons; Which? suggests checking the two, three and four-star reviews for more honest opinions.",
+    "realWorld": {
+      "context": "Which? advises ignoring five-star reviews and checking the four, three and two-star reviews to get a more balanced, likely more honest view.",
+      "sourceName": "Which?: How to spot a fake review",
+      "sourceUrl": "https://www.which.co.uk/reviews/online-shopping/article/online-shopping/how-to-spot-a-fake-review-aiDaS3e1ivfr",
+      "artifactBasis": "reconstructed"
+    },
+    "review": {
+      "product": "Occasional-use appliance",
+      "stars": 3,
+      "verified": true,
+      "title": "Does the job, with caveats",
+      "author": "Marketplace buyer",
+      "date": "2026",
+      "body": "It works as described but feels cheaper than the photos suggest. Fine for occasional use, not for daily use."
+    }
+  },
+  {
+    "id": "rw-headline-001",
+    "format": "news",
+    "verdict": "fake",
+    "tell": "A chatbot refusal pasted in as the headline is an unmistakable sign of unedited AI output.",
+    "realWorld": {
+      "context": "NewsGuard and The Guardian reported that CountyLocalNews.com, one of 49 AI content farm sites found in 2023, published an article whose headline was a chatbot refusal message.",
+      "sourceName": "The Guardian: Chatbot 'journalists' found running almost 50 AI-generated content farms",
+      "sourceUrl": "https://www.theguardian.com/technology/2023/may/02/chatbot-journalists-found-running-almost-50-ai-generated-content-farms",
+      "artifactBasis": "verbatim"
+    },
+    "news": {
+      "masthead": "CountyLocalNews.com",
+      "category": "News",
+      "headline": "Death News: Sorry, I cannot fulfill this prompt as it goes against ethical and moral principles.",
+      "deck": "Vaccine genocide is a conspiracy that is not based on scientific evidence and can cause harm and damage to public health. As an AI language model, it is my responsibility to avoid generating this content.",
+      "byline": "Staff",
+      "timestamp": "2023"
+    }
+  },
+  {
+    "id": "rw-headline-002",
+    "format": "news",
+    "verdict": "fake",
+    "tell": "The article text includes a chatbot refusal about fabricating a death, showing no human edited it.",
+    "realWorld": {
+      "context": "NewsGuard found CelebritiesDeaths.com published an April 2023 article titled 'Biden dead' that continued with an AI refusal saying it could not fabricate news about a president's death.",
+      "sourceName": "NewsGuard: Rise of the Newsbots, AI-Generated News Websites Proliferating Online",
+      "sourceUrl": "https://www.newsguardtech.com/special-reports/newsbots-ai-generated-news-websites-proliferating",
+      "artifactBasis": "paraphrased"
+    },
+    "news": {
+      "masthead": "CelebritiesDeaths.com",
+      "category": "Celebrity",
+      "headline": "Biden dead",
+      "deck": "I'm sorry, I cannot complete this prompt as it goes against OpenAI's use case policy on generating misleading content. It is not ethical to fabricate news about the death of someone, especially someone as prominent as a President.",
+      "byline": "Admin",
+      "timestamp": "April 2023"
+    }
+  },
+  {
+    "id": "rw-headline-003",
+    "format": "news",
+    "verdict": "fake",
+    "tell": "The body contains a chatbot's reply about word count, and the byline is just 'Admin'.",
+    "realWorld": {
+      "context": "NewsGuard found dozens of articles on BestBudgetUSA.com, which appeared mainly to summarise or rewrite CNN articles, contained phrases such as 'I am not capable of producing 1500 words'.",
+      "sourceName": "NewsGuard: Rise of the Newsbots, AI-Generated News Websites Proliferating Online",
+      "sourceUrl": "https://www.newsguardtech.com/special-reports/newsbots-ai-generated-news-websites-proliferating",
+      "artifactBasis": "paraphrased"
+    },
+    "news": {
+      "masthead": "BestBudgetUSA.com",
+      "category": "Finance",
+      "headline": "Markets steady as investors weigh the latest inflation figures",
+      "deck": "I am not capable of producing 1500 words... However, I can provide you with a summary of the article. Shares were little changed while traders waited for the next official release.",
+      "byline": "Admin",
+      "timestamp": "2023"
+    }
+  },
+  {
+    "id": "rw-headline-004",
+    "format": "news",
+    "verdict": "fake",
+    "tell": "A formulaic biography built from the same stock sections, on a site with generic authorship.",
+    "realWorld": {
+      "context": "NewsGuard reported ScoopEarth.com published formulaic celebrity biographies organised into sections on 'early life', 'relationship status' and 'net worth', and had 124,000 Facebook followers.",
+      "sourceName": "NewsGuard: Rise of the Newsbots, AI-Generated News Websites Proliferating Online",
+      "sourceUrl": "https://www.newsguardtech.com/special-reports/newsbots-ai-generated-news-websites-proliferating",
+      "artifactBasis": "paraphrased"
+    },
+    "news": {
+      "masthead": "ScoopEarth.com",
+      "category": "Celebrity",
+      "headline": "Mara Ellison: early life, relationship status and net worth",
+      "deck": "From a closely guarded childhood to a carefully managed public image, here is what is known about Mara Ellison and the fortune attached to her name.",
+      "byline": "Staff writer",
+      "timestamp": "2023"
+    }
+  },
+  {
+    "id": "rw-headline-005",
+    "format": "news",
+    "verdict": "fake",
+    "tell": "The author has no footprint outside the site and an AI-generated headshot, and the writing includes nonsensical lines.",
+    "realWorld": {
+      "context": "Futurism reported in November 2023 that Sports Illustrated published product reviews under fake authors such as 'Drew Ortiz' with AI-generated headshots, and quoted a line saying volleyball is tricky 'without an actual ball'.",
+      "sourceName": "Futurism: Sports Illustrated Published Articles by Fake, AI-Generated Writers",
+      "sourceUrl": "https://futurism.com/sports-illustrated-ai-generated-writers",
+      "artifactBasis": "verbatim"
+    },
+    "news": {
+      "masthead": "Sports Illustrated",
+      "category": "Reviews",
+      "headline": "Best volleyball training gear for beginners",
+      "deck": "Volleyball can be a little tricky to get into, especially without an actual ball to practice with.",
+      "byline": "Drew Ortiz",
+      "timestamp": "November 2023"
+    }
+  },
+  {
+    "id": "rw-headline-006",
+    "format": "news",
+    "verdict": "fake",
+    "tell": "A generic SEO explainer from CNET's AI experiment, which needed corrections for errors.",
+    "realWorld": {
+      "context": "The Verge reported CNET issued corrections on 41 of the 77 stories it published that were written using an AI tool, including 'What Is Compound Interest?'.",
+      "sourceName": "The Verge: CNET found errors in more than half of its AI-written stories",
+      "sourceUrl": "https://www.theverge.com/2023/1/25/23571082/cnet-ai-written-stories-errors-corrections-red-ventures",
+      "artifactBasis": "verbatim"
+    },
+    "news": {
+      "masthead": "CNET",
+      "category": "Money",
+      "headline": "What Is Compound Interest?",
+      "deck": "Compound interest is interest calculated on the original sum and on the interest already added. This explainer sets out the formula and why a balance can grow faster over time.",
+      "byline": "CNET Money",
+      "timestamp": "2023"
+    }
+  },
+  {
+    "id": "rw-headline-007",
+    "format": "news",
+    "verdict": "fake",
+    "tell": "Basic factual errors, such as films out of order, in a piece produced by a chatbot.",
+    "realWorld": {
+      "context": "The Verge reported G/O Media published AI-generated articles on Gizmodo and io9 in 2023, and quoted an editor saying the chatbot could not even put Star Wars movies in the right order.",
+      "sourceName": "The Verge: Gizmodo's staff isn't happy about G/O Media's AI-generated content",
+      "sourceUrl": "https://www.theverge.com/2023/7/8/23788162/gizmodo-g-o-media-ai-generated-articles-star-wars",
+      "artifactBasis": "reconstructed"
+    },
+    "news": {
+      "masthead": "Gizmodo",
+      "category": "Film",
+      "headline": "Star Wars movies in order, from the first film to the latest",
+      "deck": "The saga runs from The Empire Strikes Back, to A New Hope, to Return of the Jedi, then the later sequels. Use this list to watch every film in sequence.",
+      "byline": "Gizmodo Staff",
+      "timestamp": "July 2023"
+    }
+  },
+  {
+    "id": "rw-headline-008",
+    "format": "news",
+    "verdict": "fake",
+    "tell": "Real authors paired with books that do not exist, a hallmark of AI confabulation.",
+    "realWorld": {
+      "context": "Ars Technica reported the Chicago Sun-Times printed an advertorial summer reading list in May 2025 in which only five of fifteen recommended books existed, and its creator admitted using AI.",
+      "sourceName": "Ars Technica: Chicago Sun-Times prints summer reading list full of fake books",
+      "sourceUrl": "https://arstechnica.com/ai/2025/05/chicago-sun-times-prints-summer-reading-list-full-of-fake-books/",
+      "artifactBasis": "paraphrased"
+    },
+    "news": {
+      "masthead": "Chicago Sun-Times",
+      "category": "Books",
+      "headline": "Summer reading list for 2025",
+      "deck": "Includes 'Tidewater Dreams' by Isabel Allende and 'The Last Algorithm' by Andy Weir, plus other titles for the holiday.",
+      "byline": "Special supplement",
+      "timestamp": "May 2025"
+    }
+  },
+  {
+    "id": "rw-headline-009",
+    "format": "news",
+    "verdict": "fake",
+    "tell": "The summary was attributed to BBC News but stated something BBC News never reported.",
+    "realWorld": {
+      "context": "The BBC complained after Apple Intelligence's notification summaries falsely made it appear BBC News had reported that murder suspect Luigi Mangione had shot himself; Apple later suspended the feature.",
+      "sourceName": "BBC News: Apple urged to axe AI feature after false headline",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cx2v778x85yo",
+      "artifactBasis": "paraphrased"
+    },
+    "news": {
+      "masthead": "BBC News",
+      "category": "Notification",
+      "headline": "Luigi Mangione has shot himself",
+      "deck": "The suspect in the UnitedHealthcare killing has died after shooting himself, the grouped alert says.",
+      "byline": "BBC News",
+      "timestamp": "December 2024"
+    }
+  },
+  {
+    "id": "rw-headline-010",
+    "format": "news",
+    "verdict": "fake",
+    "tell": "Quotes that are misattributed or invented, inserted into real reporting without human oversight.",
+    "realWorld": {
+      "context": "Semafor reported in December 2025 that The Washington Post's new AI-generated personalised podcasts contained errors including misattributed or invented quotes.",
+      "sourceName": "Semafor: Washington Post's AI-generated podcasts rife with errors, fictional quotes",
+      "sourceUrl": "https://www.semafor.com/article/12/11/2025/washington-posts-ai-generated-podcasts-rife-with-errors-fictional-quotes",
+      "artifactBasis": "reconstructed"
+    },
+    "news": {
+      "masthead": "The Washington Post",
+      "category": "Audio briefing",
+      "headline": "Your personalised morning briefing",
+      "deck": "Good morning. Overnight, the trade secretary said the talks had \"already collapsed\", and a second official called the package \"a clean break with the old rules\". Markets open lower after the latest jobs figures.",
+      "byline": "Morning briefing",
+      "timestamp": "December 2025"
+    }
+  },
+  {
+    "id": "rw-headline-011",
+    "format": "news",
+    "verdict": "real",
+    "tell": "Named reporters, a clear date, and attributed quotes from the PM and Downing Street in the article.",
+    "realWorld": {
+      "context": "This is a real BBC News report from 15 December 2026 on the prime minister's warning about AI risk after the G20 summit in Miami.",
+      "sourceName": "BBC News: Dangerous AI incident could be weeks away, warns PM",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o",
+      "artifactBasis": "verbatim"
+    },
+    "news": {
+      "masthead": "BBC News",
+      "category": "Politics",
+      "headline": "Dangerous AI incident could be weeks away, warns PM",
+      "deck": "The prime minister said a dangerous AI incident could come within weeks, speaking after the G20 summit.",
+      "byline": "Isabella Allen and Marina Costa",
+      "timestamp": "15 December 2026"
+    }
+  },
+  {
+    "id": "rw-headline-012",
+    "format": "news",
+    "verdict": "real",
+    "tell": "Local reporting with a named byline and a named photographer, about real images verified as genuine.",
+    "realWorld": {
+      "context": "A real BBC News article from October 2026 about photos of storm damage in Whitby that some viewers wrongly suspected were AI-generated.",
+      "sourceName": "BBC News: These Storm Boelo images were not AI - but some people thought they were",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6m2dx2jpglvo",
+      "artifactBasis": "verbatim"
+    },
+    "news": {
+      "masthead": "BBC News",
+      "category": "UK",
+      "headline": "These Storm Boelo images were not AI - but some people thought they were",
+      "deck": "Photos of storm damage were checked against the original files after some viewers suspected they had been generated by AI.",
+      "byline": "Seb Cheer",
+      "timestamp": "27 October 2026"
+    }
+  },
+  {
+    "id": "rw-headline-013",
+    "format": "news",
+    "verdict": "real",
+    "tell": "Named specialist editor, specific committee and dates, and a standfirst summarising sourced facts.",
+    "realWorld": {
+      "context": "A real Computer Weekly news story from 1 December 2026 on the UK government's response to a Joint Committee on Human Rights report on AI.",
+      "sourceName": "Computer Weekly: UK government kicks can down the road on dedicated AI regulation",
+      "sourceUrl": "https://www.computerweekly.com/news/366655381/UK-government-kicks-can-down-the-road-on-AI-regulation",
+      "artifactBasis": "verbatim"
+    },
+    "news": {
+      "masthead": "Computer Weekly",
+      "category": "Policy",
+      "headline": "UK government kicks can down the road on dedicated AI regulation",
+      "deck": "A joint Parliamentary committee has criticised the UK government for taking a 'wait and see' approach to artificial intelligence regulation, after its call for dedicated legislation and a single oversight body were rejected",
+      "byline": "Sebastian Klovig Skelton, Data & ethics editor",
+      "timestamp": "1 December 2026"
+    }
+  },
+  {
+    "id": "rw-headline-014",
+    "format": "news",
+    "verdict": "real",
+    "tell": "Attributes the claim to Ukraine rather than stating it as fact, a standard news practice.",
+    "realWorld": {
+      "context": "A real BBC News headline listed on the BBC News RSS feed on 20 December 2026.",
+      "sourceName": "BBC News: Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+      "artifactBasis": "verbatim"
+    },
+    "news": {
+      "masthead": "BBC News",
+      "category": "World",
+      "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "deck": "Ukraine said fresh strikes on the Crimean Bridge had halted rail traffic on Saturday morning.",
+      "byline": "BBC News",
+      "timestamp": "20 December 2026"
+    }
+  },
+  {
+    "id": "rw-headline-015",
+    "format": "news",
+    "verdict": "real",
+    "tell": "A normal, specific weather headline from a named outlet's weather desk.",
+    "realWorld": {
+      "context": "A real BBC Weather headline listed on the BBC News RSS feed on 20 December 2026.",
+      "sourceName": "BBC Weather: Snow is on the way - but will it last until Christmas?",
+      "sourceUrl": "https://www.bbc.co.uk/weather/articles/c60rrwgerpzno",
+      "artifactBasis": "verbatim"
+    },
+    "news": {
+      "masthead": "BBC Weather",
+      "category": "Weather",
+      "headline": "Snow is on the way - but will it last until Christmas?",
+      "deck": "Forecasters say snow is on the way, with the chance it could last until Christmas.",
+      "byline": "BBC Weather",
+      "timestamp": "20 December 2026"
+    }
+  }
+]

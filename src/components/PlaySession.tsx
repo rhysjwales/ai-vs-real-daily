@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import type { Guess, Round, RoundResult } from '../types'
 import { fakeLabel, isSecurityFormat, verdictLabel } from '../lib/formats'
 import { ArtifactCard } from './ArtifactCard'
+import { RealWorldReveal } from './RealWorldReveal'
 
 interface PlaySessionProps {
   title: string
@@ -108,6 +109,7 @@ export function PlaySession({
             <strong>The Tell. </strong>
             {round.tell}
           </p>
+          {round.realWorld ? <RealWorldReveal realWorld={round.realWorld} /> : null}
           {isSecurityFormat(round.format) && round.verdict === 'fake' ? (
             <p className="nudge">
               More on scams and identity checks is coming on{' '}

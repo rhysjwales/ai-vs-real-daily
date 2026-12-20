@@ -77,11 +77,21 @@ export interface NewsArtifact {
   timestamp: string
 }
 
+export type ArtifactBasis = 'verbatim' | 'paraphrased' | 'reconstructed'
+
+export interface RealWorldCase {
+  context: string
+  sourceName: string
+  sourceUrl: string
+  artifactBasis: ArtifactBasis
+}
+
 export interface Round {
   id: string
   format: Format
   verdict: Verdict
   tell: string
+  realWorld?: RealWorldCase
   email?: EmailArtifact
   invoice?: InvoiceArtifact
   oauth?: OauthArtifact

@@ -2,7 +2,8 @@ import type { Format, Round } from '../types'
 import { FORMATS, SECURITY_FORMATS } from './formats'
 
 export const LAUNCH_DATE = '2026-12-20'
-export const CURATED_DAYS = 30
+export const SCHEDULE_DAYS = 45
+export const CURATED_DAYS = SCHEDULE_DAYS
 export const ROUNDS_PER_DAY = 5
 
 const MS_PER_DAY = 86_400_000
@@ -90,14 +91,123 @@ function groupByFormat(rounds: Round[]): Record<Format, Round[]> {
   return grouped
 }
 
+function unused(pool: Round[], used: Set<string>): Round[] {
+  return pool.filter((round) => !used.has(round.id))
+}
+
+function remainingByFormat(
+  grouped: Record<Format, Round[]>,
+  used: Set<string>,
+): Record<Format, number> {
+  return Object.fromEntries(
+    FORMATS.map((format) => [format, unused(grouped[format], used).length]),
+  ) as Record<Format, number>
+}
+
+function canFillFutureDays(remaining: Record<Format, number>, futureDays: number): boolean {
+  if (futureDays <= 0) return true
+  const total = FORMATS.reduce((sum, format) => sum + remaining[format], 0)
+  if (total < futureDays * ROUNDS_PER_DAY) return false
+  const capacity = FORMATS.reduce((sum, format) => sum + Math.min(remaining[format], futureDays), 0)
+  return capacity >= futureDays * ROUNDS_PER_DAY
+}
+
+function chooseFormats(
+  day: number,
+  grouped: Record<Format, Round[]>,
+  used: Set<string>,
+  wantRealWorld: number,
+): Format[] {
+  const remaining = remainingByFormat(grouped, used)
+  const futureDays = SCHEDULE_DAYS - day - 1
+  const ranked = [...FORMATS].sort((a, b) => {
+    const left = remaining[b] - remaining[a]
+    if (left !== 0) return left
+    return ((FORMATS.indexOf(a) + day) % FORMATS.length) - ((FORMATS.indexOf(b) + day) % FORMATS.length)
+  })
+
+  const chosen: Format[] = []
+  for (const format of ranked) {
+    if (chosen.length === ROUNDS_PER_DAY) break
+    if (remaining[format] === 0) continue
+    const next = [...chosen, format]
+    const remainingSlots = ROUNDS_PER_DAY - next.length
+    const security = next.filter((item) => SECURITY_FORMATS.has(item)).length
+    const content = next.length - security
+    if (security + remainingSlots < 2 || content + remainingSlots < 2) continue
+
+    const after = { ...remaining }
+    for (const item of next) after[item] -= 1
+    if (!canFillFutureDays(after, futureDays)) continue
+
+    const realWorldFormats = next.filter((item) => unusedRealWorld(grouped[item], used).length > 0).length
+    const curatedFormats = next.filter((item) => unusedCurated(grouped[item], used).length > 0).length
+    if (realWorldFormats + remainingSlots < wantRealWorld) continue
+    if (curatedFormats + remainingSlots < ROUNDS_PER_DAY - wantRealWorld) continue
+    chosen.push(format)
+  }
+
+  if (chosen.length !== ROUNDS_PER_DAY) {
+    throw new Error(`Could not choose five formats for day ${day + 1}`)
+  }
+  return chosen
+}
+
+function unusedRealWorld(pool: Round[], used: Set<string>): Round[] {
+  return unused(pool, used).filter((round) => round.realWorld)
+}
+
+function unusedCurated(pool: Round[], used: Set<string>): Round[] {
+  return unused(pool, used).filter((round) => !round.realWorld)
+}
+
+function chooseRealWorldFormats(
+  day: number,
+  formats: Format[],
+  grouped: Record<Format, Round[]>,
+  used: Set<string>,
+  wantRealWorld: number,
+  realWorldLeft: number,
+): Set<Format> {
+  const futureDays = SCHEDULE_DAYS - day - 1
+  const ranked = [...formats].sort((a, b) => {
+    const left = unusedRealWorld(grouped[b], used).length - unusedRealWorld(grouped[a], used).length
+    if (left !== 0) return left
+    return FORMATS.indexOf(a) - FORMATS.indexOf(b)
+  })
+
+  const chosen = new Set<Format>()
+  for (const format of ranked) {
+    if (chosen.size === wantRealWorld) break
+    if (unusedRealWorld(grouped[format], used).length === 0) continue
+    chosen.add(format)
+  }
+
+  const leftAfter = realWorldLeft - chosen.size
+  if (
+    chosen.size !== wantRealWorld ||
+    leftAfter > futureDays * 2 ||
+    (futureDays > 0 && leftAfter < futureDays)
+  ) {
+    const detail = formats
+      .map((format) => `${format}:${unusedRealWorld(grouped[format], used).length}`)
+      .join(',')
+    throw new Error(
+      `Could not place ${wantRealWorld} real-world rounds on day ${day + 1} (${detail}; left ${realWorldLeft})`,
+    )
+  }
+  return chosen
+}
+
 function pickRound(
   pool: Round[],
   used: Set<string>,
   preferFake: boolean,
+  preferRealWorld: boolean,
 ): Round {
-  const available = pool.filter((round) => !used.has(round.id))
-  const preferred = available.find((round) => (round.verdict === 'fake') === preferFake)
-  const chosen = preferred ?? available[0]
+  const worldPool = preferRealWorld ? unusedRealWorld(pool, used) : unusedCurated(pool, used)
+  const preferred = worldPool.find((round) => (round.verdict === 'fake') === preferFake)
+  const chosen = preferred ?? worldPool[0]
   if (!chosen) {
     throw new Error('Not enough unused rounds to build the daily schedule')
   }
@@ -109,23 +219,41 @@ export function buildCuratedSchedule(rounds: Round[]): Round[][] {
   const grouped = groupByFormat(rounds)
   const used = new Set<string>()
   const days: Round[][] = []
+  const realWorldTotal = rounds.filter((round) => round.realWorld).length
+  let realWorldPlaced = 0
 
-  for (let day = 0; day < CURATED_DAYS; day += 1) {
-    const skip = FORMATS[day % FORMATS.length]
-    const formats = FORMATS.filter((format) => format !== skip)
+  for (let day = 0; day < SCHEDULE_DAYS; day += 1) {
+    const daysLeft = SCHEDULE_DAYS - day
+    const realWorldLeft = realWorldTotal - realWorldPlaced
+    const minToday = Math.max(realWorldLeft > 0 ? 1 : 0, realWorldLeft - (daysLeft - 1) * 2)
+    const maxToday = Math.min(2, realWorldLeft - Math.max(0, daysLeft - 1))
+    const wantRealWorld = Math.max(minToday, Math.min(maxToday, day % 3 === 2 ? 1 : 2))
+    const formats = chooseFormats(day, grouped, used, wantRealWorld)
+    const realWorldFormats = chooseRealWorldFormats(
+      day,
+      formats,
+      grouped,
+      used,
+      wantRealWorld,
+      realWorldLeft,
+    )
     const picks: Round[] = []
     let fakeCount = 0
 
     for (const format of formats) {
-      const remainingSlots = formats.length - picks.length
-      const preferFake =
-        fakeCount < 2 || (fakeCount === 2 && remainingSlots > 1 && day % 2 === 0)
-      const round = pickRound(grouped[format], used, preferFake)
+      const slotsLeft = formats.length - picks.length
+      const preferFake = fakeCount < 2 || (fakeCount === 2 && slotsLeft > 1 && day % 2 === 0)
+      const round = pickRound(grouped[format], used, preferFake, realWorldFormats.has(format))
       picks.push(round)
       if (round.verdict === 'fake') fakeCount += 1
+      if (round.realWorld) realWorldPlaced += 1
     }
 
     days.push(shuffleWithSeed(picks, hashString(`order:${day}`)))
+  }
+
+  if (realWorldPlaced !== realWorldTotal) {
+    throw new Error(`Placed ${realWorldPlaced} of ${realWorldTotal} real-world rounds`)
   }
 
   return days
@@ -157,7 +285,7 @@ function seededMixedDay(dateStr: string, rounds: Round[]): Round[] {
 export function getDailyRounds(dateStr: string, rounds: Round[]): Round[] {
   const number = puzzleNumberForDate(dateStr)
   if (number < 1) return []
-  if (number <= CURATED_DAYS) {
+  if (number <= SCHEDULE_DAYS) {
     return buildCuratedSchedule(rounds)[number - 1]
   }
   return seededMixedDay(dateStr, rounds)
@@ -170,4 +298,10 @@ export function getArchiveDates(today = utcDateString()): string[] {
     dates.push(dateForPuzzleNumber(n))
   }
   return dates.reverse()
+}
+
+export function dailyProgressMatches(rounds: Round[], roundIds: string[]): boolean {
+  if (roundIds.length === 0) return true
+  const ids = new Set(rounds.map((round) => round.id))
+  return roundIds.every((id) => ids.has(id))
 }

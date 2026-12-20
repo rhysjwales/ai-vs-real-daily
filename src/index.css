@@ -411,6 +411,60 @@ button {
   color: var(--fake);
 }
 
+.badge.case {
+  background: var(--paper-2);
+  color: var(--ink);
+}
+
+.badge.muted-badge {
+  background: transparent;
+  color: var(--muted);
+  border: 1px solid var(--line);
+}
+
+.case-reveal {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+}
+
+.case-reveal p {
+  margin: 8px 0 0;
+}
+
+.case-source {
+  color: var(--muted);
+}
+
+.case-reveal a {
+  color: var(--accent);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.case-badges,
+.filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.filter-pill {
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--ink);
+  border-radius: 999px;
+  min-height: 36px;
+  padding: 0 12px;
+}
+
+.filter-pill.active {
+  background: var(--ink);
+  color: var(--paper);
+  border-color: var(--ink);
+}
+
 .oauth-scopes ul {
   margin: 8px 0 0;
   padding-left: 18px;

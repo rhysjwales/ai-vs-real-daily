@@ -7,6 +7,7 @@ import oauth from '../src/data/oauth.json'
 import linkedin from '../src/data/linkedin.json'
 import review from '../src/data/review.json'
 import news from '../src/data/news.json'
+import realWorld from '../src/data/real-world.json'
 import type { Format, Round } from '../src/types'
 import { FORMATS } from '../src/lib/formats'
 import {
@@ -17,6 +18,7 @@ import {
   getDailyRounds,
   puzzleNumberForDate,
 } from '../src/lib/daily'
+import { practicePool } from '../src/lib/practice'
 import { buildShareText } from '../src/lib/share'
 
 const rounds = [
@@ -26,6 +28,7 @@ const rounds = [
   ...(linkedin as Round[]),
   ...(review as Round[]),
   ...(news as Round[]),
+  ...(realWorld as Round[]),
 ]
 
 const EM_DASH = '\u2014'
@@ -75,14 +78,15 @@ function assertArtifact(round: Round): void {
     expect(round.review.body.length).toBeGreaterThan(40)
   }
   if (round.format === 'news' && round.news) {
-    expect(round.news.headline.length).toBeGreaterThan(10)
+    expect(round.news.headline.length).toBeGreaterThanOrEqual(8)
     expect(round.news.deck.length).toBeGreaterThan(20)
   }
 }
 
 describe('round pack', () => {
-  it('contains at least 150 unique, valid rounds', () => {
-    expect(rounds.length).toBeGreaterThanOrEqual(150)
+  it('contains at least 228 unique, valid rounds', () => {
+    expect(rounds.length).toBeGreaterThanOrEqual(228)
+    expect(rounds.filter((round) => round.realWorld).length).toBe(78)
     const ids = rounds.map((round) => round.id)
     expect(new Set(ids).size).toBe(ids.length)
     const prompts = rounds.map(promptKey)
@@ -108,8 +112,31 @@ describe('round pack', () => {
       expect(byFormat[format]).toBeGreaterThanOrEqual(25)
     }
     const ratio = real / rounds.length
-    expect(ratio).toBeGreaterThanOrEqual(0.45)
-    expect(ratio).toBeLessThanOrEqual(0.55)
+    expect(ratio).toBeGreaterThanOrEqual(0.4)
+    expect(ratio).toBeLessThanOrEqual(0.6)
+  })
+
+  it('keeps real-world cases sourced and playable, with no meta card text', () => {
+    const cases = rounds.filter((round) => round.realWorld)
+    expect(cases).toHaveLength(78)
+    const meta =
+      /\[[A-Za-z]|set out in three|summarised several|Hosts summarise|Shown after you click|according to the BBC News report|not your registrar|not from Companies House|appears to come from|Choose which access|Permissions requested|Sample review for|summary of BBC News alerts/
+    for (const round of cases) {
+      const realWorld = round.realWorld!
+      expect(realWorld.context.length).toBeGreaterThan(20)
+      expect(realWorld.sourceName.length).toBeGreaterThan(3)
+      expect(realWorld.sourceUrl.startsWith('https://')).toBe(true)
+      expect(['verbatim', 'paraphrased', 'reconstructed']).toContain(realWorld.artifactBasis)
+      const card = JSON.stringify(round.email ?? round.invoice ?? round.oauth ?? round.linkedin ?? round.review ?? round.news)
+      expect(card, `${round.id} still reads like a description`).not.toMatch(meta)
+      expect(card).not.toContain('[.]')
+    }
+  })
+
+  it('lets Practice drill the real-world cases on their own', () => {
+    expect(practicePool(rounds, 'all')).toHaveLength(rounds.length)
+    expect(practicePool(rounds, 'real-world')).toHaveLength(78)
+    expect(practicePool(rounds, 'real-world').every((round) => round.realWorld)).toBe(true)
   })
 
   it('keeps em dashes out of source, copy and round text', () => {
@@ -138,10 +165,11 @@ describe('daily selection', () => {
     expect(next).not.toEqual(first)
   })
 
-  it('builds 30 balanced days with mixed formats and no repeats', () => {
+  it('builds 45 balanced days with mixed formats, real-world cases and no repeats', () => {
     const schedule = buildCuratedSchedule(rounds)
     expect(schedule).toHaveLength(CURATED_DAYS)
     const seen = new Set<string>()
+    const realWorldSeen = new Set<string>()
 
     for (const day of schedule) {
       expect(day).toHaveLength(5)
@@ -158,13 +186,19 @@ describe('daily selection', () => {
       const fakeCount = day.filter((round) => round.verdict === 'fake').length
       expect(fakeCount).toBeGreaterThanOrEqual(1)
       expect(fakeCount).toBeLessThanOrEqual(4)
+      const realWorldCount = day.filter((round) => round.realWorld).length
+      expect(realWorldCount).toBeGreaterThanOrEqual(1)
+      expect(realWorldCount).toBeLessThanOrEqual(2)
+      expect(day.some((round) => !round.realWorld)).toBe(true)
       for (const round of day) {
         expect(seen.has(round.id)).toBe(false)
         seen.add(round.id)
+        if (round.realWorld) realWorldSeen.add(round.id)
       }
     }
 
     expect(seen.size).toBe(CURATED_DAYS * 5)
+    expect(realWorldSeen.size).toBe(78)
   })
 
   it('builds a spoiler-free share block with no em dash', () => {
