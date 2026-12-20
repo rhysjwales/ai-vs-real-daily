@@ -1,0 +1,463 @@
+[
+  {
+    "id": "oauth-01",
+    "format": "oauth",
+    "verdict": "real",
+    "tell": "The publisher is verified and the scopes match a calendar add-in: read events and write only to calendars you own.",
+    "oauth": {
+      "appName": "Harbour Lane Room Booker",
+      "publisher": "Harbour Lane IT",
+      "verified": true,
+      "account": "you@harbourlane.example",
+      "purpose": "Book meeting rooms from the staff calendar.",
+      "scopes": [
+        "Sign you in and read your profile",
+        "Read your calendars",
+        "Create events on calendars you own",
+        "Maintain access to data you have given it access to"
+      ]
+    }
+  },
+  {
+    "id": "oauth-02",
+    "format": "oauth",
+    "verdict": "fake",
+    "tell": "A wallpaper app asking for Mail.ReadWrite and Files.ReadWrite.All is far broader than the stated purpose.",
+    "oauth": {
+      "appName": "DeskGlow Wallpapers",
+      "publisher": "Glow Apps Collective",
+      "verified": false,
+      "account": "you@harbourlane.example",
+      "purpose": "Set a daily wallpaper on your lock screen.",
+      "scopes": [
+        "Sign you in and read your profile",
+        "Mail.ReadWrite",
+        "Files.ReadWrite.All",
+        "offline_access"
+      ]
+    }
+  },
+  {
+    "id": "oauth-03",
+    "format": "oauth",
+    "verdict": "real",
+    "tell": "The payroll viewer is published by the same verified tenant and only asks to read the payslips you already open in HR.",
+    "oauth": {
+      "appName": "Harbour Lane Payslips",
+      "publisher": "Harbour Lane IT",
+      "verified": true,
+      "account": "you@harbourlane.example",
+      "purpose": "Show your payslips inside the staff app.",
+      "scopes": [
+        "Sign you in and read your profile",
+        "Read your HR profile",
+        "Read payslip documents you can already open"
+      ]
+    }
+  },
+  {
+    "id": "oauth-04",
+    "format": "oauth",
+    "verdict": "fake",
+    "tell": "The app name copies a known product, but the publisher is unverified and wants to send mail as you.",
+    "oauth": {
+      "appName": "Lumen Desk Sync",
+      "publisher": "Lumen Desk Sync Helper",
+      "verified": false,
+      "account": "you@harbourlane.example",
+      "purpose": "Keep your Lumen Desk tasks in the sidebar.",
+      "scopes": [
+        "Sign you in and read your profile",
+        "Read and write your mail",
+        "Send mail as you",
+        "offline_access"
+      ]
+    }
+  },
+  {
+    "id": "oauth-05",
+    "format": "oauth",
+    "verdict": "real",
+    "tell": "A verified note-taking add-in asks only for files you pick, which matches the consent text.",
+    "oauth": {
+      "appName": "Fieldnote Clipper",
+      "publisher": "Fieldnote Labs",
+      "verified": true,
+      "account": "you@harbourlane.example",
+      "purpose": "Save pages you choose into your Fieldnote notebook.",
+      "scopes": [
+        "Sign you in and read your profile",
+        "Read files you select",
+        "Maintain access to data you have given it access to"
+      ]
+    }
+  },
+  {
+    "id": "oauth-06",
+    "format": "oauth",
+    "verdict": "fake",
+    "tell": "Consent for a PDF converter that can read every mailbox in the organisation is an illicit grant, not a utility.",
+    "oauth": {
+      "appName": "QuickPDF Convert",
+      "publisher": "QuickPDF Tools",
+      "verified": false,
+      "account": "you@harbourlane.example",
+      "purpose": "Convert the document you just opened.",
+      "scopes": [
+        "Sign you in and read your profile",
+        "Read all mail in all mailboxes",
+        "Read all files in all site collections",
+        "offline_access"
+      ]
+    }
+  },
+  {
+    "id": "oauth-07",
+    "format": "oauth",
+    "verdict": "real",
+    "tell": "The verified expense app asks to read receipts you upload and write only to its own folder.",
+    "oauth": {
+      "appName": "Harbour Lane Expenses",
+      "publisher": "Harbour Lane Finance",
+      "verified": true,
+      "account": "you@harbourlane.example",
+      "purpose": "Submit receipts to the finance team.",
+      "scopes": [
+        "Sign you in and read your profile",
+        "Read files you select",
+        "Write files to the Expenses folder"
+      ]
+    }
+  },
+  {
+    "id": "oauth-08",
+    "format": "oauth",
+    "verdict": "fake",
+    "tell": "An unverified 'MFA helper' that wants to manage your authentication methods can lock you out and keep access.",
+    "oauth": {
+      "appName": "MFA Reset Helper",
+      "publisher": "Identity Assist Desk",
+      "verified": false,
+      "account": "you@harbourlane.example",
+      "purpose": "Help you re-register your phone after an upgrade.",
+      "scopes": [
+        "Sign you in and read your profile",
+        "Read and write authentication methods",
+        "Access directory data",
+        "offline_access"
+      ]
+    }
+  },
+  {
+    "id": "oauth-09",
+    "format": "oauth",
+    "verdict": "real",
+    "tell": "The verified meeting-notes app asks to read the meeting you are in and write notes to your own notebook.",
+    "oauth": {
+      "appName": "Copper Kite Notes",
+      "publisher": "Copper Kite Events",
+      "verified": true,
+      "account": "you@harbourlane.example",
+      "purpose": "Capture notes from the session you joined.",
+      "scopes": [
+        "Sign you in and read your profile",
+        "Read online meetings you attend",
+        "Write notes to your notebook"
+      ]
+    }
+  },
+  {
+    "id": "oauth-10",
+    "format": "oauth",
+    "verdict": "fake",
+    "tell": "A free font pack that requests Contacts.Read and Mail.Send is harvesting your address book.",
+    "oauth": {
+      "appName": "Studio Font Pack",
+      "publisher": "Studio Font Pack",
+      "verified": false,
+      "account": "you@harbourlane.example",
+      "purpose": "Install headline fonts for slide decks.",
+      "scopes": [
+        "Sign you in and read your profile",
+        "Contacts.Read",
+        "Mail.Send",
+        "offline_access"
+      ]
+    }
+  },
+  {
+    "id": "oauth-11",
+    "format": "oauth",
+    "verdict": "real",
+    "tell": "The verified intranet search app asks only to read sites you already have permission to open.",
+    "oauth": {
+      "appName": "Harbour Lane Search",
+      "publisher": "Harbour Lane IT",
+      "verified": true,
+      "account": "you@harbourlane.example",
+      "purpose": "Search staff pages you can already open.",
+      "scopes": [
+        "Sign you in and read your profile",
+        "Read items in sites you can access"
+      ]
+    }
+  },
+  {
+    "id": "oauth-12",
+    "format": "oauth",
+    "verdict": "fake",
+    "tell": "The publisher name is a near-copy of the real vendor, and the app wants admin-level directory rights.",
+    "oauth": {
+      "appName": "Lumen Desk Admin",
+      "publisher": "Lumen Desk lnc",
+      "verified": false,
+      "account": "you@harbourlane.example",
+      "purpose": "Finish connecting your Lumen Desk workspace.",
+      "scopes": [
+        "Sign you in and read your profile",
+        "Read and write directory data",
+        "Manage apps that access the directory",
+        "offline_access"
+      ]
+    }
+  },
+  {
+    "id": "oauth-13",
+    "format": "oauth",
+    "verdict": "real",
+    "tell": "A verified e-signature app asks to read the document you opened and write the signed copy back to that file.",
+    "oauth": {
+      "appName": "Oak and Pine Sign",
+      "publisher": "Oak and Pine Lettings",
+      "verified": true,
+      "account": "you@harbourlane.example",
+      "purpose": "Sign the tenancy document you opened.",
+      "scopes": [
+        "Sign you in and read your profile",
+        "Read the file you opened",
+        "Write the signed copy to that file"
+      ]
+    }
+  },
+  {
+    "id": "oauth-14",
+    "format": "oauth",
+    "verdict": "fake",
+    "tell": "A QR-code scanner that wants offline access to mail and files is keeping a token long after the scan.",
+    "oauth": {
+      "appName": "BadgeScan Lite",
+      "publisher": "BadgeScan Lite",
+      "verified": false,
+      "account": "you@harbourlane.example",
+      "purpose": "Scan a visitor QR code at reception.",
+      "scopes": [
+        "Sign you in and read your profile",
+        "Mail.Read",
+        "Files.Read.All",
+        "offline_access"
+      ]
+    }
+  },
+  {
+    "id": "oauth-15",
+    "format": "oauth",
+    "verdict": "real",
+    "tell": "The verified rota app asks to read your calendar free-busy times and write shifts to the team calendar you manage.",
+    "oauth": {
+      "appName": "Meridian Rota",
+      "publisher": "Meridian Practice",
+      "verified": true,
+      "account": "you@harbourlane.example",
+      "purpose": "Publish clinic shifts to the team calendar.",
+      "scopes": [
+        "Sign you in and read your profile",
+        "Read free-busy times",
+        "Write events on the team calendar you manage"
+      ]
+    }
+  },
+  {
+    "id": "oauth-16",
+    "format": "oauth",
+    "verdict": "fake",
+    "tell": "A survey tool that can read every SharePoint site is collecting documents under the cover of a staff poll.",
+    "oauth": {
+      "appName": "Pulse Survey 2026",
+      "publisher": "Pulse Survey Tools",
+      "verified": false,
+      "account": "you@harbourlane.example",
+      "purpose": "Record your answers to the staff survey.",
+      "scopes": [
+        "Sign you in and read your profile",
+        "Read all SharePoint sites",
+        "Read your mail",
+        "offline_access"
+      ]
+    }
+  },
+  {
+    "id": "oauth-17",
+    "format": "oauth",
+    "verdict": "real",
+    "tell": "The verified printer app asks only to read the file you chose to print.",
+    "oauth": {
+      "appName": "Harbour Lane Print Release",
+      "publisher": "Harbour Lane IT",
+      "verified": true,
+      "account": "you@harbourlane.example",
+      "purpose": "Release the job you sent to the office printer.",
+      "scopes": [
+        "Sign you in and read your profile",
+        "Read the file you selected to print"
+      ]
+    }
+  },
+  {
+    "id": "oauth-18",
+    "format": "oauth",
+    "verdict": "fake",
+    "tell": "An unverified 'shared mailbox cleaner' that can delete mail as you is a destructive grant.",
+    "oauth": {
+      "appName": "Inbox Zero Cleaner",
+      "publisher": "Inbox Zero Cleaner",
+      "verified": false,
+      "account": "you@harbourlane.example",
+      "purpose": "Tidy newsletters in your inbox.",
+      "scopes": [
+        "Sign you in and read your profile",
+        "Mail.ReadWrite",
+        "Mail.Send",
+        "Access mailboxes you can open",
+        "offline_access"
+      ]
+    }
+  },
+  {
+    "id": "oauth-19",
+    "format": "oauth",
+    "verdict": "real",
+    "tell": "The verified travel app asks to read the itinerary you booked and write it to your calendar.",
+    "oauth": {
+      "appName": "Northline Air Trips",
+      "publisher": "Northline Air",
+      "verified": true,
+      "account": "you@harbourlane.example",
+      "purpose": "Add booking NL7K2P to your calendar.",
+      "scopes": [
+        "Sign you in and read your profile",
+        "Read the booking you selected",
+        "Create a calendar event for that booking"
+      ]
+    }
+  },
+  {
+    "id": "oauth-20",
+    "format": "oauth",
+    "verdict": "fake",
+    "tell": "The consent screen says 'view one file' in the purpose line, but the scope list includes Files.ReadWrite.All.",
+    "oauth": {
+      "appName": "Board Pack Viewer",
+      "publisher": "Board Pack Viewer",
+      "verified": false,
+      "account": "you@harbourlane.example",
+      "purpose": "Open the board pack that was shared with you.",
+      "scopes": [
+        "Sign you in and read your profile",
+        "Files.ReadWrite.All",
+        "Sites.ReadWrite.All",
+        "offline_access"
+      ]
+    }
+  },
+  {
+    "id": "oauth-21",
+    "format": "oauth",
+    "verdict": "real",
+    "tell": "The verified learning app asks to read your course list and write completion records, which matches training sign-off.",
+    "oauth": {
+      "appName": "Northline Academy",
+      "publisher": "Northline Analytics Academy",
+      "verified": true,
+      "account": "you@harbourlane.example",
+      "purpose": "Record completion of the data handling workshop.",
+      "scopes": [
+        "Sign you in and read your profile",
+        "Read courses assigned to you",
+        "Write completion records for those courses"
+      ]
+    }
+  },
+  {
+    "id": "oauth-22",
+    "format": "oauth",
+    "verdict": "fake",
+    "tell": "A browser extension consent that can read and change data on every site you visit is far beyond a coupon finder.",
+    "oauth": {
+      "appName": "Checkout Coupon Finder",
+      "publisher": "Checkout Coupon Finder",
+      "verified": false,
+      "account": "you@harbourlane.example",
+      "purpose": "Find discount codes at checkout.",
+      "scopes": [
+        "Sign you in and read your profile",
+        "Read and change data on all websites",
+        "Read your browsing history",
+        "offline_access"
+      ]
+    }
+  },
+  {
+    "id": "oauth-23",
+    "format": "oauth",
+    "verdict": "real",
+    "tell": "The verified visitor app asks to write a badge record and read only the guest you are booking in.",
+    "oauth": {
+      "appName": "Harbour Lane Visitors",
+      "publisher": "Harbour Lane Facilities",
+      "verified": true,
+      "account": "you@harbourlane.example",
+      "purpose": "Book a visitor into reception.",
+      "scopes": [
+        "Sign you in and read your profile",
+        "Write visitor records you create",
+        "Read the guest list for today"
+      ]
+    }
+  },
+  {
+    "id": "oauth-24",
+    "format": "oauth",
+    "verdict": "fake",
+    "tell": "The app claims to be a read-only org chart, yet it requests User.ReadWrite.All and Directory.AccessAsUser.All.",
+    "oauth": {
+      "appName": "Org Chart Viewer",
+      "publisher": "Org Chart Viewer",
+      "verified": false,
+      "account": "you@harbourlane.example",
+      "purpose": "Show who sits in each team.",
+      "scopes": [
+        "Sign you in and read your profile",
+        "User.ReadWrite.All",
+        "Directory.AccessAsUser.All",
+        "offline_access"
+      ]
+    }
+  },
+  {
+    "id": "oauth-25",
+    "format": "oauth",
+    "verdict": "real",
+    "tell": "The verified backup status app asks only to read backup reports for devices you administer.",
+    "oauth": {
+      "appName": "Harbour Lane Backup Status",
+      "publisher": "Harbour Lane IT",
+      "verified": true,
+      "account": "you@harbourlane.example",
+      "purpose": "Show last night's backup result for your laptop.",
+      "scopes": [
+        "Sign you in and read your profile",
+        "Read backup reports for devices you administer"
+      ]
+    }
+  }
+]

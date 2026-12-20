@@ -1,0 +1,377 @@
+[
+  {
+    "id": "review-01",
+    "format": "review",
+    "verdict": "real",
+    "tell": "The review names a specific fault, the week it appeared, and a workaround, which generated praise rarely bothers to invent.",
+    "review": {
+      "product": "Northline Pour-Over Kettle, 1 litre",
+      "stars": 4,
+      "verified": true,
+      "title": "Good spout, lid rattles after a month",
+      "author": "Tess L.",
+      "date": "14 Dec 2026",
+      "body": "The gooseneck is steady and the 1 litre mark is accurate. After about four weeks the lid started to rattle when the kettle boils. Still using it daily. I wrap a thin silicone band under the lid and the noise stops."
+    }
+  },
+  {
+    "id": "review-02",
+    "format": "review",
+    "verdict": "fake",
+    "tell": "The review is all praise, no usage detail, and ends with 'highly recommend to anyone looking for quality'.",
+    "review": {
+      "product": "Northline Pour-Over Kettle, 1 litre",
+      "stars": 5,
+      "verified": false,
+      "title": "Excellent product and outstanding quality",
+      "author": "Happy Buyer",
+      "date": "15 Dec 2026",
+      "body": "I recently purchased this amazing kettle and I am extremely satisfied. The quality is outstanding and it exceeded my expectations in every way. It is perfect for everyday use and looks premium on the counter. I highly recommend to anyone looking for quality."
+    }
+  },
+  {
+    "id": "review-03",
+    "format": "review",
+    "verdict": "real",
+    "tell": "A verified buyer mentions the exact cable length and a desk setup problem, which is hard to fake without using the product.",
+    "review": {
+      "product": "Lumen Desk Lamp, oak base",
+      "stars": 3,
+      "verified": true,
+      "title": "Light is fine, cable is too short for my desk",
+      "author": "Ivo M.",
+      "date": "9 Dec 2026",
+      "body": "The warm setting is pleasant and the oak base does not slide. The cable is only 1.2 metres, so I needed an extension to reach the socket behind the drawers. Three stars because the light itself is good."
+    }
+  },
+  {
+    "id": "review-04",
+    "format": "review",
+    "verdict": "fake",
+    "tell": "The text praises a 'sleek design' and 'seamless experience' without naming a single part of the product.",
+    "review": {
+      "product": "Lumen Desk Lamp, oak base",
+      "stars": 5,
+      "verified": false,
+      "title": "A seamless addition to any workspace",
+      "author": "Modern Home",
+      "date": "16 Dec 2026",
+      "body": "This lamp offers a sleek design and a seamless experience from the moment you unbox it. The quality is exceptional and it elevates the entire room. Whether you work late or read in the evening, it delivers reliable performance. A must-have for any modern home."
+    }
+  },
+  {
+    "id": "review-05",
+    "format": "review",
+    "verdict": "real",
+    "tell": "The reviewer compares the old model they owned and notes a battery drop on cold mornings.",
+    "review": {
+      "product": "Fieldnote Voice Recorder Mini",
+      "stars": 4,
+      "verified": true,
+      "title": "Clearer than the old Mini, battery dips in the cold",
+      "author": "Nia F.",
+      "date": "11 Dec 2026",
+      "body": "I used the previous Mini for two years. This one picks up quieter voices in a meeting room. On Tuesday morning, after the recorder sat in a cold bag, the battery fell from 80% to 55% in one hour. Fine once it warmed up."
+    }
+  },
+  {
+    "id": "review-06",
+    "format": "review",
+    "verdict": "fake",
+    "tell": "The review talks about a 'game-changer' and 'unparalleled performance' and never says how the recorder was used.",
+    "review": {
+      "product": "Fieldnote Voice Recorder Mini",
+      "stars": 5,
+      "verified": false,
+      "title": "A game-changer for busy professionals",
+      "author": "Tech Enthusiast",
+      "date": "17 Dec 2026",
+      "body": "This recorder is a game-changer. The unparalleled performance and intuitive design make it perfect for busy professionals. I was impressed by the premium feel and the overall value. If you want the best, look no further."
+    }
+  },
+  {
+    "id": "review-07",
+    "format": "review",
+    "verdict": "real",
+    "tell": "A one-star verified review is specific: the zip failed on the second trip and the seller reply is not needed to judge the detail.",
+    "review": {
+      "product": "Oak and Pine Weekender Bag",
+      "stars": 1,
+      "verified": true,
+      "title": "Zip split on the second trip",
+      "author": "Pia N.",
+      "date": "6 Dec 2026",
+      "body": "The canvas feels solid and the strap is comfortable. On the second trip the main zip split near the corner after a normal pack. I could still close it, but the teeth no longer meet. Disappointed because the rest of the bag is well made."
+    }
+  },
+  {
+    "id": "review-08",
+    "format": "review",
+    "verdict": "fake",
+    "tell": "Even the mild criticism is generic: 'could be slightly improved' with no example of what went wrong.",
+    "review": {
+      "product": "Oak and Pine Weekender Bag",
+      "stars": 4,
+      "verified": false,
+      "title": "Great bag with minor room for improvement",
+      "author": "Travel Lover",
+      "date": "12 Dec 2026",
+      "body": "This is a great bag overall. The quality is very good and it looks stylish. There is minor room for improvement, but nothing that takes away from the excellent experience. I would definitely buy again and recommend it to friends and family."
+    }
+  },
+  {
+    "id": "review-09",
+    "format": "review",
+    "verdict": "real",
+    "tell": "The reviewer gives the brew time they used and says the grinder setting that worked on their machine.",
+    "review": {
+      "product": "Copper Kite House Blend, 250g",
+      "stars": 4,
+      "verified": true,
+      "title": "Best at setting 12 on a Baratza Encore",
+      "author": "Samir B.",
+      "date": "8 Dec 2026",
+      "body": "Chocolate first, then a light citrus finish. I brew 15g to 250ml in a V60 for 2 minutes 40 seconds. Setting 12 on my Encore worked. Setting 10 tasted muddy. The bag valve leaked a few beans in the post, hence four stars."
+    }
+  },
+  {
+    "id": "review-10",
+    "format": "review",
+    "verdict": "fake",
+    "tell": "The review describes the coffee as 'a delightful symphony of flavours' and never mentions brew method or taste in ordinary words.",
+    "review": {
+      "product": "Copper Kite House Blend, 250g",
+      "stars": 5,
+      "verified": false,
+      "title": "A delightful symphony of flavours",
+      "author": "Coffee Connoisseur",
+      "date": "18 Dec 2026",
+      "body": "From the first sip, this blend offers a delightful symphony of flavours. The aroma is captivating and the finish is exquisite. It is the perfect companion for morning rituals and afternoon pauses alike. Truly a premium coffee experience."
+    }
+  },
+  {
+    "id": "review-11",
+    "format": "review",
+    "verdict": "real",
+    "tell": "A verified buyer notes the size chart was off by one size and that returns took six days.",
+    "review": {
+      "product": "Brightwell Studio Linen Shirt",
+      "stars": 3,
+      "verified": true,
+      "title": "Nice cloth, size chart runs small",
+      "author": "Jules O.",
+      "date": "4 Dec 2026",
+      "body": "The linen is soft after the first wash. I ordered my usual medium and the chest was tight when I sat down. The size chart said 102 cm and the tape read 98 cm. Return label arrived the next day and the refund took six days."
+    }
+  },
+  {
+    "id": "review-12",
+    "format": "review",
+    "verdict": "fake",
+    "tell": "The review praises 'impeccable craftsmanship' and 'timeless elegance' without mentioning fit, fabric or washing.",
+    "review": {
+      "product": "Brightwell Studio Linen Shirt",
+      "stars": 5,
+      "verified": false,
+      "title": "Impeccable craftsmanship and timeless elegance",
+      "author": "Style Edit",
+      "date": "13 Dec 2026",
+      "body": "This shirt is a celebration of impeccable craftsmanship and timeless elegance. Every detail feels considered, and the overall impression is one of quiet luxury. It transitions effortlessly from day to evening. I am thoroughly impressed."
+    }
+  },
+  {
+    "id": "review-13",
+    "format": "review",
+    "verdict": "real",
+    "tell": "The reviewer says the app crashed on a named screen and includes the phone model.",
+    "review": {
+      "product": "Lumen Desk mobile app",
+      "stars": 2,
+      "verified": true,
+      "title": "Crashes on the invoice screen, Pixel 8",
+      "author": "Quinn A.",
+      "date": "10 Dec 2026",
+      "body": "Tasks sync fine. Opening Invoices on a Pixel 8 running the December update closes the app every time. I can still raise invoices on the laptop. Support asked for a log file and replied the same afternoon, but the crash is still there."
+    }
+  },
+  {
+    "id": "review-14",
+    "format": "review",
+    "verdict": "fake",
+    "tell": "The review claims the app 'revolutionises productivity' and lists benefits that could apply to any software.",
+    "review": {
+      "product": "Lumen Desk mobile app",
+      "stars": 5,
+      "verified": false,
+      "title": "This app revolutionises productivity",
+      "author": "Busy Professional",
+      "date": "16 Dec 2026",
+      "body": "Lumen Desk revolutionises productivity. The interface is intuitive, the features are powerful, and the experience is seamless across devices. It has transformed the way I organise my day. I cannot imagine going back to my old workflow."
+    }
+  },
+  {
+    "id": "review-15",
+    "format": "review",
+    "verdict": "real",
+    "tell": "A real review of headphones mentions clamp force after 90 minutes and the exact bus route where isolation mattered.",
+    "review": {
+      "product": "Northline Quiet Buds",
+      "stars": 4,
+      "verified": true,
+      "title": "Good isolation, clamp gets sore after 90 minutes",
+      "author": "Farah Q.",
+      "date": "7 Dec 2026",
+      "body": "On the 42 bus the isolation cuts most of the engine noise. After about 90 minutes the clamp starts to ache above my ears. Call quality is fine indoors and a bit thin outdoors. I keep them for commuting, not all-day desk use."
+    }
+  },
+  {
+    "id": "review-16",
+    "format": "review",
+    "verdict": "fake",
+    "tell": "The review says the product 'checks all the boxes' and 'stands out in a crowded market' with no listening notes.",
+    "review": {
+      "product": "Northline Quiet Buds",
+      "stars": 5,
+      "verified": false,
+      "title": "Stands out in a crowded market",
+      "author": "Audio Fan",
+      "date": "15 Dec 2026",
+      "body": "These earbuds check all the boxes. Sound quality, comfort and battery life come together in a package that stands out in a crowded market. Whether you commute or work out, they deliver a premium experience. Highly recommended."
+    }
+  },
+  {
+    "id": "review-17",
+    "format": "review",
+    "verdict": "real",
+    "tell": "The reviewer measured the shelf and says the advertised width was 2 cm short of the listing.",
+    "review": {
+      "product": "Meridian Oak Shelf, 80 cm",
+      "stars": 3,
+      "verified": true,
+      "title": "Listing says 80 cm, tape says 78 cm",
+      "author": "Mo C.",
+      "date": "3 Dec 2026",
+      "body": "The oak colour matches the photo. I measured the shelf at 78 cm, not the 80 cm in the listing, so it does not fill the alcove. Brackets are sturdy. I am keeping it because the return shipping would cost more than the gap bothers me."
+    }
+  },
+  {
+    "id": "review-18",
+    "format": "review",
+    "verdict": "fake",
+    "tell": "The text is a polished product blurb: 'elevate your space' and 'crafted with care', not a buyer's account.",
+    "review": {
+      "product": "Meridian Oak Shelf, 80 cm",
+      "stars": 5,
+      "verified": false,
+      "title": "Elevate your space with this beautiful shelf",
+      "author": "Home Stylist",
+      "date": "14 Dec 2026",
+      "body": "This shelf will elevate your space. Crafted with care and designed for modern living, it brings warmth and function to any room. The finish is beautiful and the quality is immediately apparent. A wonderful addition to a curated home."
+    }
+  },
+  {
+    "id": "review-19",
+    "format": "review",
+    "verdict": "real",
+    "tell": "A verified review notes the pan warped on a high induction ring and names the hob brand.",
+    "review": {
+      "product": "Harbour Lane Steel Frying Pan, 28 cm",
+      "stars": 2,
+      "verified": true,
+      "title": "Warped on the large ring of my induction hob",
+      "author": "Elena R.",
+      "date": "5 Dec 2026",
+      "body": "Eggs slid well for the first week. After three high-heat sears on the large ring of a Bosch induction hob, the base rocked on the counter. Medium heat is fine. I would not buy it again for searing."
+    }
+  },
+  {
+    "id": "review-20",
+    "format": "review",
+    "verdict": "fake",
+    "tell": "The review repeats 'perfect' three times and never mentions cooking, heat or cleaning.",
+    "review": {
+      "product": "Harbour Lane Steel Frying Pan, 28 cm",
+      "stars": 5,
+      "verified": false,
+      "title": "Perfect pan, perfect results, perfect gift",
+      "author": "Kitchen Joy",
+      "date": "17 Dec 2026",
+      "body": "This pan is perfect. The quality is perfect and the results are perfect every time. It makes a perfect gift for anyone who loves to cook. I am so happy with this purchase and would buy it again without hesitation."
+    }
+  },
+  {
+    "id": "review-21",
+    "format": "review",
+    "verdict": "real",
+    "tell": "The reviewer gives the page count they read, the type size, and a complaint about the gutter on thick paper.",
+    "review": {
+      "product": "Fieldnote A5 Notebook, dotted",
+      "stars": 4,
+      "verified": true,
+      "title": "Paper is lovely, gutter is tight past page 80",
+      "author": "Hana I.",
+      "date": "2 Dec 2026",
+      "body": "I have filled 96 pages. The dots are faint enough to ignore and fountain-pen ink does not bleed. After page 80 the gutter is tight, so my handwriting shrinks near the spine. Still my favourite A5 this year."
+    }
+  },
+  {
+    "id": "review-22",
+    "format": "review",
+    "verdict": "fake",
+    "tell": "The review calls the notebook 'a must-have for creatives and professionals' and never mentions paper, ink or size.",
+    "review": {
+      "product": "Fieldnote A5 Notebook, dotted",
+      "stars": 5,
+      "verified": false,
+      "title": "A must-have for creatives and professionals",
+      "author": "Daily Planner",
+      "date": "11 Dec 2026",
+      "body": "This notebook is a must-have for creatives and professionals. It inspires productivity and makes planning a pleasure. The design is thoughtful and the quality is excellent. I use it every day and cannot recommend it enough."
+    }
+  },
+  {
+    "id": "review-23",
+    "format": "review",
+    "verdict": "real",
+    "tell": "A five-star verified review can still be real when it includes a small, specific limitation.",
+    "review": {
+      "product": "Clearwater Filter Jug, 2.4 litre",
+      "stars": 5,
+      "verified": true,
+      "title": "Tastes better, lid is fiddly with wet hands",
+      "author": "Ben H.",
+      "date": "1 Dec 2026",
+      "body": "The chlorine taste is gone after the first cartridge. I change the filter every four weeks as printed. The lid is fiddly when my hands are wet, so I leave it slightly ajar in the fridge. Five stars because the water tastes clean."
+    }
+  },
+  {
+    "id": "review-24",
+    "format": "review",
+    "verdict": "fake",
+    "tell": "The review mentions a feature the product does not have, a common generated-review slip.",
+    "review": {
+      "product": "Clearwater Filter Jug, 2.4 litre",
+      "stars": 5,
+      "verified": false,
+      "title": "Love the built-in temperature display",
+      "author": "Hydration Hero",
+      "date": "18 Dec 2026",
+      "body": "I love the built-in temperature display and the sleek handle. The water tastes refreshing and the jug looks premium on the counter. Setup was effortless and the smart indicator takes the guesswork out of filter changes."
+    }
+  },
+  {
+    "id": "review-25",
+    "format": "review",
+    "verdict": "real",
+    "tell": "The reviewer says the charger ran warm, quotes the wattage on the brick, and still kept it for travel.",
+    "review": {
+      "product": "SwiftParcel 65W USB-C Charger",
+      "stars": 4,
+      "verified": true,
+      "title": "Charges the laptop, brick runs warm",
+      "author": "Kit A.",
+      "date": "13 Dec 2026",
+      "body": "The brick is marked 65W and it charges my 14-inch laptop from 20% to 80% in about 50 minutes. After half an hour the brick is warm, not hot. The cable in the box is only 1 metre. Fine for a travel kit."
+    }
+  }
+]

@@ -1,0 +1,377 @@
+[
+  {
+    "id": "linkedin-01",
+    "format": "linkedin",
+    "verdict": "real",
+    "tell": "The post names a specific failed launch, a number that moved, and a messy lesson rather than a polished moral.",
+    "linkedin": {
+      "author": "Lena Brooks",
+      "role": "Product lead, Harbour Lane",
+      "connection": "1st",
+      "timeAgo": "3h",
+      "body": "We killed the self-serve trial on Tuesday. Conversion from trial to paid was 2.1% after six weeks, and support tickets doubled because people could not import last year's CSV.\n\nI still think self-serve is right for the next product. This one needed a person on the first call. Painful, but the queue is already quieter.",
+      "reactions": 48,
+      "comments": 11
+    }
+  },
+  {
+    "id": "linkedin-02",
+    "format": "linkedin",
+    "verdict": "fake",
+    "tell": "The cadence is generic: a hook, three tidy lessons, and a closing question that could sit under any job title.",
+    "linkedin": {
+      "author": "Jordan Hale",
+      "role": "Growth advisor",
+      "connection": "2nd",
+      "timeAgo": "5h",
+      "body": "Most teams do not fail because of strategy. They fail because of alignment.\n\nHere are 3 lessons I keep coming back to:\n1. Clarity beats intensity\n2. Feedback is a gift\n3. Consistency compounds\n\nThe future belongs to those who listen.\n\nWhat is one lesson that changed how you lead?",
+      "reactions": 312,
+      "comments": 87
+    }
+  },
+  {
+    "id": "linkedin-03",
+    "format": "linkedin",
+    "verdict": "real",
+    "tell": "A real hiring note includes the salary band, the actual stack and a blunt note about on-call, which generated posts rarely risk.",
+    "linkedin": {
+      "author": "Omar Haddad",
+      "role": "Engineering manager, Northline Analytics",
+      "connection": "1st",
+      "timeAgo": "1d",
+      "body": "We are hiring a backend engineer. Band is £58k to £68k. The work is Postgres, a small Go service and a lot of messy CSV imports from finance teams.\n\nThere is a weekday on-call rota, one week in six. If that is a deal-breaker, please do not apply and save us both the call.",
+      "reactions": 63,
+      "comments": 19
+    }
+  },
+  {
+    "id": "linkedin-04",
+    "format": "linkedin",
+    "verdict": "fake",
+    "tell": "The post leans on filler phrases such as 'in today's fast-paced landscape' and never names a product, team or result.",
+    "linkedin": {
+      "author": "Riley Chen",
+      "role": "Digital transformation partner",
+      "connection": "2nd",
+      "timeAgo": "8h",
+      "body": "In today's fast-paced landscape, organisations that embrace change will thrive. Those that wait will be left behind.\n\nInnovation is not a department. It is a mindset. When we empower people and unlock synergies, remarkable things happen.\n\nExcited to keep building what comes next.",
+      "reactions": 204,
+      "comments": 41
+    }
+  },
+  {
+    "id": "linkedin-05",
+    "format": "linkedin",
+    "verdict": "real",
+    "tell": "The author admits a specific mistake in a client workshop and names the slide that caused it.",
+    "linkedin": {
+      "author": "Amina Cole",
+      "role": "Researcher, Fieldnote Labs",
+      "connection": "1st",
+      "timeAgo": "6h",
+      "body": "I put the wrong denominator on slide 7 yesterday. The chart made a 4 point drop look like a collapse. A client analyst caught it in the room.\n\nI sent a corrected deck within the hour and wrote the formula on the speaker notes so I cannot hide it next time. Embarrassing, useful.",
+      "reactions": 91,
+      "comments": 14
+    }
+  },
+  {
+    "id": "linkedin-06",
+    "format": "linkedin",
+    "verdict": "fake",
+    "tell": "Every sentence is balanced and inspirational, with no date, no metric and no awkward detail a person would leave in.",
+    "linkedin": {
+      "author": "Morgan Ellis",
+      "role": "People and culture lead",
+      "connection": "2nd",
+      "timeAgo": "12h",
+      "body": "Great teams are built on trust, not titles.\n\nWhen people feel seen, they do their best work. When leaders stay curious, culture becomes a competitive advantage.\n\nI am grateful for every conversation that reminds me why this work matters.\n\nHere is to leading with empathy.",
+      "reactions": 176,
+      "comments": 33
+    }
+  },
+  {
+    "id": "linkedin-07",
+    "format": "linkedin",
+    "verdict": "real",
+    "tell": "The post quotes a support ticket phrase and a workaround the team shipped on Thursday, which is too specific for generic slop.",
+    "linkedin": {
+      "author": "Ben Hart",
+      "role": "Support engineer, Lumen Desk",
+      "connection": "1st",
+      "timeAgo": "9h",
+      "body": "Three customers wrote the same sentence this week: 'the export finished but the file is empty'.\n\nCause: we closed the stream before the last page flushed when the report had exactly 500 rows. Fix went out Thursday at 16:40. If you still see it, send the report id.",
+      "reactions": 37,
+      "comments": 8
+    }
+  },
+  {
+    "id": "linkedin-08",
+    "format": "linkedin",
+    "verdict": "fake",
+    "tell": "The 'I am humbled to announce' opener plus a vague list of values is a common generated announcement pattern.",
+    "linkedin": {
+      "author": "Casey Nguyen",
+      "role": "Founder",
+      "connection": "2nd",
+      "timeAgo": "2d",
+      "body": "I am humbled to announce that I am starting a new chapter.\n\nThis journey has taught me resilience, gratitude and the power of community. I could not have done it without the mentors who believed in me.\n\nOnwards to bigger challenges and meaningful impact.",
+      "reactions": 428,
+      "comments": 96
+    }
+  },
+  {
+    "id": "linkedin-09",
+    "format": "linkedin",
+    "verdict": "real",
+    "tell": "A real conference recap names the talk that ran long and the question the author could not answer.",
+    "linkedin": {
+      "author": "Priya Shah",
+      "role": "Talent partner, Fieldnote Talent",
+      "connection": "1st",
+      "timeAgo": "1d",
+      "body": "Useful morning at the Copper Kite product session. The pricing talk ran 20 minutes over, and someone asked how we handle refunds when a seat is unused. I did not have a clean answer.\n\nI am writing that policy down this week instead of improvising it again.",
+      "reactions": 29,
+      "comments": 6
+    }
+  },
+  {
+    "id": "linkedin-10",
+    "format": "linkedin",
+    "verdict": "fake",
+    "tell": "The post uses a numbered framework with abstract nouns and ends by asking readers to 'drop a comment if this resonates'.",
+    "linkedin": {
+      "author": "Taylor Brooks",
+      "role": "Leadership coach",
+      "connection": "2nd",
+      "timeAgo": "7h",
+      "body": "High-performing teams share 4 quiet habits:\n\n1. Psychological safety\n2. Relentless prioritisation\n3. Radical ownership\n4. Continuous learning\n\nNone of these show up on a dashboard. All of them show up in the results.\n\nDrop a comment if this resonates.",
+      "reactions": 267,
+      "comments": 74
+    }
+  },
+  {
+    "id": "linkedin-11",
+    "format": "linkedin",
+    "verdict": "real",
+    "tell": "The author gives a before-and-after queue time and admits the first fix made evenings worse.",
+    "linkedin": {
+      "author": "Hana Ito",
+      "role": "Operations, Meridian Office Co",
+      "connection": "1st",
+      "timeAgo": "4h",
+      "body": "Reception wait time was 11 minutes at 09:00. We moved badge printing to the day before, and the morning queue fell to 4 minutes.\n\nThe first version made evenings worse because visitors arrived before their host had printed anything. We now print at 16:30.",
+      "reactions": 42,
+      "comments": 9
+    }
+  },
+  {
+    "id": "linkedin-12",
+    "format": "linkedin",
+    "verdict": "fake",
+    "tell": "The language is smooth and universal: 'unlock potential', 'drive meaningful outcomes', with no workplace detail.",
+    "linkedin": {
+      "author": "Jamie Patel",
+      "role": "Strategy consultant",
+      "connection": "2nd",
+      "timeAgo": "10h",
+      "body": "The best leaders do not have all the answers. They create the conditions for others to find them.\n\nWhen we unlock potential and stay close to the customer, we drive meaningful outcomes that last.\n\nProud of the teams doing this work every day.",
+      "reactions": 188,
+      "comments": 29
+    }
+  },
+  {
+    "id": "linkedin-13",
+    "format": "linkedin",
+    "verdict": "real",
+    "tell": "A real promotion post names the team, the project that slipped, and the colleague who covered the gap.",
+    "linkedin": {
+      "author": "Dev Patel",
+      "role": "Now senior analyst, Harbour Lane",
+      "connection": "1st",
+      "timeAgo": "2d",
+      "body": "I have been made senior analyst. The bit I am proudest of is the billing rewrite that slipped by nine days in October. Rosa Mendes stayed late twice to reconcile the old ledger so we could still close the month.\n\nThank you to the finance team for being patient with the messy middle.",
+      "reactions": 114,
+      "comments": 27
+    }
+  },
+  {
+    "id": "linkedin-14",
+    "format": "linkedin",
+    "verdict": "fake",
+    "tell": "The post is a stack of emoji bullets and stock phrases, with a call to 'agree or disagree' rather than a real point.",
+    "linkedin": {
+      "author": "Alex Rivera",
+      "role": "Career mentor",
+      "connection": "2nd",
+      "timeAgo": "6h",
+      "body": "Success leaves clues.\n\n🔹 Show up early\n🔹 Stay curious\n🔹 Protect your energy\n🔹 Celebrate small wins\n\nYour network is your net worth, but your habits are your foundation.\n\nAgree or disagree?",
+      "reactions": 351,
+      "comments": 102
+    }
+  },
+  {
+    "id": "linkedin-15",
+    "format": "linkedin",
+    "verdict": "real",
+    "tell": "The post includes a screenshot-level detail: the CSV column that broke the import and the temporary filename.",
+    "linkedin": {
+      "author": "Chloe Nguyen",
+      "role": "Data analyst, Northline Analytics",
+      "connection": "1st",
+      "timeAgo": "11h",
+      "body": "If your import fails on column 'VAT code ', check the trailing space. We spent Monday morning on a file called ledger_final_v7.csv that looked identical to v6.\n\nTrimmed headers now run automatically. The error message still says 'unknown column', which I will fix next.",
+      "reactions": 55,
+      "comments": 13
+    }
+  },
+  {
+    "id": "linkedin-16",
+    "format": "linkedin",
+    "verdict": "fake",
+    "tell": "The writing repeats the same idea three times in slightly different words, a common generated rhythm.",
+    "linkedin": {
+      "author": "Samira Holt",
+      "role": "Brand strategist",
+      "connection": "2nd",
+      "timeAgo": "14h",
+      "body": "Authenticity matters. People can tell when a brand is authentic. And when a brand is authentic, trust follows.\n\nTrust is the foundation of every lasting relationship. Without trust, even the best campaign will struggle.\n\nThat is why authenticity will always come first.",
+      "reactions": 143,
+      "comments": 22
+    }
+  },
+  {
+    "id": "linkedin-17",
+    "format": "linkedin",
+    "verdict": "real",
+    "tell": "A real customer-research note quotes one participant and says the sample was only nine people.",
+    "linkedin": {
+      "author": "Gus Brennan",
+      "role": "UX researcher, Lumen Desk",
+      "connection": "1st",
+      "timeAgo": "1d",
+      "body": "We spoke to nine finance admins last week. Seven said they export to CSV because the PDF total is hard to copy.\n\nOne person, Ivo, said: 'I just photograph the screen and type it again.' Small sample, but it is enough to stop arguing about a nicer PDF.",
+      "reactions": 46,
+      "comments": 10
+    }
+  },
+  {
+    "id": "linkedin-18",
+    "format": "linkedin",
+    "verdict": "fake",
+    "tell": "The post offers a 'game-changing' takeaway and a polished moral without a single concrete example.",
+    "linkedin": {
+      "author": "Noah Bennett",
+      "role": "Innovation speaker",
+      "connection": "2nd",
+      "timeAgo": "3h",
+      "body": "Yesterday I was reminded of a game-changing truth: disruption favours the prepared.\n\nThe companies that win are not the loudest. They are the ones willing to rethink everything.\n\nStay hungry. Stay humble. The next chapter is already being written.",
+      "reactions": 219,
+      "comments": 38
+    }
+  },
+  {
+    "id": "linkedin-19",
+    "format": "linkedin",
+    "verdict": "real",
+    "tell": "The author lists the exact tools dropped from the stack and the monthly cost that disappeared.",
+    "linkedin": {
+      "author": "Elena Rossi",
+      "role": "Managing director, Harbour Lane",
+      "connection": "1st",
+      "timeAgo": "2d",
+      "body": "We cancelled two tools this month: a second survey product and a slide library nobody opened after March. Combined saving is £410 a month.\n\nThe awkward part was telling the vendor who had been helpful. I sent the note myself rather than leaving it to procurement.",
+      "reactions": 72,
+      "comments": 16
+    }
+  },
+  {
+    "id": "linkedin-20",
+    "format": "linkedin",
+    "verdict": "fake",
+    "tell": "The opening question, the tidy triad and the inspirational close are interchangeable with thousands of generated posts.",
+    "linkedin": {
+      "author": "Chris Dalton",
+      "role": "Executive coach",
+      "connection": "2nd",
+      "timeAgo": "9h",
+      "body": "What if the obstacle is the way?\n\nPressure can refine us. Setbacks can teach us. Uncertainty can sharpen us.\n\nThe leaders who last are the ones who keep showing up with intention.\n\nWishing you a focused and meaningful week ahead.",
+      "reactions": 198,
+      "comments": 44
+    }
+  },
+  {
+    "id": "linkedin-21",
+    "format": "linkedin",
+    "verdict": "real",
+    "tell": "A real incident note gives the outage window, the user impact and the one check that was missed.",
+    "linkedin": {
+      "author": "Kit Alvarez",
+      "role": "SRE, Northline Analytics",
+      "connection": "1st",
+      "timeAgo": "5h",
+      "body": "Status page was red from 07:12 to 07:41. About 1,800 report loads failed. Root cause: a certificate renewed on the staging host, not production, and the monitor only checked staging.\n\nWe have added a production probe. Sorry to anyone who started the day with a blank dashboard.",
+      "reactions": 81,
+      "comments": 18
+    }
+  },
+  {
+    "id": "linkedin-22",
+    "format": "linkedin",
+    "verdict": "fake",
+    "tell": "The post claims a sweeping lesson from 'a conversation that stayed with me' but never says who spoke or what was said.",
+    "linkedin": {
+      "author": "Dana Walsh",
+      "role": "Organisational psychologist",
+      "connection": "2nd",
+      "timeAgo": "16h",
+      "body": "I had a conversation recently that stayed with me.\n\nIt reminded me that listening is a skill, not a personality trait. When we listen fully, people feel valued. When people feel valued, they contribute more.\n\nWho has listened to you well lately?",
+      "reactions": 164,
+      "comments": 51
+    }
+  },
+  {
+    "id": "linkedin-23",
+    "format": "linkedin",
+    "verdict": "real",
+    "tell": "The post names the spreadsheet tab, the person who owns it, and the Friday deadline that forced the tidy-up.",
+    "linkedin": {
+      "author": "Rosa Mendes",
+      "role": "Finance manager, Harbour Lane",
+      "connection": "1st",
+      "timeAgo": "8h",
+      "body": "The tab called 'misc old' in the close workbook had 46 rows with no owner. I asked each cost-centre lead to claim or delete theirs by Friday.\n\nWe are down to 5. Month-end will still be ugly, but at least the ugly bits have names.",
+      "reactions": 33,
+      "comments": 7
+    }
+  },
+  {
+    "id": "linkedin-24",
+    "format": "linkedin",
+    "verdict": "fake",
+    "tell": "The copy uses 'delve', 'tapestry' and 'ever-evolving', a cluster of generated-language tells.",
+    "linkedin": {
+      "author": "Robin Keats",
+      "role": "Thought leader",
+      "connection": "2nd",
+      "timeAgo": "4h",
+      "body": "Let us delve into the tapestry of modern work. In an ever-evolving landscape, the ability to adapt is no longer optional.\n\nThose who weave curiosity into daily practice will navigate complexity with confidence.\n\nThe journey is the destination.",
+      "reactions": 121,
+      "comments": 19
+    }
+  },
+  {
+    "id": "linkedin-25",
+    "format": "linkedin",
+    "verdict": "fake",
+    "tell": "A hiring post with no salary, no stack and a promise that 'rockstars will thrive' is generic generated recruiting copy.",
+    "linkedin": {
+      "author": "Skyline Talent Hub",
+      "role": "Hiring partner",
+      "connection": "2nd",
+      "timeAgo": "1d",
+      "body": "We are looking for passionate rockstars who thrive in a dynamic environment.\n\nIf you are a self-starter who loves wearing many hats and making an impact, we want to hear from you.\n\nCompetitive package. Fast-paced culture. Apply today and be part of something bigger.",
+      "reactions": 57,
+      "comments": 4
+    }
+  }
+]

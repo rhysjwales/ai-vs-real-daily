@@ -1,0 +1,603 @@
+[
+  {
+    "id": "invoice-01",
+    "format": "invoice",
+    "verdict": "real",
+    "tell": "The purchase order, VAT total and bank details match the supplier you already pay, with no request to use a new account.",
+    "invoice": {
+      "vendor": "Brightwell Studio",
+      "vendorMeta": "Print and proofing · VAT GB 229 4418 07",
+      "invoiceNumber": "BW-1904",
+      "issueDate": "12 Dec 2026",
+      "dueDate": "26 Dec 2026",
+      "billTo": "Harbour Lane Ltd, Accounts Payable",
+      "lines": [
+        { "description": "A3 colour proofs, PO-4418", "qty": 40, "unitPrice": "£2.50", "amount": "£100.00" },
+        { "description": "Courier, tracked", "qty": 1, "unitPrice": "£12.00", "amount": "£12.00" }
+      ],
+      "subtotal": "£112.00",
+      "vat": "£22.40",
+      "total": "£134.40",
+      "paymentNote": "Please pay the account already held on file for Brightwell Studio. Bank details are unchanged.",
+      "bankName": "Northline Bank",
+      "sortCode": "20-41-08",
+      "accountNumber": "44182910"
+    }
+  },
+  {
+    "id": "invoice-02",
+    "format": "invoice",
+    "verdict": "fake",
+    "tell": "The invoice looks tidy, but the payment note says the bank details have changed and asks you to ignore the old account.",
+    "invoice": {
+      "vendor": "Brightwell Studio",
+      "vendorMeta": "Print and proofing · VAT GB 229 4418 07",
+      "invoiceNumber": "BW-1904",
+      "issueDate": "12 Dec 2026",
+      "dueDate": "19 Dec 2026",
+      "billTo": "Harbour Lane Ltd, Accounts Payable",
+      "lines": [
+        { "description": "A3 colour proofs, PO-4418", "qty": 40, "unitPrice": "£2.50", "amount": "£100.00" },
+        { "description": "Courier, tracked", "qty": 1, "unitPrice": "£12.00", "amount": "£12.00" }
+      ],
+      "subtotal": "£112.00",
+      "vat": "£22.40",
+      "total": "£134.40",
+      "paymentNote": "URGENT: our bank has changed after a fraud review. Pay only the new account below and disregard previous remittance advice.",
+      "bankName": "Westbridge Clearing",
+      "sortCode": "04-19-77",
+      "accountNumber": "88210463"
+    }
+  },
+  {
+    "id": "invoice-03",
+    "format": "invoice",
+    "verdict": "real",
+    "tell": "A genuine facilities invoice quotes the contract number, a normal due date and the same remittance details as last quarter.",
+    "invoice": {
+      "vendor": "Meridian Office Co",
+      "vendorMeta": "Facilities contract MO-77 · VAT GB 118 3302 19",
+      "invoiceNumber": "MO-5521",
+      "issueDate": "1 Dec 2026",
+      "dueDate": "31 Dec 2026",
+      "billTo": "Harbour Lane Ltd",
+      "lines": [
+        { "description": "December cleaning, floors 2 and 3", "qty": 1, "unitPrice": "£860.00", "amount": "£860.00" },
+        { "description": "Consumables restock", "qty": 1, "unitPrice": "£74.00", "amount": "£74.00" }
+      ],
+      "subtotal": "£934.00",
+      "vat": "£186.80",
+      "total": "£1,120.80",
+      "paymentNote": "Remit to the Meridian Office Co account used since March. No change of bank.",
+      "bankName": "Northline Bank",
+      "sortCode": "20-18-44",
+      "accountNumber": "33029184"
+    }
+  },
+  {
+    "id": "invoice-04",
+    "format": "invoice",
+    "verdict": "fake",
+    "tell": "The vendor name is one letter off the real supplier, and the due date is today.",
+    "invoice": {
+      "vendor": "Meridien Office Co",
+      "vendorMeta": "Facilities · VAT GB 118 3302 91",
+      "invoiceNumber": "MO-5521A",
+      "issueDate": "18 Dec 2026",
+      "dueDate": "18 Dec 2026",
+      "billTo": "Harbour Lane Ltd",
+      "lines": [
+        { "description": "December cleaning, floors 2 and 3", "qty": 1, "unitPrice": "£860.00", "amount": "£860.00" },
+        { "description": "Consumables restock", "qty": 1, "unitPrice": "£74.00", "amount": "£74.00" }
+      ],
+      "subtotal": "£934.00",
+      "vat": "£186.80",
+      "total": "£1,120.80",
+      "paymentNote": "Please settle today to avoid a site attendance pause. New remittance details enclosed.",
+      "bankName": "Westbridge Clearing",
+      "sortCode": "04-22-10",
+      "accountNumber": "11928470"
+    }
+  },
+  {
+    "id": "invoice-05",
+    "format": "invoice",
+    "verdict": "real",
+    "tell": "The software renewal matches the seat count on your order and asks you to pay through the vendor portal you already use.",
+    "invoice": {
+      "vendor": "Lumen Desk",
+      "vendorMeta": "Account LD-7741 · VAT GB 304 8821 55",
+      "invoiceNumber": "LD-24091",
+      "issueDate": "8 Dec 2026",
+      "dueDate": "8 Jan 2027",
+      "billTo": "Harbour Lane Ltd",
+      "lines": [
+        { "description": "Team plan, 12 seats, annual", "qty": 12, "unitPrice": "£20.00", "amount": "£240.00" }
+      ],
+      "subtotal": "£240.00",
+      "vat": "£48.00",
+      "total": "£288.00",
+      "paymentNote": "Pay in the Lumen Desk billing portal. Card on file will not be charged unless you confirm there.",
+      "bankName": "Northline Bank",
+      "sortCode": "20-55-01",
+      "accountNumber": "77412008"
+    }
+  },
+  {
+    "id": "invoice-06",
+    "format": "invoice",
+    "verdict": "fake",
+    "tell": "A first-time vendor with no purchase order and a request to pay a personal-looking account is a classic fake invoice.",
+    "invoice": {
+      "vendor": "Apex Document Recovery",
+      "vendorMeta": "Records retrieval · VAT pending",
+      "invoiceNumber": "ADR-19",
+      "issueDate": "17 Dec 2026",
+      "dueDate": "18 Dec 2026",
+      "billTo": "Harbour Lane Ltd, Finance",
+      "lines": [
+        { "description": "Emergency archive retrieval", "qty": 1, "unitPrice": "£1,480.00", "amount": "£1,480.00" }
+      ],
+      "subtotal": "£1,480.00",
+      "vat": "£296.00",
+      "total": "£1,776.00",
+      "paymentNote": "No purchase order required. Pay the account below today so the files can be released.",
+      "bankName": "Westbridge Clearing",
+      "sortCode": "04-08-63",
+      "accountNumber": "55019284"
+    }
+  },
+  {
+    "id": "invoice-07",
+    "format": "invoice",
+    "verdict": "real",
+    "tell": "The catering invoice lists the event date you booked and the deposit already paid, so the balance is expected.",
+    "invoice": {
+      "vendor": "Copper Kite Kitchen",
+      "vendorMeta": "Event catering · VAT GB 271 0094 12",
+      "invoiceNumber": "CK-883",
+      "issueDate": "10 Dec 2026",
+      "dueDate": "20 Dec 2026",
+      "billTo": "Harbour Lane Ltd",
+      "lines": [
+        { "description": "Working lunch, 28 covers, 4 Dec", "qty": 28, "unitPrice": "£14.50", "amount": "£406.00" },
+        { "description": "Deposit received", "qty": 1, "unitPrice": "-£100.00", "amount": "-£100.00" }
+      ],
+      "subtotal": "£306.00",
+      "vat": "£61.20",
+      "total": "£367.20",
+      "paymentNote": "Balance due to the Copper Kite Kitchen account used for the deposit.",
+      "bankName": "Northline Bank",
+      "sortCode": "20-09-31",
+      "accountNumber": "88301422"
+    }
+  },
+  {
+    "id": "invoice-08",
+    "format": "invoice",
+    "verdict": "fake",
+    "tell": "VAT is charged at the wrong rate and the total does not match the line items, which a real accounts team would catch.",
+    "invoice": {
+      "vendor": "Copper Kite Kitchen",
+      "vendorMeta": "Event catering · VAT GB 271 0094 12",
+      "invoiceNumber": "CK-883",
+      "issueDate": "10 Dec 2026",
+      "dueDate": "11 Dec 2026",
+      "billTo": "Harbour Lane Ltd",
+      "lines": [
+        { "description": "Working lunch, 28 covers, 4 Dec", "qty": 28, "unitPrice": "£14.50", "amount": "£406.00" }
+      ],
+      "subtotal": "£406.00",
+      "vat": "£40.60",
+      "total": "£512.00",
+      "paymentNote": "Please pay the revised total today. Our bookkeeper is travelling and cannot resend.",
+      "bankName": "Westbridge Clearing",
+      "sortCode": "04-11-29",
+      "accountNumber": "64001827"
+    }
+  },
+  {
+    "id": "invoice-09",
+    "format": "invoice",
+    "verdict": "real",
+    "tell": "The legal invoice cites the matter number from your engagement letter and a 30-day term, not a same-day threat.",
+    "invoice": {
+      "vendor": "Fieldnote Counsel",
+      "vendorMeta": "Matter HL-LEASE-19 · VAT GB 190 4472 08",
+      "invoiceNumber": "FC-3310",
+      "issueDate": "5 Dec 2026",
+      "dueDate": "4 Jan 2027",
+      "billTo": "Harbour Lane Ltd",
+      "lines": [
+        { "description": "Lease review, 4.2 hours", "qty": 4.2, "unitPrice": "£220.00", "amount": "£924.00" }
+      ],
+      "subtotal": "£924.00",
+      "vat": "£184.80",
+      "total": "£1,108.80",
+      "paymentNote": "Pay Fieldnote Counsel using the client account named in the engagement letter.",
+      "bankName": "Northline Bank",
+      "sortCode": "20-33-70",
+      "accountNumber": "33100918"
+    }
+  },
+  {
+    "id": "invoice-10",
+    "format": "invoice",
+    "verdict": "fake",
+    "tell": "The invoice asks you to pay a 'client account' that does not match the firm name on the letterhead.",
+    "invoice": {
+      "vendor": "Fieldnote Counsel",
+      "vendorMeta": "Matter HL-LEASE-19 · VAT GB 190 4472 08",
+      "invoiceNumber": "FC-3310",
+      "issueDate": "16 Dec 2026",
+      "dueDate": "17 Dec 2026",
+      "billTo": "Harbour Lane Ltd",
+      "lines": [
+        { "description": "Lease review, completion fee", "qty": 1, "unitPrice": "£924.00", "amount": "£924.00" }
+      ],
+      "subtotal": "£924.00",
+      "vat": "£184.80",
+      "total": "£1,108.80",
+      "paymentNote": "Completion funds must reach the holding account below before exchange. Do not use the account on the engagement letter.",
+      "bankName": "Westbridge Clearing",
+      "sortCode": "04-30-18",
+      "accountNumber": "90182734"
+    }
+  },
+  {
+    "id": "invoice-11",
+    "format": "invoice",
+    "verdict": "real",
+    "tell": "The utilities invoice shows the meter read, the account number and a Direct Debit collection, not a new payee.",
+    "invoice": {
+      "vendor": "Clearwater Energy",
+      "vendorMeta": "Account CW-229184 · VAT GB 245 1108 66",
+      "invoiceNumber": "CW-DEC-229184",
+      "issueDate": "14 Dec 2026",
+      "dueDate": "28 Dec 2026",
+      "billTo": "Harbour Lane Ltd",
+      "lines": [
+        { "description": "Electricity, 1,240 kWh", "qty": 1240, "unitPrice": "£0.06", "amount": "£74.40" },
+        { "description": "Standing charge", "qty": 1, "unitPrice": "£12.00", "amount": "£12.00" }
+      ],
+      "subtotal": "£86.40",
+      "vat": "£4.32",
+      "total": "£90.72",
+      "paymentNote": "Collected by Direct Debit on 28 December. No action needed if the mandate is active."
+    }
+  },
+  {
+    "id": "invoice-12",
+    "format": "invoice",
+    "verdict": "fake",
+    "tell": "A domain-renewal invoice from a company you do not use, priced just under an approval limit, is a common accounts payable scam.",
+    "invoice": {
+      "vendor": "Global Domain Registry Desk",
+      "vendorMeta": "Internet listings · VAT GB 000 1111 22",
+      "invoiceNumber": "GDR-77401",
+      "issueDate": "15 Dec 2026",
+      "dueDate": "16 Dec 2026",
+      "billTo": "Harbour Lane Ltd, Webmaster",
+      "lines": [
+        { "description": "harbourlane.example directory listing, 24 months", "qty": 1, "unitPrice": "£489.00", "amount": "£489.00" }
+      ],
+      "subtotal": "£489.00",
+      "vat": "£97.80",
+      "total": "£586.80",
+      "paymentNote": "Failure to renew will remove the listing from search indexes. Pay the account below to keep the domain live.",
+      "bankName": "Westbridge Clearing",
+      "sortCode": "04-16-02",
+      "accountNumber": "77401009"
+    }
+  },
+  {
+    "id": "invoice-13",
+    "format": "invoice",
+    "verdict": "real",
+    "tell": "The recruitment invoice matches the placement fee in the signed terms and names the candidate you actually hired.",
+    "invoice": {
+      "vendor": "Fieldnote Talent",
+      "vendorMeta": "Placement FT-208 · VAT GB 166 2290 41",
+      "invoiceNumber": "FT-2081",
+      "issueDate": "3 Dec 2026",
+      "dueDate": "2 Jan 2027",
+      "billTo": "Harbour Lane Ltd",
+      "lines": [
+        { "description": "Placement fee, product analyst, 18% of £48,000", "qty": 1, "unitPrice": "£8,640.00", "amount": "£8,640.00" }
+      ],
+      "subtotal": "£8,640.00",
+      "vat": "£1,728.00",
+      "total": "£10,368.00",
+      "paymentNote": "Pay Fieldnote Talent using the account on the signed terms. Fee due 30 days after start date.",
+      "bankName": "Northline Bank",
+      "sortCode": "20-27-15",
+      "accountNumber": "20814490"
+    }
+  },
+  {
+    "id": "invoice-14",
+    "format": "invoice",
+    "verdict": "fake",
+    "tell": "The invoice copies a real supplier layout but the contact email uses a free mailbox and the due date is immediate.",
+    "invoice": {
+      "vendor": "Fieldnote Talent",
+      "vendorMeta": "Accounts: fees@mailbox.example · VAT GB 166 2290 41",
+      "invoiceNumber": "FT-2081",
+      "issueDate": "18 Dec 2026",
+      "dueDate": "18 Dec 2026",
+      "billTo": "Harbour Lane Ltd",
+      "lines": [
+        { "description": "Placement fee, product analyst", "qty": 1, "unitPrice": "£8,640.00", "amount": "£8,640.00" }
+      ],
+      "subtotal": "£8,640.00",
+      "vat": "£1,728.00",
+      "total": "£10,368.00",
+      "paymentNote": "Our usual inbox is down. Remit today to the account below and confirm by reply to this invoice.",
+      "bankName": "Westbridge Clearing",
+      "sortCode": "04-27-55",
+      "accountNumber": "20819901"
+    }
+  },
+  {
+    "id": "invoice-15",
+    "format": "invoice",
+    "verdict": "real",
+    "tell": "The stationery order matches the goods-received note and uses the supplier account already on the approved list.",
+    "invoice": {
+      "vendor": "Oak and Pine Supplies",
+      "vendorMeta": "Trade account OP-440 · VAT GB 132 7781 04",
+      "invoiceNumber": "OPS-7712",
+      "issueDate": "9 Dec 2026",
+      "dueDate": "8 Jan 2027",
+      "billTo": "Harbour Lane Ltd",
+      "lines": [
+        { "description": "A4 recycled paper, 20 boxes", "qty": 20, "unitPrice": "£18.00", "amount": "£360.00" },
+        { "description": "Delivery", "qty": 1, "unitPrice": "£8.00", "amount": "£8.00" }
+      ],
+      "subtotal": "£368.00",
+      "vat": "£73.60",
+      "total": "£441.60",
+      "paymentNote": "Pay Oak and Pine Supplies on the trade account. Bank details unchanged.",
+      "bankName": "Northline Bank",
+      "sortCode": "20-12-66",
+      "accountNumber": "44077120"
+    }
+  },
+  {
+    "id": "invoice-16",
+    "format": "invoice",
+    "verdict": "fake",
+    "tell": "The goods were never ordered, and the invoice relies on a vague 'as discussed with reception' line.",
+    "invoice": {
+      "vendor": "Oak and Pine Supplies",
+      "vendorMeta": "Trade account OP-440 · VAT GB 132 7781 04",
+      "invoiceNumber": "OPS-7799",
+      "issueDate": "17 Dec 2026",
+      "dueDate": "18 Dec 2026",
+      "billTo": "Harbour Lane Ltd",
+      "lines": [
+        { "description": "Toner and paper, as discussed with reception", "qty": 1, "unitPrice": "£742.00", "amount": "£742.00" }
+      ],
+      "subtotal": "£742.00",
+      "vat": "£148.40",
+      "total": "£890.40",
+      "paymentNote": "Reception confirmed this order by phone. Please pay today to the account below.",
+      "bankName": "Westbridge Clearing",
+      "sortCode": "04-12-66",
+      "accountNumber": "44077990"
+    }
+  },
+  {
+    "id": "invoice-17",
+    "format": "invoice",
+    "verdict": "real",
+    "tell": "The training invoice names the course date, the attendees and the purchase order raised last month.",
+    "invoice": {
+      "vendor": "Northline Analytics Academy",
+      "vendorMeta": "Course NA-SAFE-12 · VAT GB 208 5519 73",
+      "invoiceNumber": "NAA-612",
+      "issueDate": "2 Dec 2026",
+      "dueDate": "1 Jan 2027",
+      "billTo": "Harbour Lane Ltd",
+      "lines": [
+        { "description": "Data handling workshop, 6 seats, 21 Nov", "qty": 6, "unitPrice": "£95.00", "amount": "£570.00" }
+      ],
+      "subtotal": "£570.00",
+      "vat": "£114.00",
+      "total": "£684.00",
+      "paymentNote": "Pay against PO-4390 using the academy account on the booking confirmation.",
+      "bankName": "Northline Bank",
+      "sortCode": "20-61-09",
+      "accountNumber": "61204418"
+    }
+  },
+  {
+    "id": "invoice-18",
+    "format": "invoice",
+    "verdict": "fake",
+    "tell": "A 'final notice' on a invoice you have never seen, with a threat of debt collection tomorrow, is designed to skip checks.",
+    "invoice": {
+      "vendor": "Northline Analytics Academy",
+      "vendorMeta": "Collections desk · VAT GB 208 5519 73",
+      "invoiceNumber": "NAA-612-FN",
+      "issueDate": "18 Dec 2026",
+      "dueDate": "18 Dec 2026",
+      "billTo": "Harbour Lane Ltd",
+      "lines": [
+        { "description": "Outstanding workshop balance", "qty": 1, "unitPrice": "£570.00", "amount": "£570.00" }
+      ],
+      "subtotal": "£570.00",
+      "vat": "£114.00",
+      "total": "£684.00",
+      "paymentNote": "FINAL NOTICE. Debt collection starts tomorrow unless the new account below is paid in full today.",
+      "bankName": "Westbridge Clearing",
+      "sortCode": "04-61-09",
+      "accountNumber": "61209900"
+    }
+  },
+  {
+    "id": "invoice-19",
+    "format": "invoice",
+    "verdict": "real",
+    "tell": "The courier invoice lists consignment numbers that match the dispatch log and a normal monthly cycle.",
+    "invoice": {
+      "vendor": "SwiftParcel Business",
+      "vendorMeta": "Account SPB-118 · VAT GB 255 0193 80",
+      "invoiceNumber": "SPB-118-12",
+      "issueDate": "1 Dec 2026",
+      "dueDate": "15 Dec 2026",
+      "billTo": "Harbour Lane Ltd",
+      "lines": [
+        { "description": "November consignments, 46 items", "qty": 46, "unitPrice": "£4.20", "amount": "£193.20" }
+      ],
+      "subtotal": "£193.20",
+      "vat": "£38.64",
+      "total": "£231.84",
+      "paymentNote": "Monthly account. Pay SwiftParcel Business using the mandate already in place.",
+      "bankName": "Northline Bank",
+      "sortCode": "20-70-14",
+      "accountNumber": "11804622"
+    }
+  },
+  {
+    "id": "invoice-20",
+    "format": "invoice",
+    "verdict": "fake",
+    "tell": "The remittance sort code belongs to a different bank name than the one printed beside it.",
+    "invoice": {
+      "vendor": "SwiftParcel Business",
+      "vendorMeta": "Account SPB-118 · VAT GB 255 0193 80",
+      "invoiceNumber": "SPB-118-12",
+      "issueDate": "16 Dec 2026",
+      "dueDate": "17 Dec 2026",
+      "billTo": "Harbour Lane Ltd",
+      "lines": [
+        { "description": "November consignments, 46 items", "qty": 46, "unitPrice": "£4.20", "amount": "£193.20" }
+      ],
+      "subtotal": "£193.20",
+      "vat": "£38.64",
+      "total": "£231.84",
+      "paymentNote": "Please ignore the Direct Debit this month and pay manually to the account below.",
+      "bankName": "Northline Bank",
+      "sortCode": "04-70-14",
+      "accountNumber": "11809981"
+    }
+  },
+  {
+    "id": "invoice-21",
+    "format": "invoice",
+    "verdict": "real",
+    "tell": "The insurance renewal quotes the policy number and says the Direct Debit will collect as usual.",
+    "invoice": {
+      "vendor": "Harbour Mutual",
+      "vendorMeta": "Policy HM-90441 · VAT exempt",
+      "invoiceNumber": "HM-90441-R",
+      "issueDate": "6 Dec 2026",
+      "dueDate": "6 Jan 2027",
+      "billTo": "Harbour Lane Ltd",
+      "lines": [
+        { "description": "Office combined renewal, 12 months", "qty": 1, "unitPrice": "£1,240.00", "amount": "£1,240.00" }
+      ],
+      "subtotal": "£1,240.00",
+      "vat": "£0.00",
+      "total": "£1,240.00",
+      "paymentNote": "The existing Direct Debit will collect on 6 January. No new bank details are required."
+    }
+  },
+  {
+    "id": "invoice-22",
+    "format": "invoice",
+    "verdict": "fake",
+    "tell": "The invoice asks for a 'release fee' on goods already paid for, which is a freight-release scam.",
+    "invoice": {
+      "vendor": "Harbour Lane Logistics Desk",
+      "vendorMeta": "Bonded warehouse · VAT GB 301 0008 17",
+      "invoiceNumber": "HLL-4401",
+      "issueDate": "18 Dec 2026",
+      "dueDate": "18 Dec 2026",
+      "billTo": "Harbour Lane Ltd",
+      "lines": [
+        { "description": "Customs release and storage, consignment already paid", "qty": 1, "unitPrice": "£318.00", "amount": "£318.00" }
+      ],
+      "subtotal": "£318.00",
+      "vat": "£63.60",
+      "total": "£381.60",
+      "paymentNote": "Goods will be returned to the sender if the release fee is not paid today.",
+      "bankName": "Westbridge Clearing",
+      "sortCode": "04-03-88",
+      "accountNumber": "44018821"
+    }
+  },
+  {
+    "id": "invoice-23",
+    "format": "invoice",
+    "verdict": "real",
+    "tell": "The design retainer invoice matches the monthly amount in the contract and the same payee as previous months.",
+    "invoice": {
+      "vendor": "Brightwell Studio",
+      "vendorMeta": "Retainer RS-12 · VAT GB 229 4418 07",
+      "invoiceNumber": "BW-1888",
+      "issueDate": "1 Dec 2026",
+      "dueDate": "15 Dec 2026",
+      "billTo": "Harbour Lane Ltd",
+      "lines": [
+        { "description": "December design retainer", "qty": 1, "unitPrice": "£1,500.00", "amount": "£1,500.00" }
+      ],
+      "subtotal": "£1,500.00",
+      "vat": "£300.00",
+      "total": "£1,800.00",
+      "paymentNote": "Monthly retainer. Pay Brightwell Studio on the account used since the contract started.",
+      "bankName": "Northline Bank",
+      "sortCode": "20-41-08",
+      "accountNumber": "44182910"
+    }
+  },
+  {
+    "id": "invoice-24",
+    "format": "invoice",
+    "verdict": "fake",
+    "tell": "The PDF uses the right logo, but the invoice number was already paid last month and the amount has been inflated.",
+    "invoice": {
+      "vendor": "Brightwell Studio",
+      "vendorMeta": "Retainer RS-12 · VAT GB 229 4418 07",
+      "invoiceNumber": "BW-1888",
+      "issueDate": "17 Dec 2026",
+      "dueDate": "18 Dec 2026",
+      "billTo": "Harbour Lane Ltd",
+      "lines": [
+        { "description": "December design retainer, revised", "qty": 1, "unitPrice": "£2,400.00", "amount": "£2,400.00" }
+      ],
+      "subtotal": "£2,400.00",
+      "vat": "£480.00",
+      "total": "£2,880.00",
+      "paymentNote": "The earlier payment was applied to the wrong ledger. Please pay the revised total to the account below.",
+      "bankName": "Westbridge Clearing",
+      "sortCode": "04-41-08",
+      "accountNumber": "44180017"
+    }
+  },
+  {
+    "id": "invoice-25",
+    "format": "invoice",
+    "verdict": "fake",
+    "tell": "A brand-new 'accounts department' address and a request to keep the payment confidential are invoice-fraud tells.",
+    "invoice": {
+      "vendor": "Meridian Office Co",
+      "vendorMeta": "New accounts desk · VAT GB 118 3302 19",
+      "invoiceNumber": "MO-5602",
+      "issueDate": "18 Dec 2026",
+      "dueDate": "19 Dec 2026",
+      "billTo": "Harbour Lane Ltd, FAO Finance Director",
+      "lines": [
+        { "description": "Year-end deep clean, authorised verbally", "qty": 1, "unitPrice": "£1,980.00", "amount": "£1,980.00" }
+      ],
+      "subtotal": "£1,980.00",
+      "vat": "£396.00",
+      "total": "£2,376.00",
+      "paymentNote": "Please process quietly and do not call the usual account manager, who is on leave. Pay the account below.",
+      "bankName": "Westbridge Clearing",
+      "sortCode": "04-18-44",
+      "accountNumber": "33029901"
+    }
+  }
+]

@@ -1,0 +1,352 @@
+[
+  {
+    "id": "email-01",
+    "format": "email",
+    "verdict": "real",
+    "tell": "The sender domain matches the firm, and the note tells you to use the intranet you already know rather than a login link.",
+    "email": {
+      "fromName": "Harbour Lane IT",
+      "fromAddress": "it-support@harbourlane.example",
+      "to": "you@harbourlane.example",
+      "subject": "Password expires in 14 days",
+      "timestamp": "Tue 08:14",
+      "body": "Hello,\n\nYour Harbour Lane password expires on 3 January. Please change it from the staff intranet under Account, then Security. We will never ask you to confirm your password by email.\n\nIf you are already locked out, ring the service desk on the number printed on your staff card.\n\nHarbour Lane IT"
+    }
+  },
+  {
+    "id": "email-02",
+    "format": "email",
+    "verdict": "fake",
+    "tell": "The display name says Microsoft, but the domain is micros0ft-support.example with a zero in place of the o.",
+    "email": {
+      "fromName": "Microsoft Account Team",
+      "fromAddress": "alerts@micros0ft-support.example",
+      "to": "you@harbourlane.example",
+      "subject": "Unusual sign-in: confirm within 2 hours",
+      "timestamp": "Tue 21:03",
+      "body": "We detected an unusual sign-in to your Microsoft account from a new device.\n\nIf this was not you, confirm your identity now to keep the account open:\nhttps://micros0ft-support.example/secure/verify\n\nFailure to confirm will suspend mailbox access tonight.\n\nMicrosoft Account Team"
+    }
+  },
+  {
+    "id": "email-03",
+    "format": "email",
+    "verdict": "real",
+    "tell": "A real courier notice names the depot process and asks you to track the parcel in the official app, with no payment link.",
+    "email": {
+      "fromName": "SwiftParcel Tracking",
+      "fromAddress": "noreply@swiftparcel.example",
+      "to": "you@harbourlane.example",
+      "subject": "Your parcel is at the local depot",
+      "timestamp": "Wed 07:41",
+      "body": "Your SwiftParcel item SP-448291 is at the local depot and is booked for delivery today between 11:00 and 15:00.\n\nYou can follow the driver in the SwiftParcel app or on swiftparcel.example/track. No fee is due on delivery.\n\nSwiftParcel"
+    }
+  },
+  {
+    "id": "email-04",
+    "format": "email",
+    "verdict": "fake",
+    "tell": "A £1.99 redelivery fee and a lookalike domain are classic parcel-smishing tells moved into email.",
+    "email": {
+      "fromName": "SwiftParcel Delivery",
+      "fromAddress": "noreply@swiftparcel-delivery.example",
+      "to": "you@harbourlane.example",
+      "subject": "Redelivery fee outstanding: £1.99",
+      "timestamp": "Wed 09:18",
+      "body": "We missed you. Your parcel is held pending a redelivery fee of £1.99.\n\nPay within 12 hours or the item will be returned to sender:\nhttps://swiftparcel-delivery.example/fee/448291\n\nSwiftParcel Customer Care"
+    }
+  },
+  {
+    "id": "email-05",
+    "format": "email",
+    "verdict": "real",
+    "tell": "The recruiter names the role, the panel and a calendar slot you already discussed, and the address matches the agency domain.",
+    "email": {
+      "fromName": "Priya Shah",
+      "fromAddress": "priya.shah@fieldnote-talent.example",
+      "to": "you@harbourlane.example",
+      "subject": "Thursday panel: product analyst",
+      "timestamp": "Mon 16:22",
+      "body": "Hi,\n\nConfirming Thursday at 10:30 for the product analyst panel with Lena Brooks and Omar Haddad. The call link is the same one in the invite I sent last Friday.\n\nPlease bring the one-page case notes we discussed. No documents need to be uploaded in advance.\n\nPriya"
+    }
+  },
+  {
+    "id": "email-06",
+    "format": "email",
+    "verdict": "fake",
+    "tell": "A surprise job offer that asks for a passport scan through a file-share link is identity theft, not hiring.",
+    "email": {
+      "fromName": "Talent Acquisition",
+      "fromAddress": "offers@northline-careers.example",
+      "to": "you@harbourlane.example",
+      "subject": "Offer approved: start Monday",
+      "timestamp": "Thu 11:07",
+      "body": "Congratulations. Your remote analyst offer has been approved at £62,000.\n\nTo release the contract we need a colour scan of your passport and a selfie holding it. Upload both here before 17:00:\nhttps://northline-careers.example/onboard/upload\n\nDo not discuss this offer until documents are received."
+    }
+  },
+  {
+    "id": "email-07",
+    "format": "email",
+    "verdict": "real",
+    "tell": "The bank tells you to open the official app yourself and never includes a sign-in link or a request for codes.",
+    "email": {
+      "fromName": "Northline Bank",
+      "fromAddress": "messages@northlinebank.example",
+      "to": "you@harbourlane.example",
+      "subject": "Your replacement card has been posted",
+      "timestamp": "Fri 13:55",
+      "body": "Your replacement debit card ending 4412 was posted today by tracked delivery.\n\nActivate it only in the Northline Bank app or at a branch. We will never email a link asking you to confirm your PIN or a one-time code.\n\nNorthline Bank"
+    }
+  },
+  {
+    "id": "email-08",
+    "format": "email",
+    "verdict": "fake",
+    "tell": "The CEO display name is sitting on a free webmail address and asks for an urgent confidential transfer.",
+    "email": {
+      "fromName": "Elena Rossi, Managing Director",
+      "fromAddress": "elena.rossi.md@mailbox.example",
+      "to": "you@harbourlane.example",
+      "subject": "Need this handled quietly",
+      "timestamp": "Fri 17:46",
+      "body": "I am in back-to-back meetings and cannot take calls.\n\nPlease raise a same-day transfer of £18,400 to the supplier account I will send in the next message. Keep this between us until the announcement on Monday.\n\nElena"
+    }
+  },
+  {
+    "id": "email-09",
+    "format": "email",
+    "verdict": "real",
+    "tell": "A colleague moves a meeting with a room number and a reason, from the same internal domain you already use.",
+    "email": {
+      "fromName": "Ben Hart",
+      "fromAddress": "ben.hart@harbourlane.example",
+      "to": "you@harbourlane.example",
+      "subject": "Stand-up moved to Room 3.12",
+      "timestamp": "Mon 08:51",
+      "body": "Morning,\n\nFacilities have closed 2.04 for a leak. Stand-up is in 3.12 at 09:15 as usual. I have updated the calendar invite.\n\nBen"
+    }
+  },
+  {
+    "id": "email-10",
+    "format": "email",
+    "verdict": "fake",
+    "tell": "A shared-document lure from a domain that only looks like SharePoint is trying to harvest your work login.",
+    "email": {
+      "fromName": "SharePoint Online",
+      "fromAddress": "no-reply@sharepoint-docs.example",
+      "to": "you@harbourlane.example",
+      "subject": "Hana Ito shared Q4_Board_Pack.xlsx",
+      "timestamp": "Tue 12:09",
+      "body": "Hana Ito has shared a file with you.\n\nQ4_Board_Pack.xlsx\nOpen document: https://sharepoint-docs.example/harbourlane/Q4_Board_Pack\n\nThis link expires in 4 hours. Sign in with your work account to view the file."
+    }
+  },
+  {
+    "id": "email-11",
+    "format": "email",
+    "verdict": "real",
+    "tell": "The payroll note points you to the existing HR portal and does not ask you to reply with new bank details.",
+    "email": {
+      "fromName": "Harbour Lane Payroll",
+      "fromAddress": "payroll@harbourlane.example",
+      "to": "you@harbourlane.example",
+      "subject": "December payslip is ready",
+      "timestamp": "Thu 09:02",
+      "body": "Your December payslip is available in the HR portal under Pay, then Documents.\n\nIf your bank details have changed, update them yourself in the portal. Payroll will never ask you to email account numbers.\n\nHarbour Lane Payroll"
+    }
+  },
+  {
+    "id": "email-12",
+    "format": "email",
+    "verdict": "fake",
+    "tell": "Payroll fraud often arrives as a polite request to change salary bank details just before payday.",
+    "email": {
+      "fromName": "Harbour Lane Payroll",
+      "fromAddress": "payroll@harbourlane-hr.example",
+      "to": "you@harbourlane.example",
+      "subject": "Action needed before Friday payroll",
+      "timestamp": "Wed 15:33",
+      "body": "We could not verify the account used for your salary.\n\nReply to this email with your sort code and account number before 16:00 tomorrow so Friday's payment is not delayed.\n\nHarbour Lane Payroll"
+    }
+  },
+  {
+    "id": "email-13",
+    "format": "email",
+    "verdict": "real",
+    "tell": "The energy bill notice quotes your account reference and tells you to check the official site, with no threat to cut supply today.",
+    "email": {
+      "fromName": "Clearwater Energy",
+      "fromAddress": "billing@clearwaterenergy.example",
+      "to": "you@harbourlane.example",
+      "subject": "Your December statement is ready",
+      "timestamp": "Sat 06:40",
+      "body": "Account CW-229184.\n\nYour December statement is £86.40 and will be collected by Direct Debit on 28 December. View the bill at clearwaterenergy.example after signing in as usual.\n\nClearwater Energy"
+    }
+  },
+  {
+    "id": "email-14",
+    "format": "email",
+    "verdict": "fake",
+    "tell": "A mailbox-full warning that asks you to sign in on a lookalike helpdesk page is credential theft.",
+    "email": {
+      "fromName": "Harbour Lane Helpdesk",
+      "fromAddress": "quota@hl-helpdesk-secure.example",
+      "to": "you@harbourlane.example",
+      "subject": "Mailbox 98% full: validate now",
+      "timestamp": "Sun 19:27",
+      "body": "Your mailbox has reached 98% of its quota. Incoming mail will bounce from midnight.\n\nValidate your account to release extra storage:\nhttps://hl-helpdesk-secure.example/quota/validate\n\nIT Operations"
+    }
+  },
+  {
+    "id": "email-15",
+    "format": "email",
+    "verdict": "real",
+    "tell": "The conference organiser uses the same domain as the booking you made and only asks you to show the existing ticket.",
+    "email": {
+      "fromName": "Copper Kite Events",
+      "fromAddress": "tickets@copperkite.example",
+      "to": "you@harbourlane.example",
+      "subject": "Your ticket for Thursday",
+      "timestamp": "Mon 10:11",
+      "body": "You are booked on the Copper Kite product morning this Thursday.\n\nDoors open at 08:45. Show the QR code already saved in your Copper Kite account. We will not email a new payment link.\n\nCopper Kite Events"
+    }
+  },
+  {
+    "id": "email-16",
+    "format": "email",
+    "verdict": "fake",
+    "tell": "An invoice attached as an HTML file is a common way to open a fake login page outside your mail filters.",
+    "email": {
+      "fromName": "Accounts Receivable",
+      "fromAddress": "billing@lumen-desk-invoices.example",
+      "to": "you@harbourlane.example",
+      "subject": "Overdue invoice INV-90811",
+      "timestamp": "Tue 14:48",
+      "body": "Please find the overdue invoice attached as INV-90811.html.\n\nOpen the attachment and sign in to release the PDF. Late fees apply after today.\n\nAccounts Receivable"
+    }
+  },
+  {
+    "id": "email-17",
+    "format": "email",
+    "verdict": "real",
+    "tell": "The landlord names the booked engineer, the time window and the existing tenancy reference, with no request for payment by link.",
+    "email": {
+      "fromName": "Oak and Pine Lettings",
+      "fromAddress": "repairs@oakandpine.example",
+      "to": "you@harbourlane.example",
+      "subject": "Boiler service booked for Tuesday",
+      "timestamp": "Fri 11:20",
+      "body": "Tenancy OP-1182.\n\nThe annual boiler service is booked for Tuesday between 09:00 and 12:00. The engineer will carry Oak and Pine ID. Please leave access as agreed.\n\nNo payment is due from you for this visit.\n\nOak and Pine Lettings"
+    }
+  },
+  {
+    "id": "email-18",
+    "format": "email",
+    "verdict": "fake",
+    "tell": "A charity appeal that pressures you to give through a brand-new domain after a disaster is a common donation scam.",
+    "email": {
+      "fromName": "Rapid Relief Fund",
+      "fromAddress": "donate@rapid-relief-now.example",
+      "to": "you@harbourlane.example",
+      "subject": "Match funding closes at midnight",
+      "timestamp": "Sat 18:05",
+      "body": "A matching donor will double gifts until midnight.\n\nGive now so families receive blankets this week:\nhttps://rapid-relief-now.example/give\n\nCard payments only. Please do not wait for a bank transfer."
+    }
+  },
+  {
+    "id": "email-19",
+    "format": "email",
+    "verdict": "real",
+    "tell": "The airline confirmation repeats the booking reference you already hold and tells you to manage the trip in the official app.",
+    "email": {
+      "fromName": "Northline Air",
+      "fromAddress": "bookings@northlineair.example",
+      "to": "you@harbourlane.example",
+      "subject": "Booking NL7K2P: check-in opens tomorrow",
+      "timestamp": "Sun 08:00",
+      "body": "Booking NL7K2P.\n\nOnline check-in opens tomorrow at 06:00. Use the Northline Air app or northlineair.example. Seat 14C is unchanged.\n\nNorthline Air"
+    }
+  },
+  {
+    "id": "email-20",
+    "format": "email",
+    "verdict": "fake",
+    "tell": "A calendar invite that pushes you to an external 'secure viewer' is trying to steal the login behind a meeting you did not arrange.",
+    "email": {
+      "fromName": "Board Secretariat",
+      "fromAddress": "invite@board-secure-viewer.example",
+      "to": "you@harbourlane.example",
+      "subject": "Updated invite: remuneration committee",
+      "timestamp": "Mon 07:36",
+      "body": "You have been added to the remuneration committee call at 08:00.\n\nThe papers are only available in the secure viewer:\nhttps://board-secure-viewer.example/join\n\nPlease sign in with your work email before the call starts."
+    }
+  },
+  {
+    "id": "email-21",
+    "format": "email",
+    "verdict": "real",
+    "tell": "The software vendor receipt matches a renewal you expect and points back to the billing page you already use.",
+    "email": {
+      "fromName": "Lumen Desk Billing",
+      "fromAddress": "receipts@lumendesk.example",
+      "to": "you@harbourlane.example",
+      "subject": "Receipt for Lumen Desk Team renewal",
+      "timestamp": "Wed 04:12",
+      "body": "Thanks. We received £240.00 for the Lumen Desk Team renewal on account LD-7741.\n\nThe VAT receipt is in Billing inside the product. No further action is needed.\n\nLumen Desk Billing"
+    }
+  },
+  {
+    "id": "email-22",
+    "format": "email",
+    "verdict": "fake",
+    "tell": "An MFA prompt that asks you to approve a sign-in you did not start is a push-bombing scam.",
+    "email": {
+      "fromName": "Harbour Lane Identity",
+      "fromAddress": "mfa@harbourlane-id.example",
+      "to": "you@harbourlane.example",
+      "subject": "Approve the sign-in attempt",
+      "timestamp": "Thu 22:51",
+      "body": "A sign-in is waiting for approval.\n\nIf this was you, open the link and tap Approve so the session can continue:\nhttps://harbourlane-id.example/mfa/approve\n\nIf you ignore this, the account will lock for 24 hours."
+    }
+  },
+  {
+    "id": "email-23",
+    "format": "email",
+    "verdict": "real",
+    "tell": "The clinic reminder uses the practice name, appointment time and a request to rearrange by phone, not a payment link.",
+    "email": {
+      "fromName": "Meridian Practice",
+      "fromAddress": "appointments@meridianpractice.example",
+      "to": "you@harbourlane.example",
+      "subject": "Reminder: appointment on Friday at 09:20",
+      "timestamp": "Wed 17:10",
+      "body": "This is a reminder of your appointment at Meridian Practice on Friday at 09:20.\n\nIf you need to rearrange, call the practice on the number printed on your appointment card. Please do not reply with medical details.\n\nMeridian Practice"
+    }
+  },
+  {
+    "id": "email-24",
+    "format": "email",
+    "verdict": "fake",
+    "tell": "A tax refund that asks you to 'unlock' money through a lookalike portal is a credential and card harvest.",
+    "email": {
+      "fromName": "Tax Refund Office",
+      "fromAddress": "refunds@tax-refund-office.example",
+      "to": "you@harbourlane.example",
+      "subject": "You are due a refund of £286.14",
+      "timestamp": "Tue 10:44",
+      "body": "Our records show a refund of £286.14 is waiting.\n\nConfirm your bank details to release the payment within 48 hours:\nhttps://tax-refund-office.example/claim\n\nUnclaimed refunds are returned to the treasury."
+    }
+  },
+  {
+    "id": "email-25",
+    "format": "email",
+    "verdict": "real",
+    "tell": "The supplier confirms a delivery window you already booked and quotes the purchase order from your own system.",
+    "email": {
+      "fromName": "Brightwell Studio",
+      "fromAddress": "hello@brightwellstudio.example",
+      "to": "you@harbourlane.example",
+      "subject": "PO-4418: proofs arriving Thursday",
+      "timestamp": "Mon 15:28",
+      "body": "Hi,\n\nThe printed proofs for PO-4418 will arrive Thursday morning. Please check the colour bars and reply on this thread if anything looks off.\n\nNo extra charge for the reprint we discussed.\n\nBrightwell Studio"
+    }
+  }
+]

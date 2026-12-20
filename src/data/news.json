@@ -1,0 +1,352 @@
+[
+  {
+    "id": "news-01",
+    "format": "news",
+    "verdict": "real",
+    "tell": "The headline is specific, the deck names the figure and the body of the claim is hedged with a source and a date.",
+    "news": {
+      "masthead": "Harbour Ledger",
+      "category": "Business",
+      "headline": "Northline Analytics delays billing rewrite after nine-day slip",
+      "deck": "The firm said 1,200 customer accounts will stay on the old ledger until 12 January, and that December invoices will still go out on time.",
+      "byline": "By Amina Cole",
+      "timestamp": "18 Dec 2026, 09:10"
+    }
+  },
+  {
+    "id": "news-02",
+    "format": "news",
+    "verdict": "fake",
+    "tell": "The headline is sensational, the deck cites 'experts' with no name, and no figure can be checked.",
+    "news": {
+      "masthead": "Daily Pulse Wire",
+      "category": "Breaking",
+      "headline": "Shocking billing meltdown leaves thousands in chaos",
+      "deck": "Experts say the situation is worse than anyone expected, and insiders warn that more surprises are coming.",
+      "byline": "By Staff",
+      "timestamp": "18 Dec 2026, 09:12"
+    }
+  },
+  {
+    "id": "news-03",
+    "format": "news",
+    "verdict": "real",
+    "tell": "A real local-business story names the decision, the vote count and the date the change starts.",
+    "news": {
+      "masthead": "Harbour Ledger",
+      "category": "Workplace",
+      "headline": "Harbour Lane to close reception desk on Fridays from January",
+      "deck": "The board voted 5 to 2 to trial a Friday closure for three months. Visitors will use the side entrance and a video bell.",
+      "byline": "By Ben Hart",
+      "timestamp": "16 Dec 2026, 14:40"
+    }
+  },
+  {
+    "id": "news-04",
+    "format": "news",
+    "verdict": "fake",
+    "tell": "The deck contradicts the headline: one says the desk is closing, the other says hours are expanding.",
+    "news": {
+      "masthead": "Daily Pulse Wire",
+      "category": "Workplace",
+      "headline": "Harbour Lane closes reception desk on Fridays",
+      "deck": "Staff welcomed the decision to expand Friday hours and keep the front desk open later into the evening.",
+      "byline": "By Newsroom",
+      "timestamp": "16 Dec 2026, 14:44"
+    }
+  },
+  {
+    "id": "news-05",
+    "format": "news",
+    "verdict": "real",
+    "tell": "The energy story quotes a regulator notice number and a start date, not a vague warning.",
+    "news": {
+      "masthead": "Clearwater Journal",
+      "category": "Energy",
+      "headline": "Clearwater Energy to raise standing charge by 18p a day in February",
+      "deck": "Notice CW-REG-441 says the new standing charge starts on 1 February. Unit rates are unchanged for customers on the December tariff.",
+      "byline": "By Rosa Mendes",
+      "timestamp": "15 Dec 2026, 11:05"
+    }
+  },
+  {
+    "id": "news-06",
+    "format": "news",
+    "verdict": "fake",
+    "tell": "The headline claims a huge price surge, while the deck offers no percentage, date or company statement.",
+    "news": {
+      "masthead": "Daily Pulse Wire",
+      "category": "Energy",
+      "headline": "Energy bills set to explode as winter tightens",
+      "deck": "Households are being urged to prepare for a dramatic jump, with many families said to be already struggling.",
+      "byline": "By Wire Desk",
+      "timestamp": "15 Dec 2026, 11:20"
+    }
+  },
+  {
+    "id": "news-07",
+    "format": "news",
+    "verdict": "real",
+    "tell": "The transport item gives the line, the engineering window and the replacement bus number.",
+    "news": {
+      "masthead": "Harbour Ledger",
+      "category": "Transport",
+      "headline": "Northline Air rail link closed on Sunday for signal work",
+      "deck": "No trains between 06:00 and 16:00. Replacement buses will run every 20 minutes from the station forecourt.",
+      "byline": "By Kit Alvarez",
+      "timestamp": "17 Dec 2026, 08:30"
+    }
+  },
+  {
+    "id": "news-08",
+    "format": "news",
+    "verdict": "fake",
+    "tell": "The story uses urgent filler and never says which line is closed or when service returns.",
+    "news": {
+      "masthead": "Daily Pulse Wire",
+      "category": "Transport",
+      "headline": "Travel chaos expected as major disruption hits",
+      "deck": "Passengers are being warned of severe delays, with officials urging people to check before they travel.",
+      "byline": "By Wire Desk",
+      "timestamp": "17 Dec 2026, 08:41"
+    }
+  },
+  {
+    "id": "news-09",
+    "format": "news",
+    "verdict": "real",
+    "tell": "A real product recall names the batch code, the fault and the refund route.",
+    "news": {
+      "masthead": "Harbour Ledger",
+      "category": "Consumer",
+      "headline": "Copper Kite recalls kettle batch CK-19 after lid fault",
+      "deck": "The firm said 3,400 kettles with batch code CK-19 can loosen at the hinge. Owners can claim a refund through the original retailer.",
+      "byline": "By Tess Lang",
+      "timestamp": "14 Dec 2026, 10:00"
+    }
+  },
+  {
+    "id": "news-10",
+    "format": "news",
+    "verdict": "fake",
+    "tell": "The recall story never names a batch, a fault or a remedy, only that 'shoppers should be careful'.",
+    "news": {
+      "masthead": "Daily Pulse Wire",
+      "category": "Consumer",
+      "headline": "Popular kettle pulled from shelves amid safety fears",
+      "deck": "Shoppers are being urged to stay alert after reports of problems, though full details remain unclear.",
+      "byline": "By Staff",
+      "timestamp": "14 Dec 2026, 10:18"
+    }
+  },
+  {
+    "id": "news-11",
+    "format": "news",
+    "verdict": "real",
+    "tell": "The court report names the charge, the plea and the next hearing date.",
+    "news": {
+      "masthead": "Harbour Ledger",
+      "category": "Courts",
+      "headline": "Former payroll clerk denies diverting £42,000 in salary payments",
+      "deck": "The defendant entered not guilty pleas to three counts of fraud. The next hearing is listed for 9 February.",
+      "byline": "By Omar Haddad",
+      "timestamp": "12 Dec 2026, 16:22"
+    }
+  },
+  {
+    "id": "news-12",
+    "format": "news",
+    "verdict": "fake",
+    "tell": "The court story invents a verdict that has not happened and uses 'stunned courtroom' colour instead of the charge.",
+    "news": {
+      "masthead": "Daily Pulse Wire",
+      "category": "Courts",
+      "headline": "Payroll clerk jailed as courtroom is left stunned",
+      "deck": "Gasps filled the room as the dramatic case reached its shocking conclusion.",
+      "byline": "By Wire Desk",
+      "timestamp": "12 Dec 2026, 16:30"
+    }
+  },
+  {
+    "id": "news-13",
+    "format": "news",
+    "verdict": "real",
+    "tell": "The weather warning names the valid hours, the wind speed and the areas by compass region rather than rumour.",
+    "news": {
+      "masthead": "Clearwater Journal",
+      "category": "Weather",
+      "headline": "Amber wind warning in force from 18:00 tonight to 09:00 Sunday",
+      "deck": "Gusts of 60 to 70 mph are possible on exposed coasts. The inland warning remains yellow.",
+      "byline": "By Nia Foster",
+      "timestamp": "19 Dec 2026, 12:00"
+    }
+  },
+  {
+    "id": "news-14",
+    "format": "news",
+    "verdict": "fake",
+    "tell": "The weather headline says a 'once-in-a-century storm' with no warning level, timing or measured gust.",
+    "news": {
+      "masthead": "Daily Pulse Wire",
+      "category": "Weather",
+      "headline": "Once-in-a-century storm to batter the country this weekend",
+      "deck": "Forecasters are said to be alarmed, and people are being told to brace for unprecedented conditions.",
+      "byline": "By Staff",
+      "timestamp": "19 Dec 2026, 12:08"
+    }
+  },
+  {
+    "id": "news-15",
+    "format": "news",
+    "verdict": "real",
+    "tell": "The hiring story gives the number of roles, the site and the application closing date.",
+    "news": {
+      "masthead": "Harbour Ledger",
+      "category": "Jobs",
+      "headline": "Lumen Desk to open 14 support roles, applications close 8 January",
+      "deck": "The roles are hybrid, three days in the office. Pay starts at £29,500, according to the advert posted on Friday.",
+      "byline": "By Priya Shah",
+      "timestamp": "13 Dec 2026, 09:45"
+    }
+  },
+  {
+    "id": "news-16",
+    "format": "news",
+    "verdict": "fake",
+    "tell": "The jobs story promises 'hundreds of roles' and 'huge salaries' with no employer quote or closing date.",
+    "news": {
+      "masthead": "Daily Pulse Wire",
+      "category": "Jobs",
+      "headline": "Hundreds of high-paying roles about to flood the market",
+      "deck": "Jobseekers are being told to act fast as companies prepare a major hiring wave.",
+      "byline": "By Wire Desk",
+      "timestamp": "13 Dec 2026, 09:58"
+    }
+  },
+  {
+    "id": "news-17",
+    "format": "news",
+    "verdict": "real",
+    "tell": "A real outage story gives the start time, the services affected and the workaround.",
+    "news": {
+      "masthead": "Harbour Ledger",
+      "category": "Technology",
+      "headline": "Northline Analytics status page red for 29 minutes on Friday",
+      "deck": "Report loads failed from 07:12 to 07:41. The firm said a certificate check had been pointed at staging rather than production.",
+      "byline": "By Kit Alvarez",
+      "timestamp": "11 Dec 2026, 10:15"
+    }
+  },
+  {
+    "id": "news-18",
+    "format": "news",
+    "verdict": "fake",
+    "tell": "The outage piece says systems were 'down for hours' while also claiming service was restored in minutes.",
+    "news": {
+      "masthead": "Daily Pulse Wire",
+      "category": "Technology",
+      "headline": "Major analytics platform down for hours",
+      "deck": "Users reported a brief blip lasting only a few minutes before everything returned to normal.",
+      "byline": "By Staff",
+      "timestamp": "11 Dec 2026, 10:22"
+    }
+  },
+  {
+    "id": "news-19",
+    "format": "news",
+    "verdict": "real",
+    "tell": "The charity story names the amount raised, the count of grants and the date the fund closes.",
+    "news": {
+      "masthead": "Harbour Ledger",
+      "category": "Community",
+      "headline": "Harbour Mutual winter fund raises £86,000 for 41 grants",
+      "deck": "Applications for the remaining £12,000 close on 6 January. Grants are capped at £400 per household.",
+      "byline": "By Farah Quinn",
+      "timestamp": "10 Dec 2026, 13:00"
+    }
+  },
+  {
+    "id": "news-20",
+    "format": "news",
+    "verdict": "fake",
+    "tell": "The charity story claims a record total with no figure and urges readers to donate through an unnamed link.",
+    "news": {
+      "masthead": "Daily Pulse Wire",
+      "category": "Community",
+      "headline": "Record-breaking winter appeal stuns organisers",
+      "deck": "Donations poured in overnight, and supporters are being asked to give now before it is too late.",
+      "byline": "By Wire Desk",
+      "timestamp": "10 Dec 2026, 13:14"
+    }
+  },
+  {
+    "id": "news-21",
+    "format": "news",
+    "verdict": "real",
+    "tell": "The planning story cites the application number and the date of the committee meeting.",
+    "news": {
+      "masthead": "Harbour Ledger",
+      "category": "Planning",
+      "headline": "Meridian Office Co seeks permission to add a bike store for 40 cycles",
+      "deck": "Application MO-PL-228 will be heard on 14 January. The store would sit behind the existing loading bay.",
+      "byline": "By Gus Brennan",
+      "timestamp": "9 Dec 2026, 15:35"
+    }
+  },
+  {
+    "id": "news-22",
+    "format": "news",
+    "verdict": "fake",
+    "tell": "The planning story says residents are 'furious' and 'delighted' in the same deck, a generated contradiction.",
+    "news": {
+      "masthead": "Daily Pulse Wire",
+      "category": "Planning",
+      "headline": "Bike store plan splits opinion across the area",
+      "deck": "Residents are furious about the proposal and delighted that the long-awaited store is finally going ahead.",
+      "byline": "By Staff",
+      "timestamp": "9 Dec 2026, 15:48"
+    }
+  },
+  {
+    "id": "news-23",
+    "format": "news",
+    "verdict": "real",
+    "tell": "The sports-business item, though brief, still names the fixture, the attendance and the gate receipt.",
+    "news": {
+      "masthead": "Harbour Ledger",
+      "category": "Sport",
+      "headline": "Harbour Lane cup tie draws 4,180 fans and £62,000 in gate receipts",
+      "deck": "The club said the midweek kick-off was the best attended home cup game since 2019.",
+      "byline": "By Jules Okonkwo",
+      "timestamp": "8 Dec 2026, 22:10"
+    }
+  },
+  {
+    "id": "news-24",
+    "format": "news",
+    "verdict": "fake",
+    "tell": "The sports story calls the crowd 'record-breaking' and 'disappointing' and never gives a number.",
+    "news": {
+      "masthead": "Daily Pulse Wire",
+      "category": "Sport",
+      "headline": "Record-breaking crowd turns out for midweek cup tie",
+      "deck": "Attendance was described as disappointing, with large empty sections visible throughout the ground.",
+      "byline": "By Wire Desk",
+      "timestamp": "8 Dec 2026, 22:18"
+    }
+  },
+  {
+    "id": "news-25",
+    "format": "news",
+    "verdict": "fake",
+    "tell": "The health headline offers a miracle claim and a 'doctors hate this' cadence with no study, sample or date.",
+    "news": {
+      "masthead": "Daily Pulse Wire",
+      "category": "Health",
+      "headline": "Simple morning habit wipes out winter illness, experts stunned",
+      "deck": "A little-known routine is sweeping the country, and doctors are said to be shocked by the results.",
+      "byline": "By Staff",
+      "timestamp": "7 Dec 2026, 07:50"
+    }
+  }
+]
