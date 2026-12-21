@@ -10,6 +10,12 @@ import {
 } from './lib/daily'
 import { nextPracticeRound, practicePool, type PracticeFilter } from './lib/practice'
 import {
+  dateForDailyScreen,
+  dateForHome,
+  pinDailySession,
+  progressForDate,
+} from './lib/session'
+import {
   applyTheme,
   completeArchive,
   completeDaily,
@@ -30,8 +36,12 @@ import { ResultCard } from './components/ResultCard'
 type Screen = 'home' | 'daily' | 'practice' | 'archive' | 'archive-play' | 'review'
 
 export default function App() {
-  const today = utcDateString()
+  const liveToday = utcDateString()
+  const homeToday = dateForHome(liveToday)
+  const [dailySessionDate, setDailySessionDate] = useState<string | null>(null)
+  const today = dateForDailyScreen(dailySessionDate, liveToday)
   const puzzleNumber = puzzleNumberForDate(today)
+  const homePuzzleNumber = puzzleNumberForDate(homeToday)
   const dailyRounds = getDailyRounds(today, rounds)
   const [state, setState] = useState<PersistedState>(() => loadState())
   const [screen, setScreen] = useState<Screen>('home')
@@ -43,13 +53,25 @@ export default function App() {
   const [practiceFilter, setPracticeFilter] = useState<PracticeFilter>('all')
   const [reviewResults, setReviewResults] = useState<RoundResult[] | null>(null)
 
-  const streak = visibleStreak(state.stats, today)
-  const savedDaily = state.daily?.date === today ? state.daily : null
+  const streak = visibleStreak(state.stats, homeToday)
+  const savedDaily = progressForDate(state.daily, today)
+  const savedResults = Array.isArray(savedDaily?.results) ? savedDaily.results : []
   const dailyProgress =
-    savedDaily && dailyProgressMatches(dailyRounds, savedDaily.results.map((result) => result.roundId))
-      ? savedDaily
+    savedDaily && dailyProgressMatches(dailyRounds, savedResults.map((result) => result.roundId))
+      ? { ...savedDaily, results: savedResults }
       : null
   const dailyDone = Boolean(dailyProgress?.completed)
+  const homeSavedDaily = progressForDate(state.daily, homeToday)
+  const homeDailyRounds = getDailyRounds(homeToday, rounds)
+  const homeDailyProgress =
+    homeSavedDaily &&
+    dailyProgressMatches(
+      homeDailyRounds,
+      (Array.isArray(homeSavedDaily.results) ? homeSavedDaily.results : []).map((result) => result.roundId),
+    )
+      ? homeSavedDaily
+      : null
+  const homeDailyDone = Boolean(homeDailyProgress?.completed)
 
   function persist(next: PersistedState) {
     setState(next)
@@ -63,9 +85,15 @@ export default function App() {
   }
 
   function goHome() {
+    setDailySessionDate(null)
     setScreen('home')
     setReviewResults(null)
     setPracticeGuess(null)
+  }
+
+  function openDaily() {
+    setDailySessionDate(pinDailySession(utcDateString()).date)
+    setScreen('daily')
   }
 
   const archiveRounds = archiveDate ? getDailyRounds(archiveDate, rounds) : []
@@ -80,22 +108,22 @@ export default function App() {
         <main className="stack">
           <section className="hero-card">
             <p className="brand-kicker">
-              {puzzleNumber > 0 ? `Puzzle ${formatPuzzleNumber(puzzleNumber)}` : 'Coming soon'}
+              {homePuzzleNumber > 0 ? `Puzzle ${formatPuzzleNumber(homePuzzleNumber)}` : 'Coming soon'}
             </p>
             <h2>Spot the scam. Clock the slop.</h2>
             <p className="lede">
               Five rounds. One UTC day. Emails, invoices, consent prompts, posts, reviews and
               headlines. Decide in a second, then read The Tell.
             </p>
-            {puzzleNumber < 1 ? (
+            {homePuzzleNumber < 1 ? (
               <p>The first puzzle opens on 20 December 2026.</p>
-            ) : dailyDone && dailyProgress ? (
-              <button type="button" className="primary-btn" onClick={() => setScreen('daily')}>
+            ) : homeDailyDone && homeDailyProgress ? (
+              <button type="button" className="primary-btn" onClick={openDaily}>
                 See today's result
               </button>
             ) : (
-              <button type="button" className="primary-btn" onClick={() => setScreen('daily')}>
-                {dailyProgress?.results.length ? 'Continue today' : "Play today's five"}
+              <button type="button" className="primary-btn" onClick={openDaily}>
+                {homeDailyProgress?.results.length ? 'Continue today' : "Play today's five"}
               </button>
             )}
           </section>
@@ -205,11 +233,11 @@ export default function App() {
         <section className="panel stack">
           <h2>Archive</h2>
           <p className="lede">Replay past daily puzzles. Archive scores stay off today's streak.</p>
-          {getArchiveDates(today).length === 0 ? (
+          {getArchiveDates(homeToday).length === 0 ? (
             <p>Past puzzles appear here from tomorrow.</p>
           ) : (
             <div className="archive-list">
-              {getArchiveDates(today).map((date) => {
+              {getArchiveDates(homeToday).map((date) => {
                 const number = puzzleNumberForDate(date)
                 const record = state.archive[String(number)]
                 return (
