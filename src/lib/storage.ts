@@ -1,14 +1,17 @@
 import type {
   ArchiveRecord,
   DailyProgress,
+  Guess,
   PersistedState,
   PlayerStats,
   RoundResult,
   Theme,
 } from '../types'
-import { utcDateString } from './daily'
+import { puzzleNumberForDate, utcDateString } from './daily'
 
-const STORAGE_KEY = 'ai-vs-real:v1'
+export const STORAGE_KEY = 'ai-vs-real:v1'
+
+const DATE_PATTERN = /^\d{4}-\d{2}-\d{2}$/
 
 const emptyStats = (): PlayerStats => ({
   played: 0,
@@ -30,19 +33,150 @@ function canUseStorage(): boolean {
   return typeof window !== 'undefined' && typeof window.localStorage !== 'undefined'
 }
 
+function isRecord(value: unknown): value is Record<string, unknown> {
+  return typeof value === 'object' && value !== null && !Array.isArray(value)
+}
+
+function asNonNegativeInt(value: unknown, fallback = 0): number {
+  if (typeof value !== 'number' || !Number.isFinite(value)) return fallback
+  return Math.max(0, Math.floor(value))
+}
+
+function asDateString(value: unknown): string | null {
+  return typeof value === 'string' && DATE_PATTERN.test(value) ? value : null
+}
+
+function normalizeTheme(value: unknown): Theme {
+  return value === 'dark' ? 'dark' : 'light'
+}
+
+function normalizeGuess(value: unknown): Guess | null {
+  return value === 'real' || value === 'fake' ? value : null
+}
+
+function normalizeRoundResult(value: unknown): RoundResult | null {
+  if (!isRecord(value)) return null
+  if (typeof value.roundId !== 'string' || value.roundId.length === 0) return null
+  const guess = normalizeGuess(value.guess)
+  if (!guess || typeof value.correct !== 'boolean') return null
+  return { roundId: value.roundId, guess, correct: value.correct }
+}
+
+export function normalizeResults(value: unknown): RoundResult[] {
+  if (!Array.isArray(value)) return []
+  const results: RoundResult[] = []
+  for (const item of value) {
+    const result = normalizeRoundResult(item)
+    if (result) results.push(result)
+  }
+  return results
+}
+
+function normalizeDaily(value: unknown): DailyProgress | null {
+  if (value == null) return null
+  if (!isRecord(value)) return null
+  const date = asDateString(value.date)
+  if (!date) return null
+  const puzzleNumber =
+    typeof value.puzzleNumber === 'number' && Number.isFinite(value.puzzleNumber)
+      ? Math.max(1, Math.floor(value.puzzleNumber))
+      : puzzleNumberForDate(date)
+  return {
+    date,
+    puzzleNumber,
+    results: normalizeResults(value.results),
+    completed: value.completed === true,
+  }
+}
+
+function normalizeDistribution(value: unknown): PlayerStats['distribution'] {
+  const fallback = emptyStats().distribution
+  if (!Array.isArray(value) || value.length !== 6) return fallback
+  return [
+    asNonNegativeInt(value[0]),
+    asNonNegativeInt(value[1]),
+    asNonNegativeInt(value[2]),
+    asNonNegativeInt(value[3]),
+    asNonNegativeInt(value[4]),
+    asNonNegativeInt(value[5]),
+  ]
+}
+
+function normalizeStats(value: unknown): PlayerStats {
+  if (!isRecord(value)) return emptyStats()
+  return {
+    played: asNonNegativeInt(value.played),
+    distribution: normalizeDistribution(value.distribution),
+    currentStreak: asNonNegativeInt(value.currentStreak),
+    bestStreak: asNonNegativeInt(value.bestStreak),
+    lastCompletedDate: asDateString(value.lastCompletedDate),
+  }
+}
+
+function normalizeArchiveRecord(value: unknown, key: string): ArchiveRecord | null {
+  if (!isRecord(value)) return null
+  const date = asDateString(value.date)
+  if (!date) return null
+  const puzzleNumber =
+    typeof value.puzzleNumber === 'number' && Number.isFinite(value.puzzleNumber)
+      ? Math.max(1, Math.floor(value.puzzleNumber))
+      : Number(key)
+  if (!Number.isFinite(puzzleNumber) || puzzleNumber < 1) return null
+  const results = normalizeResults(value.results)
+  const score =
+    typeof value.score === 'number' && Number.isFinite(value.score)
+      ? Math.max(0, Math.min(5, Math.floor(value.score)))
+      : results.filter((result) => result.correct).length
+  return {
+    puzzleNumber,
+    date,
+    score,
+    results,
+  }
+}
+
+function normalizeArchive(value: unknown): Record<string, ArchiveRecord> {
+  if (!isRecord(value)) return {}
+  const archive: Record<string, ArchiveRecord> = {}
+  for (const [key, record] of Object.entries(value)) {
+    const normalized = normalizeArchiveRecord(record, key)
+    if (normalized) archive[String(normalized.puzzleNumber)] = normalized
+  }
+  return archive
+}
+
+export function normalizePersistedState(value: unknown): PersistedState {
+  if (!isRecord(value) || value.version !== 1) return defaultState()
+  return {
+    version: 1,
+    theme: normalizeTheme(value.theme),
+    daily: normalizeDaily(value.daily),
+    stats: normalizeStats(value.stats),
+    archive: normalizeArchive(value.archive),
+  }
+}
+
+export function parseStoredState(raw: string | null): PersistedState {
+  if (!raw) return defaultState()
+  try {
+    return normalizePersistedState(JSON.parse(raw) as unknown)
+  } catch {
+    return defaultState()
+  }
+}
+
 export function loadState(): PersistedState {
   if (!canUseStorage()) return defaultState()
   try {
     const raw = window.localStorage.getItem(STORAGE_KEY)
-    if (!raw) return defaultState()
-    const parsed = JSON.parse(raw) as PersistedState
-    if (parsed.version !== 1) return defaultState()
-    return {
-      ...defaultState(),
-      ...parsed,
-      stats: { ...emptyStats(), ...parsed.stats },
-      archive: parsed.archive ?? {},
+    const state = parseStoredState(raw)
+    if (raw) {
+      const normalized = JSON.stringify(state)
+      if (normalized !== raw) {
+        window.localStorage.setItem(STORAGE_KEY, normalized)
+      }
     }
+    return state
   } catch {
     return defaultState()
   }
@@ -50,7 +184,7 @@ export function loadState(): PersistedState {
 
 export function saveState(state: PersistedState): void {
   if (!canUseStorage()) return
-  window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state))
+  window.localStorage.setItem(STORAGE_KEY, JSON.stringify(normalizePersistedState(state)))
 }
 
 export function applyTheme(theme: Theme): void {
