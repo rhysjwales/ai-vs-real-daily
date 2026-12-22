@@ -2,7 +2,7 @@
 
 A free 60-second daily browser game. Spot the scam. Clock the AI slop.
 
-Play it at [https://ai-vs-real.apps.grok.bot](https://ai-vs-real.apps.grok.bot).
+Play it at [https://rhysj.wales/tools/ai-vs-real/](https://rhysj.wales/tools/ai-vs-real/).
 
 Every UTC day serves the same five rounds to every player. Inspect an email, invoice, OAuth prompt, LinkedIn post, product review or news headline, then choose Real or Scam / AI. After each guess, The Tell explains the giveaway. Documented real-world cases stay hidden until that reveal, then show the source.
 
